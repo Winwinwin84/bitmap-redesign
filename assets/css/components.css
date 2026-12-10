@@ -281,6 +281,10 @@ body.nav-open .nav-toggle .icon-close { display: block; }
 .hero h1 { color: var(--c-white); max-width: 15ch; }
 .hero .kicker { margin-bottom: var(--s-5); }
 .hero__lead { margin-top: var(--s-5); max-width: 52ch; }
+.hero h1 .accent {
+  color: var(--c-scan-400);
+  text-shadow: 0 0 32px rgba(20, 227, 207, 0.35);
+}
 .hero__actions {
   display: flex;
   flex-wrap: wrap;
