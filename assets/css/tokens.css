@@ -1,0 +1,118 @@
+/* ==========================================================================
+   Bitmap Engineering — Design Tokens
+   A precise, technical design language: deep instrument-black surfaces,
+   one electric "scan" accent, grotesk display type, generous rhythm.
+   ========================================================================== */
+
+:root {
+  /* ---- Color: neutrals (cool, slightly blue-shifted) ---- */
+  --c-ink-950: #05080d;   /* page base (darkest) */
+  --c-ink-900: #0a0f16;   /* primary dark surface */
+  --c-ink-850: #0e141d;
+  --c-ink-800: #131b26;   /* raised dark panel */
+  --c-ink-700: #1c2634;   /* borders on dark */
+  --c-ink-600: #2a3648;   /* stronger borders */
+
+  --c-mist-50:  #f7f9fb;  /* light page base */
+  --c-mist-100: #eef2f6;
+  --c-mist-200: #e2e8f0;
+  --c-mist-300: #cbd5e1;
+  --c-mist-500: #64748b;  /* secondary text on light */
+  --c-mist-700: #334155;  /* body text on light */
+  --c-mist-900: #0f172a;  /* headings on light */
+
+  --c-white: #ffffff;
+
+  /* ---- Color: accent — "scan cyan" (machine-vision reticle glow) ---- */
+  --c-scan-300: #7dfff2;
+  --c-scan-400: #3dfce8;
+  --c-scan-500: #14e3cf;   /* primary accent */
+  --c-scan-600: #0bbfae;
+  --c-scan-700: #0a9488;
+
+  /* Secondary signal — amber, used sparingly (badges, highlights) */
+  --c-amber-400: #fbbf24;
+
+  /* Semantic */
+  --c-link-on-dark: var(--c-scan-400);
+  --c-link-on-light: #0a9488;
+
+  /* ---- Typography ---- */
+  --f-display: "Space Grotesk", "Inter", "Segoe UI", system-ui, sans-serif;
+  --f-body: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --f-mono: "IBM Plex Mono", "SFMono-Regular", ui-monospace, "Consolas", monospace;
+
+  /* Fluid type scale (clamp: min, preferred, max) */
+  --t-display-xl: clamp(3rem, 8.2vw, 6.5rem);     /* ~48→104 hero */
+  --t-display-l:  clamp(2.4rem, 5.6vw, 4.5rem);   /* ~38→72 section heroes */
+  --t-display-m:  clamp(2rem, 4vw, 3rem);         /* ~32→48 */
+  --t-h2:         clamp(1.6rem, 2.6vw, 2.25rem);  /* ~26→36 */
+  --t-h3:         clamp(1.25rem, 1.8vw, 1.5rem);  /* ~20→24 */
+  --t-h4:         1.125rem;                        /* 18 */
+  --t-lead:       clamp(1.0625rem, 1.4vw, 1.25rem);/* ~17→20 */
+  --t-body:       1rem;                            /* 16 */
+  --t-sm:         0.875rem;                        /* 14 */
+  --t-xs:         0.75rem;                         /* 12 */
+  --t-kicker:     0.75rem;                         /* 12, mono, tracked */
+
+  --lh-tight: 1.04;
+  --lh-snug: 1.2;
+  --lh-body: 1.65;
+
+  --tracking-display: -0.03em;
+  --tracking-kicker: 0.22em;
+
+  /* ---- Spacing scale (4px base) ---- */
+  --s-1: 0.25rem;
+  --s-2: 0.5rem;
+  --s-3: 0.75rem;
+  --s-4: 1rem;
+  --s-5: 1.5rem;
+  --s-6: 2rem;
+  --s-7: 3rem;
+  --s-8: 4rem;
+  --s-9: 6rem;
+  --s-10: 8rem;
+
+  /* Section rhythm */
+  --section-y: clamp(4.5rem, 9vw, 8rem);
+  --section-y-sm: clamp(3rem, 6vw, 5rem);
+
+  /* ---- Layout ---- */
+  --container: 76rem;          /* 1216px */
+  --container-narrow: 56rem;   /* 896px */
+  --gutter: clamp(1.25rem, 4vw, 2.5rem);
+  --nav-h: 4.25rem;
+
+  /* ---- Radii ---- */
+  --r-sm: 4px;
+  --r-md: 8px;
+  --r-lg: 14px;
+  --r-xl: 22px;
+  --r-full: 999px;
+
+  /* ---- Shadows / glows ---- */
+  --shadow-card: 0 1px 2px rgba(15, 23, 42, 0.06), 0 8px 24px rgba(15, 23, 42, 0.07);
+  --shadow-card-hover: 0 2px 4px rgba(15, 23, 42, 0.08), 0 16px 40px rgba(15, 23, 42, 0.12);
+  --shadow-pop: 0 24px 64px rgba(2, 6, 12, 0.55);
+  --glow-scan: 0 0 0 1px rgba(20, 227, 207, 0.35), 0 0 32px rgba(20, 227, 207, 0.14);
+
+  /* ---- Motion ---- */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-spring: cubic-bezier(0.34, 1.4, 0.64, 1);
+  --dur-fast: 160ms;
+  --dur-mid: 320ms;
+  --dur-slow: 640ms;
+
+  /* ---- Borders ---- */
+  --border-dark: 1px solid var(--c-ink-700);
+  --border-light: 1px solid var(--c-mist-200);
+}
+
+/* Dark-context element defaults used across both themes */
+:root {
+  --on-dark: #e6edf5;
+  --on-dark-dim: #93a4b8;
+  --on-light: var(--c-mist-700);
+  --on-light-dim: var(--c-mist-500);
+}
