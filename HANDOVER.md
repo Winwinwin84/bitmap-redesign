@@ -1,0 +1,112 @@
+# Handover — Bitmap Engineering Redesign
+
+Session: 2026-12-11 overnight (autonomous). Repo: https://github.com/Winwinwin84/bitmap-redesign
+Open `index.html` directly — everything works from `file://` (relative paths, no build).
+
+## What was built
+
+A 5-page static site (index / products / services / about / contact) in plain
+HTML/CSS/JS with a token-based design system:
+
+- `assets/css/tokens.css` — all colors, fluid type scale, spacing, radii, shadows, motion
+- `assets/css/base.css` — reset, themes (dark/light tiles), reveal motion, reticle motif
+- `assets/css/components.css` — nav, buttons, cards, hero viewport, family bar, stats,
+  timeline, forms, footer, scroll-progress
+- `assets/js/main.js` — sticky nav, mobile menu, scroll-reveal (IO + fallback), progress
+  bar, form stub, hero parallax (~120 lines, zero deps)
+- `research/benchmark-analysis.md` — critique of Hikrobotics / Basler / Apple / Xiaomi MY
+- `research/content-inventory.md` — every fact extracted from the live bitmap.com.my
+- `DESIGN-NOTES.md` — full assumptions log (read this second)
+
+## Key design decisions
+
+1. **"Instrument panel" concept.** Deep ink surfaces + one scan-cyan accent + monospace
+   HUD micro-labels + camera-reticle corner brackets (the brand motif, used in the logo,
+   hero viewport, card hover frames and section kickers). Chosen to sit next to
+   Basler/Hikrobotics without copying their light-corporate look.
+2. **Hybrid positioning is the spine.** Hero says "components *and* systems"; a dedicated
+   "hybrid advantage" split section on the homepage states it in one sentence; the footer
+   repeats it. Success criterion #2 is addressed head-on.
+3. **Apple-style rhythm, Basler structure.** Alternating dark/light full-bleed sections,
+   one idea each; product-family bar under the hero (Basler pattern); rigid card anatomy
+   (Xiaomi discipline); trust built from verifiable facts only (SSM no., dates, offices).
+4. **All visuals are generated** (CSS/SVG): hero "inspection viewport" with scanline +
+   target-lock animation, 10 hand-drawn category line-art icons, schematic map
+   placeholder. No copyrighted photos anywhere.
+5. **Copy was rewritten** from the original (which contained typos and lorem-ipsum
+   filler) into outcome-led B2B English. Facts unchanged; original text preserved in
+   `research/content-inventory.md` for diffing.
+
+## QA performed (and results)
+
+- **Lighthouse on all 5 pages: 100 / 100 / 100** (a11y / best-practices / SEO). Two
+  contrast failures and a heading-order issue found in pass 1 were fixed (AA-safe teal
+  `#0f766e` for small text on light; footer h4→h3; button specificity vs nav links).
+- **Responsive:** verified programmatically at 375/768/1024/1440 — zero horizontal
+  overflow on every page; grids collapse 4→2→1; nav switches to hamburger ≤900px.
+- **Interactions verified in-browser:** mobile menu open/close + aria state, contact
+  form stub (shows status, resets), scroll-progress bar, anchor scroll offset (88px,
+  clears fixed nav), scroll-reveal (with a scroll-event fallback added after finding
+  IO callbacks can be throttled in hidden tabs).
+- **Links:** every internal href on all pages fetched and verified (all resolve).
+- **Console:** zero JS errors on all pages.
+
+## Honest limitations / what's rough
+
+1. **No visual screenshots in the QA loop.** The desktop browser window was not visible
+   during the session, so the screenshot-based art-director pass wasn't possible; QA was
+   done programmatically (layout metrics, Lighthouse, computed styles) instead. Do a
+   visual once-over yourself in the morning — the layout math is right, but taste-check
+   the hero and product grid at 1440px.
+2. **Copy is my rewrite.** Tone is confident-technical. Some claims need your eyes:
+   - "Basler camera partner / full Basler range" — evidenced by the live shop's 12 Basler
+     lines, but confirm the partnership wording you're allowed to use.
+   - Industries list (semiconductor, solar/battery, etc.) is inferred from your market —
+     trim to what you actually serve.
+   - "Bench-tested in our KL lab" / "test lab & training centre" — based on the 2017
+     8Trium description; confirm current capability at Emporis.
+   - Opening hours "Mon–Fri 9:00–18:00" is a placeholder.
+3. **No phone numbers** anywhere (none published on the current site — I didn't invent
+   any). Add real ones to contact.html when available.
+4. **Category spec chips** (e.g. "2–8 channels", "VGA→25MP") describe the category
+   generically, not your exact stock. Verify.
+5. **No SKU-level product pages** — the old shop's ~24 products were mostly "read more"
+   stubs; category pages are the right granularity until real product data exists.
+6. **News section omitted** (old nav had it, but the page had no real content).
+7. **Map is a labeled placeholder**; Google Maps *links* work for both offices.
+8. **No og:image** (needs a real brand image); fonts need internet (system fallback is
+   decent but not identical).
+
+## Open questions for you
+
+1. Exact partner wording for Basler (and which other brands — lighting/lenses — are you
+   authorized to name?).
+2. Phone numbers for KL + Penang; do you want WhatsApp click-to-chat?
+3. Is the 8Trium → Emporis office history line accurate as written?
+4. Any real case studies / client logos (even anonymized: "a Bayan Lepas PCBA OEM")?
+   That would upgrade the trust section significantly.
+5. Do you want the old shop (WooCommerce cart) linked, or is quoting manual?
+
+## Suggested next iterations (numbered, in priority order)
+
+1. **Visual pass in a real browser** — morning review; adjust anything that feels off at
+   1440px and on an iPhone-sized viewport.
+2. **Add real phone/WhatsApp + fix hours** on contact page (5-minute change).
+3. **Case-study strip** on index (2–3 anonymized projects with before/after metrics).
+4. **SKU product pages** with real specs + a filterable catalogue once product data is
+   exported from the old WooCommerce shop.
+5. **og:image + twitter card** using a rendered hero card (1200×630).
+6. **News/insights page** — even 3 short posts would revive the old News nav item and
+   help SEO.
+7. **Wire the contact form** to a backend (Formspree/Netlify forms or a PHP mailer on
+   your host) and add honeypot + hCaptcha.
+8. **Embed real Google Maps** iframe in the placeholder slot on contact.html.
+9. **Language pass with a colleague** (Bahasa Malaysia greeting line "Selamat datang"
+   could be a nice local touch in the hero meta strip).
+10. **Deploy**: GitHub Pages works as-is (add .nojekyll — already included) or any static
+    host; then point bitmap.com.my.
+
+## Git history
+
+Commit-per-iteration as requested: research → design system → v1 pages → a11y fixes →
+motion/polish passes → docs. `git log --oneline` tells the story.

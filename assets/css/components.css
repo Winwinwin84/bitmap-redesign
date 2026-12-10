@@ -291,7 +291,7 @@ body.nav-open .nav-toggle .icon-close { display: block; }
   display: flex;
   flex-wrap: wrap;
   gap: var(--s-3) var(--s-6);
-  margin-top: var(--s-8);
+  margin-top: var(--s-7);
   padding-top: var(--s-5);
   border-top: 1px solid var(--c-ink-700);
   font-family: var(--f-mono);
@@ -309,6 +309,9 @@ body.nav-open .nav-toggle .icon-close { display: block; }
 }
 @media (max-width: 980px) {
   .hero__grid { grid-template-columns: 1fr; }
+  .hero__visual { max-width: 560px; }
+}
+@media (max-width: 640px) {
   .hero__visual { display: none; }
 }
 
@@ -621,6 +624,7 @@ body.nav-open .nav-toggle .icon-close { display: block; }
   letter-spacing: -0.03em;
   color: var(--c-white);
   line-height: 1.1;
+  font-variant-numeric: tabular-nums;
 }
 .stat__num .accent { font-size: 0.6em; }
 .stat__label {

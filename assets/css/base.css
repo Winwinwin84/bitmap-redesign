@@ -125,11 +125,12 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 }
 .theme-dark .kicker, .theme-darker .kicker { color: var(--c-scan-400); }
 
-.display-xl { font-size: var(--t-display-xl); line-height: var(--lh-tight); font-weight: 700; }
+.display-xl { font-size: var(--t-display-xl); line-height: var(--lh-tight); font-weight: 700; letter-spacing: -0.035em; }
 .display-l  { font-size: var(--t-display-l); line-height: 1.06; font-weight: 700; }
 .display-m  { font-size: var(--t-display-m); }
 .h2 { font-size: var(--t-h2); }
 .h3 { font-size: var(--t-h3); }
+.h4 { font-size: var(--t-h4); }
 
 .lead {
   font-size: var(--t-lead);
