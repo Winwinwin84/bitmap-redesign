@@ -38,14 +38,17 @@
     if (href === path) a.classList.add("is-active");
   });
 
-  /* ---- Scroll reveal ---- */
+  /* ---- Scroll reveal (IntersectionObserver + scroll fallback) ---- */
   var revealEls = document.querySelectorAll("[data-reveal]");
+  function showEl(el) {
+    el.classList.add("is-visible");
+  }
   if ("IntersectionObserver" in window && revealEls.length) {
     var io = new IntersectionObserver(
       function (entries) {
         entries.forEach(function (e) {
           if (e.isIntersecting) {
-            e.target.classList.add("is-visible");
+            showEl(e.target);
             io.unobserve(e.target);
           }
         });
@@ -57,8 +60,20 @@
       if (d) el.style.setProperty("--reveal-delay", d + "ms");
       io.observe(el);
     });
+    // Fallback: also reveal on scroll in case IO callbacks are throttled
+    window.addEventListener("scroll", function () {
+      var vh = window.innerHeight;
+      revealEls.forEach(function (el) {
+        if (el.classList.contains("is-visible")) return;
+        var r = el.getBoundingClientRect();
+        if (r.top < vh * 0.92 && r.bottom > 0) {
+          showEl(el);
+          io.unobserve(el);
+        }
+      });
+    }, { passive: true });
   } else {
-    revealEls.forEach(function (el) { el.classList.add("is-visible"); });
+    revealEls.forEach(showEl);
   }
 
   /* ---- Footer year ---- */
