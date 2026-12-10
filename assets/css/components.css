@@ -2,6 +2,19 @@
    Bitmap Engineering — Components: nav, buttons, cards, hero, footer, forms
    ========================================================================== */
 
+/* Scroll progress hairline */
+.scroll-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 2px;
+  width: 0;
+  z-index: 110;
+  background: linear-gradient(90deg, var(--c-scan-600), var(--c-scan-400));
+  box-shadow: 0 0 12px rgba(20, 227, 207, 0.55);
+  pointer-events: none;
+}
+
 /* --------------------------------------------------------------------------
    Buttons
    -------------------------------------------------------------------------- */
@@ -310,6 +323,7 @@ body.nav-open .nav-toggle .icon-close { display: block; }
     linear-gradient(180deg, var(--c-ink-850), var(--c-ink-900));
   box-shadow: var(--shadow-pop);
   overflow: hidden;
+  transition: transform var(--dur-fast) linear;
 }
 .viewport__grid {
   position: absolute;
@@ -460,6 +474,27 @@ body.nav-open .nav-toggle .icon-close { display: block; }
   position: relative;
   overflow: hidden;
 }
+/* Reticle frame appears on hover — brand motif micro-interaction */
+.card__visual::before {
+  content: "";
+  position: absolute;
+  inset: 16px;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity var(--dur-mid) var(--ease-out);
+  background:
+    linear-gradient(var(--c-scan-500), var(--c-scan-500)) top left / 16px 2px,
+    linear-gradient(var(--c-scan-500), var(--c-scan-500)) top left / 2px 16px,
+    linear-gradient(var(--c-scan-500), var(--c-scan-500)) top right / 16px 2px,
+    linear-gradient(var(--c-scan-500), var(--c-scan-500)) top right / 2px 16px,
+    linear-gradient(var(--c-scan-500), var(--c-scan-500)) bottom left / 16px 2px,
+    linear-gradient(var(--c-scan-500), var(--c-scan-500)) bottom left / 2px 16px,
+    linear-gradient(var(--c-scan-500), var(--c-scan-500)) bottom right / 16px 2px,
+    linear-gradient(var(--c-scan-500), var(--c-scan-500)) bottom right / 2px 16px;
+  background-repeat: no-repeat;
+}
+.card:hover .card__visual::before,
+.card:focus-visible .card__visual::before { opacity: 0.85; }
 .card__visual svg { width: 58%; height: auto; }
 .card__body {
   display: flex;
@@ -470,7 +505,7 @@ body.nav-open .nav-toggle .icon-close { display: block; }
 }
 .card__title {
   font-family: var(--f-display);
-  font-size: var(--t-h4);
+  font-size: 1.1875rem;
   font-weight: 600;
   color: var(--c-mist-900);
   letter-spacing: -0.01em;
@@ -571,7 +606,14 @@ body.nav-open .nav-toggle .icon-close { display: block; }
 }
 @media (max-width: 900px) { .stats { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 520px) { .stats { grid-template-columns: 1fr 1fr; } }
-.stat { padding: var(--s-6) var(--s-5); border: 1px solid var(--c-ink-700); border-radius: var(--r-lg); background: var(--c-ink-850); }
+.stat {
+  padding: var(--s-6) var(--s-5);
+  border: 1px solid var(--c-ink-700);
+  border-radius: var(--r-lg);
+  background: var(--c-ink-850);
+  transition: border-color var(--dur-mid) var(--ease-out), transform var(--dur-mid) var(--ease-out);
+}
+.stat:hover { border-color: var(--c-scan-700); transform: translateY(-3px); }
 .stat__num {
   font-family: var(--f-display);
   font-size: clamp(2rem, 3.4vw, 2.9rem);

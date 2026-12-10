@@ -3,11 +3,15 @@
   "use strict";
   document.documentElement.classList.add("js");
 
-  /* ---- Sticky nav state ---- */
+  /* ---- Sticky nav state + scroll progress ---- */
   var nav = document.querySelector(".site-nav");
+  var progress = document.querySelector(".scroll-progress");
   function onScroll() {
-    if (!nav) return;
-    nav.classList.toggle("is-scrolled", window.scrollY > 8);
+    if (nav) nav.classList.toggle("is-scrolled", window.scrollY > 8);
+    if (progress) {
+      var max = document.documentElement.scrollHeight - window.innerHeight;
+      progress.style.width = (max > 0 ? (window.scrollY / max) * 100 : 0) + "%";
+    }
   }
   window.addEventListener("scroll", onScroll, { passive: true });
   onScroll();
