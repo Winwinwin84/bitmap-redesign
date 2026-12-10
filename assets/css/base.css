@@ -112,7 +112,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   font-weight: 500;
   letter-spacing: var(--tracking-kicker);
   text-transform: uppercase;
-  color: var(--c-scan-600);
+  color: var(--c-scan-700);
 }
 .kicker::before {
   content: "";

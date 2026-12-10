@@ -32,12 +32,13 @@
 .btn .arrow { transition: transform var(--dur-fast) var(--ease-out); }
 .btn:hover .arrow { transform: translateX(3px); }
 
-/* Primary: electric scan fill — reads on both dark and light */
-.btn--primary {
+/* Primary: electric scan fill — reads on both dark and light.
+   Double-class keeps it above .nav-links a color rules. */
+.btn.btn--primary {
   background: var(--c-scan-500);
   color: var(--c-ink-950);
 }
-.btn--primary:hover {
+.btn.btn--primary:hover {
   background: var(--c-scan-400);
   box-shadow: var(--glow-scan);
 }
@@ -118,7 +119,7 @@
   letter-spacing: 0.08em;
   text-transform: uppercase;
 }
-.badge--scan { background: rgba(20, 227, 207, 0.14); color: var(--c-scan-600); }
+.badge--scan { background: rgba(20, 227, 207, 0.14); color: var(--c-scan-700); }
 .theme-dark .badge--scan, .theme-darker .badge--scan { color: var(--c-scan-300); }
 .badge--amber { background: rgba(251, 191, 36, 0.16); color: #b45309; }
 
@@ -522,7 +523,7 @@ body.nav-open .nav-toggle .icon-close { display: block; }
   font-family: var(--f-mono);
   font-size: var(--t-xs);
   letter-spacing: 0.18em;
-  color: var(--c-scan-600);
+  color: var(--c-scan-700);
 }
 .svc-card h3 { font-size: var(--t-h3); }
 .svc-card p { font-size: var(--t-sm); color: var(--on-light-dim); }
@@ -751,7 +752,7 @@ body.nav-open .nav-toggle .icon-close { display: block; }
 }
 @media (max-width: 900px) { .footer-grid { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 560px) { .footer-grid { grid-template-columns: 1fr; } }
-.footer-col h4 {
+.footer-col h3 {
   font-family: var(--f-mono);
   font-size: var(--t-xs);
   font-weight: 500;

@@ -28,14 +28,14 @@
   --c-scan-400: #3dfce8;
   --c-scan-500: #14e3cf;   /* primary accent */
   --c-scan-600: #0bbfae;
-  --c-scan-700: #0a9488;
+  --c-scan-700: #0f766e;   /* AA-safe teal for small text on light */
 
   /* Secondary signal — amber, used sparingly (badges, highlights) */
   --c-amber-400: #fbbf24;
 
   /* Semantic */
   --c-link-on-dark: var(--c-scan-400);
-  --c-link-on-light: #0a9488;
+  --c-link-on-light: #0f766e;
 
   /* ---- Typography ---- */
   --f-display: "Space Grotesk", "Inter", "Segoe UI", system-ui, sans-serif;
