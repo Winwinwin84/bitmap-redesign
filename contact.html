@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact — Bitmap Engineering Sdn Bhd, Kuala Lumpur &amp; Penang</title>
+<meta name="description" content="Contact Bitmap Engineering Sdn Bhd — sales@bitmap.com.my. Kuala Lumpur headquarters at Emporis, Kota Damansara and Penang office at Setia Triangle, Bayan Lepas. Get a quote or book a consultation.">
+<link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/tokens.css">
+<link rel="stylesheet" href="assets/css/base.css">
+<link rel="stylesheet" href="assets/css/components.css">
+<style>
+  /* Map placeholder — stylised schematic map, clearly a placeholder */
+  .map-ph {
+    position: relative;
+    aspect-ratio: 16 / 10;
+    border-radius: var(--r-lg);
+    border: 1px solid var(--c-mist-200);
+    overflow: hidden;
+    background:
+      linear-gradient(rgba(100, 116, 139, 0.16) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(100, 116, 139, 0.16) 1px, transparent 1px),
+      linear-gradient(160deg, #eef2f6, #e2e8f0);
+    background-size: 28px 28px, 28px 28px, cover;
+  }
+  .map-ph::before {
+    content: "";
+    position: absolute;
+    left: 12%; top: 62%;
+    width: 76%; height: 8px;
+    background: rgba(148, 163, 184, 0.5);
+    border-radius: 4px;
+    transform: rotate(-14deg);
+  }
+  .map-ph::after {
+    content: "";
+    position: absolute;
+    left: 20%; top: 22%;
+    width: 60%; height: 5px;
+    background: rgba(148, 163, 184, 0.38);
+    border-radius: 3px;
+    transform: rotate(7deg);
+  }
+  .map-ph__pin {
+    position: absolute;
+    left: 50%; top: 46%;
+    transform: translate(-50%, -100%);
+    z-index: 2;
+    text-align: center;
+  }
+  .map-ph__pin svg { width: 34px; height: 44px; margin-inline: auto; filter: drop-shadow(0 6px 10px rgba(15,23,42,.35)); }
+  .map-ph__pin span {
+    display: inline-block;
+    margin-top: 6px;
+    font-family: var(--f-mono);
+    font-size: var(--t-xs);
+    letter-spacing: 0.08em;
+    background: var(--c-ink-900);
+    color: #fff;
+    padding: 4px 10px;
+    border-radius: var(--r-sm);
+    white-space: nowrap;
+  }
+  .map-ph__note {
+    position: absolute;
+    right: 12px; bottom: 12px;
+    font-family: var(--f-mono);
+    font-size: 10px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--c-mist-500);
+    background: rgba(255,255,255,.8);
+    padding: 4px 8px;
+    border-radius: var(--r-sm);
+    border: 1px dashed var(--c-mist-300);
+  }
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-nav">
+  <div class="container site-nav__inner">
+    <a class="brand" href="index.html" aria-label="Bitmap Engineering — home">
+      <svg class="brand__mark" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+        <rect x="2" y="2" width="28" height="28" rx="6" stroke="#14e3cf" stroke-width="2"/>
+        <circle cx="16" cy="16" r="5.5" stroke="#e6edf5" stroke-width="2"/>
+        <circle cx="16" cy="16" r="1.6" fill="#14e3cf"/>
+        <path d="M16 2v5M16 25v5M2 16h5M25 16h5" stroke="#14e3cf" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+      <span>
+        <span class="brand__name">Bitmap Engineering</span>
+        <span class="brand__sub">Machine Vision</span>
+      </span>
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="products.html">Products</a>
+      <a href="services.html">Services</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a class="btn btn--primary btn--sm nav-cta" href="contact.html">Get a quote</a>
+    </nav>
+    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+      <svg class="icon-open" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="page-hero bg-grid">
+  <div class="container">
+    <span class="kicker" data-reveal>Contact us</span>
+    <h1 class="display-l" data-reveal data-reveal-delay="60">Tell us about the problem, not the product</h1>
+    <p class="lead" data-reveal data-reveal-delay="120">
+      Describe your part, your defect, your cycle time — or just send a sample.
+      We provide the full range of machine-vision services to our clients. Contact us
+      today to get in touch.
+    </p>
+    <nav class="breadcrumb" aria-label="Breadcrumb" data-reveal data-reveal-delay="180">
+      <a href="index.html">Home</a> / Contact us
+    </nav>
+  </div>
+</section>
+
+<!-- ==================== FORM + INFO ==================== -->
+<section class="section theme-light">
+  <div class="container split split--wide-left" style="align-items:start">
+    <div data-reveal>
+      <div class="section-head" style="margin-bottom:var(--s-6)">
+        <span class="kicker">Send an enquiry</span>
+        <h2 class="h2" style="margin-top:var(--s-4)">We reply within one business day</h2>
+      </div>
+      <form class="form" data-contact-form novalidate>
+        <div class="form__row">
+          <div class="field">
+            <label for="f-name">Name *</label>
+            <input id="f-name" name="name" type="text" autocomplete="name" required placeholder="Your full name">
+          </div>
+          <div class="field">
+            <label for="f-company">Company *</label>
+            <input id="f-company" name="company" type="text" autocomplete="organization" required placeholder="Company / factory">
+          </div>
+        </div>
+        <div class="form__row">
+          <div class="field">
+            <label for="f-email">Email *</label>
+            <input id="f-email" name="email" type="email" autocomplete="email" required placeholder="you@company.com">
+          </div>
+          <div class="field">
+            <label for="f-phone">Phone</label>
+            <input id="f-phone" name="phone" type="tel" autocomplete="tel" placeholder="+60 12-345 6789">
+          </div>
+        </div>
+        <div class="field">
+          <label for="f-type">Enquiry type *</label>
+          <select id="f-type" name="type" required>
+            <option value="" selected disabled>Choose one…</option>
+            <option value="component">Component</option>
+            <option value="service">Service</option>
+            <option value="system-integration">System Integration</option>
+            <option value="others">Others</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="f-msg">Your requirement *</label>
+          <textarea id="f-msg" name="message" required placeholder="What are you inspecting? What is the defect or measurement? Line speed, part size, environment…"></textarea>
+        </div>
+        <div>
+          <button class="btn btn--primary btn--lg" type="submit">Send enquiry <span class="arrow">→</span></button>
+        </div>
+        <p class="form__note">* Required. Your email will be kept safe and sound — we never share your details.</p>
+        <div class="form__status" role="status" aria-live="polite"></div>
+      </form>
+    </div>
+
+    <aside data-reveal data-reveal-delay="100">
+      <div class="section-head" style="margin-bottom:var(--s-6)">
+        <span class="kicker">Direct lines</span>
+        <h2 class="h2" style="margin-top:var(--s-4)">Prefer email?</h2>
+      </div>
+      <div class="grid" style="gap:var(--s-4)">
+        <a class="card" href="mailto:sales@bitmap.com.my" style="text-decoration:none">
+          <div class="card__body" style="flex-direction:row; gap:var(--s-4); align-items:center">
+            <div class="icon-tile" style="flex:none">
+              <svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+            </div>
+            <div>
+              <div class="card__title" style="font-size:var(--t-body)">sales@bitmap.com.my</div>
+              <p class="card__desc">Quotes, feasibility questions, support</p>
+            </div>
+          </div>
+        </a>
+        <div class="card">
+          <div class="card__body" style="flex-direction:row; gap:var(--s-4); align-items:center">
+            <div class="icon-tile" style="flex:none">
+              <svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2" stroke-linecap="round"/></svg>
+            </div>
+            <div>
+              <div class="card__title" style="font-size:var(--t-body)">Mon–Fri · 9:00–18:00</div>
+              <p class="card__desc">Malaysian time (GMT+8). Lab trials by appointment.</p>
+            </div>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card__body" style="flex-direction:row; gap:var(--s-4); align-items:center">
+            <div class="icon-tile" style="flex:none">
+              <svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><path d="M12 21s-7-5.5-7-11a7 7 0 1 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+            </div>
+            <div>
+              <div class="card__title" style="font-size:var(--t-body)">Visit the lab</div>
+              <p class="card__desc">Bring samples to Kota Damansara — we'll run a trial.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<!-- ==================== OFFICES ==================== -->
+<section class="section theme-white" id="offices">
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <span class="kicker">Offices</span>
+      <h2 class="display-m" style="margin-top:var(--s-4)">Two offices, one team</h2>
+    </div>
+    <div class="grid grid-2">
+      <div class="card" data-reveal>
+        <div class="card__body">
+          <span class="badge badge--scan">Headquarters</span>
+          <h3 class="h3" style="margin-top:var(--s-2)">Kuala Lumpur — Emporis, Kota Damansara</h3>
+          <p class="card__desc" style="font-size:var(--t-body); color:var(--on-light); margin-top:var(--s-3)">
+            S-03-06, Emporis, Persiaran Surian,<br>
+            Seksyen 3, Taman Sains Selangor,<br>
+            47810 Kota Damansara, Malaysia
+          </p>
+          <p class="card__desc">Sales · Engineering · Test lab · Training centre · Warehouse</p>
+          <div class="card__foot">
+            <a class="link-arrow" href="https://www.google.com/maps/search/?api=1&query=Emporis+Persiaran+Surian+Kota+Damansara" target="_blank" rel="noopener">Open in Google Maps <span class="arrow">→</span></a>
+          </div>
+        </div>
+      </div>
+      <div class="card" data-reveal data-reveal-delay="80">
+        <div class="card__body">
+          <span class="badge badge--scan">Northern region</span>
+          <h3 class="h3" style="margin-top:var(--s-2)">Penang — Setia Triangle, Bayan Lepas</h3>
+          <p class="card__desc" style="font-size:var(--t-body); color:var(--on-light); margin-top:var(--s-3)">
+            R-02-12, Setia Triangle,<br>
+            Persiaran Kelicap,<br>
+            11900 Bayan Lepas, Pulau Pinang, Malaysia
+          </p>
+          <p class="card__desc">Serving the Bayan Lepas free-zone and northern electronics manufacturers.</p>
+          <div class="card__foot">
+            <a class="link-arrow" href="https://www.google.com/maps/search/?api=1&query=Setia+Triangle+Persiaran+Kelicap+Bayan+Lepas" target="_blank" rel="noopener">Open in Google Maps <span class="arrow">→</span></a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div style="margin-top:var(--s-7)" data-reveal>
+      <div class="map-ph" role="img" aria-label="Map placeholder showing the Kuala Lumpur headquarters location">
+        <div class="map-ph__pin">
+          <svg viewBox="0 0 34 44" fill="none">
+            <path d="M17 43s14-13.5 14-25A14 14 0 0 0 3 18C3 29.5 17 43 17 43z" fill="#0a0f16"/>
+            <circle cx="17" cy="17" r="6" fill="none" stroke="#14e3cf" stroke-width="2.5"/>
+            <circle cx="17" cy="17" r="1.8" fill="#14e3cf"/>
+          </svg>
+          <span>Bitmap HQ · Kota Damansara</span>
+        </div>
+        <span class="map-ph__note">Map placeholder — embed Google Maps here</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= CTA ======================= -->
+<section class="cta-band theme-dark bg-glow">
+  <div class="container cta-band__inner">
+    <div data-reveal>
+      <span class="kicker">Response promise</span>
+      <h2 class="display-m" style="margin-top:var(--s-4)">Engineers read every enquiry</h2>
+      <p class="lead" style="margin-top:var(--s-4)">No call-centre scripts. Your message reaches the people who design the systems.</p>
+    </div>
+    <div class="btn-row" data-reveal data-reveal-delay="100">
+      <a class="btn btn--primary btn--lg" href="mailto:sales@bitmap.com.my">Email sales@bitmap.com.my <span class="arrow">→</span></a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col footer-brand">
+        <a class="brand" href="index.html" aria-label="Bitmap Engineering — home">
+          <svg class="brand__mark" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+            <rect x="2" y="2" width="28" height="28" rx="6" stroke="#14e3cf" stroke-width="2"/>
+            <circle cx="16" cy="16" r="5.5" stroke="#e6edf5" stroke-width="2"/>
+            <circle cx="16" cy="16" r="1.6" fill="#14e3cf"/>
+            <path d="M16 2v5M16 25v5M2 16h5M25 16h5" stroke="#14e3cf" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+          <span>
+            <span class="brand__name">Bitmap Engineering</span>
+            <span class="brand__sub">Machine Vision</span>
+          </span>
+        </a>
+        <p>The hybrid machine-vision company — components trading and system integration under one roof, since 2016.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Products</h4>
+        <ul>
+          <li><a href="products.html#cameras">Cameras</a></li>
+          <li><a href="products.html#lenses">Lenses</a></li>
+          <li><a href="products.html#illumination">Illumination</a></li>
+          <li><a href="products.html#acquisition">Acquisition</a></li>
+          <li><a href="products.html#software">Software</a></li>
+          <li><a href="products.html">All categories →</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="services.html#system-integration">System Integration</a></li>
+          <li><a href="services.html#vision-modules">Vision Modules</a></li>
+          <li><a href="services.html#software-development">Software Development</a></li>
+          <li><a href="services.html#algorithm-development">Algorithm (DLL)</a></li>
+          <li><a href="services.html#consultation">Consultation</a></li>
+          <li><a href="services.html#training">Training</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="about.html">About us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="mailto:sales@bitmap.com.my">sales@bitmap.com.my</a></li>
+          <li><a href="contact.html#offices">KL &amp; Penang offices</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-legal">
+      <span>© <span data-year>2026</span> Bitmap Engineering Sdn Bhd. All rights reserved.</span>
+      <span>Bitmap Engineering Sdn Bhd · 201601025332 (1196271-A)</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>

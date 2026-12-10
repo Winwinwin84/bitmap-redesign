@@ -793,3 +793,23 @@ body.nav-open .nav-toggle .icon-close { display: block; }
   border: 1px solid rgba(20, 227, 207, 0.35);
 }
 .icon-tile svg { width: 22px; height: 22px; stroke: var(--c-scan-500); }
+
+/* Spec bullet lines used on product detail splits */
+.spec-line {
+  position: relative;
+  padding-left: 1.6em;
+  font-size: var(--t-sm);
+  color: var(--on-light);
+  line-height: 1.55;
+}
+.spec-line::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.42em;
+  width: 10px;
+  height: 10px;
+  border: 1.5px solid var(--c-scan-600);
+  border-radius: 2px;
+}
+.theme-dark .spec-line, .theme-darker .spec-line { color: var(--on-dark); }
