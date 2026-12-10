@@ -120,7 +120,7 @@
   text-transform: uppercase;
 }
 .badge--scan { background: rgba(20, 227, 207, 0.14); color: var(--c-scan-700); }
-.theme-dark .badge--scan, .theme-darker .badge--scan { color: var(--c-scan-300); }
+.theme-dark .badge--scan, .theme-darker .badge--scan, .card--dark .badge--scan { color: var(--c-scan-300); }
 .badge--amber { background: rgba(251, 191, 36, 0.16); color: #b45309; }
 
 /* --------------------------------------------------------------------------
