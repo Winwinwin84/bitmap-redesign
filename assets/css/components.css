@@ -254,7 +254,7 @@
   background: var(--c-white);
   color: #0d7a44;
   font-family: var(--f-mono);
-  font-size: 0.66rem;
+  font-size: calc(0.66rem + 2px);
   font-weight: 500;
   letter-spacing: 0.06em;
   transition: background var(--dur-fast) var(--ease-out), color var(--dur-fast) var(--ease-out), transform var(--dur-fast) var(--ease-out);
