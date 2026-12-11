@@ -840,6 +840,10 @@ body.nav-open .nav-toggle .icon-close { display: block; }
 .section-head { max-width: 62ch; margin-bottom: var(--s-7); }
 .section-head .kicker { margin-bottom: var(--s-4); }
 .section-head .lead { margin-top: var(--s-4); }
+/* container whose width headings should measure against */
+.container--measure { container-type: inline-size; }
+/* single-line heading that can never exceed the container width */
+.fit-line { white-space: nowrap; font-size: min(var(--t-display-l), 9.4cqi); }
 
 /* --------------------------------------------------------------------------
    Stats / trust — white tiles on grey
