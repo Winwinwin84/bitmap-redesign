@@ -912,14 +912,14 @@ body.nav-open .nav-toggle .icon-close { display: block; }
   overflow: hidden;
   background: var(--c-mist-50);
   color: var(--on-light);
-  padding-top: calc(var(--nav-h) + clamp(4rem, 9vw, 7rem));
-  padding-bottom: clamp(3.25rem, 7vw, 5.5rem);
+  padding-top: calc(var(--nav-h) + clamp(2.5rem, 5vw, 4rem));
+  padding-bottom: clamp(2rem, 4vw, 3rem);
 }
 .page-hero h1 { color: var(--c-mist-900); max-width: 20ch; }
 .page-hero .kicker { margin-bottom: var(--s-4); }
 .page-hero .lead { margin-top: var(--s-5); }
 .page-hero .breadcrumb {
-  margin-top: var(--s-7);
+  margin-top: var(--s-5);
   font-family: var(--f-mono);
   font-size: var(--t-xs);
   letter-spacing: 0.1em;
