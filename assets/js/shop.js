@@ -138,9 +138,7 @@
     var attrs = (db.cardAttributes || [])
       .map(function (k) { return p.attributes && p.attributes[k] ? { k: k, v: p.attributes[k] } : null; })
       .filter(Boolean).slice(0, 4);
-    var price = p.price
-      ? '<span class="pcard__price">' + esc(p.price) + "</span>"
-      : '<span class="pcard__price pcard__price--quote">Request quote</span>';
+    var price = p.price ? '<span class="pcard__price">' + esc(p.price) + "</span>" : "";
     var pimg = window.CatalogStore.firstImage(p);
     var visual = pimg
       ? '<div class="pcard__visual">' +
@@ -160,7 +158,7 @@
         return "<div><dt>" + esc(a.k.toUpperCase()) + "</dt><dd>" + esc(a.v) + "</dd></div>";
       }).join("") +
       "</dl>" +
-      '<div class="pcard__foot">' + price + "</div></article>";
+      (p.price ? '<div class="pcard__foot">' + price + "</div>" : "") + "</article>";
   }
 
   function renderGrid() {
