@@ -1,0 +1,62 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 5 0 R /F2 6 0 R /F3 7 0 R >> >> /Contents 4 0 R >>
+endobj
+4 0 obj
+<< /Length 2051 >>
+stream
+/F2 20 Tf 1 0 0 1 56 766 Tm (Machine vision lighting basics) Tj
+/F2 12 Tf 1 0 0 1 56 742 Tm (Lighting decides the inspection. Choose it before the camera.) Tj
+/F1 10 Tf 1 0 0 1 56 727 Tm (The five geometries you will use 90% of the time:) Tj
+/F2 12 Tf 1 0 0 1 56 703 Tm (Bright field) Tj
+/F1 10 Tf 1 0 0 1 56 688 Tm (Diffuse light from near the lens axis. Flat reflective surfaces; scratches and) Tj
+/F1 10 Tf 1 0 0 1 56 673 Tm (marks show as dark breaks in the bright reflection.) Tj
+/F2 12 Tf 1 0 0 1 56 649 Tm (Dark field) Tj
+/F1 10 Tf 1 0 0 1 56 634 Tm (Low-angle light from the sides. A flat mirror-like surface reflects away from the) Tj
+/F1 10 Tf 1 0 0 1 56 619 Tm (lens and stays dark; scratches, edges and etched marks scatter INTO the lens and glow.) Tj
+/F2 12 Tf 1 0 0 1 56 595 Tm (Dome / diffuse) Tj
+/F1 10 Tf 1 0 0 1 56 580 Tm (Curved or shiny parts \(bottles, connectors, stamped metal\) that glare under direct light.) Tj
+/F2 12 Tf 1 0 0 1 56 556 Tm (Coaxial) Tj
+/F1 10 Tf 1 0 0 1 56 541 Tm (Light travels along the lens axis and bounces straight back. Perfect for flat glossy) Tj
+/F1 10 Tf 1 0 0 1 56 526 Tm (surfaces, laser-etched marks and Solder defects on shiny pads.) Tj
+/F2 12 Tf 1 0 0 1 56 502 Tm (Backlight) Tj
+/F1 10 Tf 1 0 0 1 56 487 Tm (Part silhouetted against a bright panel. The cheapest way to measure edges, presence,) Tj
+/F1 10 Tf 1 0 0 1 56 472 Tm (and dimensions accurately.) Tj
+/F2 12 Tf 1 0 0 1 56 448 Tm (Colour rules) Tj
+/F1 10 Tf 1 0 0 1 68 434 Tm ("  A feature disappears under light of its own colour and darkens under its opposite:) Tj
+/F1 10 Tf 1 0 0 1 68 420 Tm ("  red text on a black label? Use red light to make the text vanish, blue to darken it.) Tj
+/F1 10 Tf 1 0 0 1 68 406 Tm ("  Shorter wavelengths \(blue, UV\) scatter harder off micro-defects - better for hairline scratches.) Tj
+/F1 10 Tf 1 0 0 1 68 392 Tm ("  A band-pass filter on the lens kills all light colours you did not illuminate with.) Tj
+/F1 8 Tf 1 0 0 1 56 380 Tm (Bitmap Engineering Sdn Bhd - bitmap.com.my - sales@bitmap.com.my) Tj
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+7 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000261 00000 n 
+0000002364 00000 n 
+0000002434 00000 n 
+0000002509 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+2577
+%%EOF

@@ -1,0 +1,60 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 5 0 R /F2 6 0 R /F3 7 0 R >> >> /Contents 4 0 R >>
+endobj
+4 0 obj
+<< /Length 1806 >>
+stream
+/F2 20 Tf 1 0 0 1 56 766 Tm (Camera interfaces compared) Tj
+/F2 12 Tf 1 0 0 1 56 742 Tm (GigE Vision  |  10GigE  |  USB3 Vision  |  Camera Link) Tj
+/F2 12 Tf 1 0 0 1 56 718 Tm (GigE Vision) Tj
+/F1 10 Tf 1 0 0 1 56 703 Tm (1 Gbps \(~110 MB/s\). Up to 100 m over ordinary Cat5e/Cat6.) Tj
+/F1 10 Tf 1 0 0 1 56 688 Tm (Best default: long cables, many cameras on one switch, standard IT parts.) Tj
+/F1 10 Tf 1 0 0 1 56 673 Tm (Slightly higher trigger jitter than the others; fine for most inspections.) Tj
+/F2 12 Tf 1 0 0 1 56 649 Tm (10GigE) Tj
+/F1 10 Tf 1 0 0 1 56 634 Tm (~10 Gbps \(~1.1 GB/s\). Same 100 m Ethernet cabling, needs a 10G NIC/switch.) Tj
+/F1 10 Tf 1 0 0 1 56 619 Tm (For high-resolution, high-frame-rate cameras far from the PC.) Tj
+/F2 12 Tf 1 0 0 1 56 595 Tm (USB3 Vision) Tj
+/F1 10 Tf 1 0 0 1 56 580 Tm (~5 Gbps \(~350-450 MB/s real\). Practical cable 3-5 m \(active cables to ~8 m\).) Tj
+/F1 10 Tf 1 0 0 1 56 565 Tm (High bandwidth at short range; plug and play on any industrial PC.) Tj
+/F2 12 Tf 1 0 0 1 56 541 Tm (Camera Link) Tj
+/F1 10 Tf 1 0 0 1 56 526 Tm (Base 2.1 / Medium 4.2 / Full 6.8 Gbps. Needs a frame grabber card in the PC.) Tj
+/F1 10 Tf 1 0 0 1 56 511 Tm (Deterministic hardware triggering for very fast lines; cables ~10 m max.) Tj
+/F2 12 Tf 1 0 0 1 56 487 Tm (Quick chooser) Tj
+/F3 10 Tf 1 0 0 1 68 473 Tm (Camera more than 5 m from the PC?            -> GigE or 10GigE) Tj
+/F3 10 Tf 1 0 0 1 68 459 Tm (Close, fast, one camera?                     -> USB3 Vision) Tj
+/F3 10 Tf 1 0 0 1 68 445 Tm (Many cameras over long runs?                -> GigE on a managed switch) Tj
+/F3 10 Tf 1 0 0 1 68 431 Tm (Very high speed with hard real-time trigger? -> Camera Link or 10GigE) Tj
+/F1 8 Tf 1 0 0 1 56 419 Tm (Bitmap Engineering Sdn Bhd - bitmap.com.my - sales@bitmap.com.my) Tj
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+7 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000261 00000 n 
+0000002119 00000 n 
+0000002189 00000 n 
+0000002264 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+2332
+%%EOF

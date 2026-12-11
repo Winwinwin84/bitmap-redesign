@@ -1,0 +1,58 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 5 0 R /F2 6 0 R /F3 7 0 R >> >> /Contents 4 0 R >>
+endobj
+4 0 obj
+<< /Length 1839 >>
+stream
+/F2 20 Tf 1 0 0 1 56 766 Tm (Camera resolution cheat sheet) Tj
+/F2 12 Tf 1 0 0 1 56 742 Tm (How many megapixels do you actually need?) Tj
+/F1 10 Tf 1 0 0 1 56 727 Tm (The only formula that matters:) Tj
+/F3 10 Tf 1 0 0 1 68 713 Tm (mm per pixel  =  field of view \(mm\)  /  sensor width \(px\)) Tj
+/F1 10 Tf 1 0 0 1 56 698 Tm (Rule of thumb: to MEASURE a feature you need about 1.5-2 pixels across it.) Tj
+/F1 10 Tf 1 0 0 1 56 683 Tm (To reliably DETECT a defect, budget 2-3 pixels across the defect size.) Tj
+/F2 12 Tf 1 0 0 1 56 659 Tm (Worked examples \(square FOV, 2 px per feature\):) Tj
+/F3 10 Tf 1 0 0 1 68 645 Tm (FOV 500 mm, smallest defect 2 mm    ->  1.0 mm/px  ->  ~0.3 MP camera) Tj
+/F3 10 Tf 1 0 0 1 68 631 Tm (FOV 100 mm, smallest defect 0.5 mm  ->  0.25 mm/px ->  ~0.3 MP camera) Tj
+/F3 10 Tf 1 0 0 1 68 617 Tm (FOV 50 mm, smallest defect 0.1 mm   ->  0.05 mm/px ->  ~1 MP camera) Tj
+/F3 10 Tf 1 0 0 1 68 603 Tm (FOV 20 mm, smallest defect 0.02 mm  ->  0.01 mm/px ->  ~4 MP camera) Tj
+/F3 10 Tf 1 0 0 1 68 589 Tm (FOV 5 mm, smallest defect 0.005 mm  ->  0.0025 mm/px -> 12 MP+ / telecentric) Tj
+/F2 12 Tf 1 0 0 1 56 565 Tm (Don't forget:) Tj
+/F1 10 Tf 1 0 0 1 68 551 Tm ("  Higher resolution means lower frame rate. Check fps at full resolution, not binned.) Tj
+/F1 10 Tf 1 0 0 1 68 537 Tm ("  Leave ~10% margin: sensors are 4:3, your FOV may not be.) Tj
+/F1 10 Tf 1 0 0 1 68 523 Tm ("  Moving parts on a conveyor? A lower-res line scan camera often beats a fast area scan.) Tj
+/F1 10 Tf 1 0 0 1 68 509 Tm ("  Resolution is useless without optics that resolve it: check the lens MTF at the sensor pitch.) Tj
+/F1 10 Tf 1 0 0 1 68 495 Tm ("  Pixel size matters for sensitivity: small pixels on a small sensor need more light.) Tj
+/F1 8 Tf 1 0 0 1 56 483 Tm (Bitmap Engineering Sdn Bhd - bitmap.com.my - sales@bitmap.com.my) Tj
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+7 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000261 00000 n 
+0000002152 00000 n 
+0000002222 00000 n 
+0000002297 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+2365
+%%EOF

@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Knowledge — Machine Vision Guides &amp; Cheat Sheets | Bitmap Engineering</title>
+<meta name="description" content="Plain-language machine vision knowledge: camera resolution cheat sheets, lighting basics, interface comparisons and downloadable PDF guides from Bitmap Engineering.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Bitmap Engineering">
+<meta property="og:title" content="Knowledge — Machine Vision Guides &amp; Cheat Sheets | Bitmap Engineering">
+<meta property="og:description" content="Plain-language machine vision knowledge: camera resolution cheat sheets, lighting basics, interface comparisons and downloadable PDF guides from Bitmap Engineering.">
+<meta property="og:locale" content="en_MY">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@500;600&family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/tokens.css">
+<link rel="stylesheet" href="assets/css/base.css">
+<link rel="stylesheet" href="assets/css/components.css">
+</head>
+<body>
+<div class="scroll-progress" aria-hidden="true"></div>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-nav">
+  <div class="container site-nav__inner">
+    <a class="brand" href="index.html">
+      <span class="brand__word">BITMAP <span>Engineering</span></span>
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="services.html">Engineering Services</a>
+      <div class="nav-item has-mega">
+        <a href="products.html" class="mega-trigger" aria-expanded="false" aria-haspopup="true">Products<svg class="mega-caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <div class="mega" aria-label="Product categories">
+          <div class="container mega__inner mega__cats">
+            <p class="mega__head">Categories</p>
+            <a href="products.html#area-scan">Area Scan Camera</a>
+            <a href="products.html#line-scan">Line Scan Camera</a>
+            <a href="products.html#smart-camera">Smart Camera</a>
+            <a href="products.html#fixed-code">Fixed Code Reader</a>
+            <a href="products.html#handheld-code">Handheld Code Reader</a>
+            <a href="products.html#binocular-3d">Binocular Structured Light Stereo Camera</a>
+            <a href="products.html#3d-laser">3D Laser Profile Sensor</a>
+            <a href="products.html#3d-logistics">3D Cameras for Logistics</a>
+            <a href="products.html#ai-system">AI Training & Inference System</a>
+            <a href="products.html#vision-controller">Vision Controller</a>
+            <a href="products.html#vision-components">Vision Components</a>
+            <a href="products.html#lens">Lens</a>
+            <a href="products.html#light-source">Light Source</a>
+            <a href="products.html#software">Software</a>
+            <a href="products.html#accessories">Accessories</a>
+          </div>
+        </div>
+      </div>
+      <a href="applications.html">Applications</a>
+      <a href="knowledge.html">Knowledge</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <span class="nav-wa-group">
+        <a class="nav-wa" data-wa="kl" href="https://wa.me/60173319898" target="_blank" rel="noopener" aria-label="Chat with the KL (Kuala Lumpur) team on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg><span>KL</span></a>
+        <a class="nav-wa" data-wa="pg" href="https://wa.me/60173319898" target="_blank" rel="noopener" aria-label="Chat with the PG (Penang) team on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg><span>PG</span></a>
+        <a class="nav-wa" data-wa="sg" href="https://wa.me/60173319898" target="_blank" rel="noopener" aria-label="Chat with the SG (Singapore) team on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg><span>SG</span></a>
+      </span>
+    </nav>
+    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+      <svg class="icon-open" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="page-hero bg-grid">
+  <div class="container">
+    <span class="kicker" data-reveal>Knowledge</span>
+    <h1 class="display-l" data-reveal data-reveal-delay="60">Machine vision basics, in plain terms</h1>
+    <p class="lead" data-reveal data-reveal-delay="120">
+      Short guides and cheat sheets we give our customers when they are choosing equipment.
+      No sales talk — just the rules of thumb we actually use when speccing a system.
+    </p>
+    <nav class="breadcrumb" aria-label="Breadcrumb" data-reveal data-reveal-delay="180">
+      <a href="index.html">Home</a> / Knowledge
+    </nav>
+  </div>
+</section>
+
+<section class="section theme-light" id="start-here">
+  <div class="container">
+    <div style="margin-bottom:var(--s-8)" data-reveal>
+      <span class="kicker">Start here</span>
+      <h2 class="display-l" style="margin-top:var(--s-4)">New to machine vision?</h2>
+      <p class="text-dim" style="margin-top:var(--s-4); max-width:60ch">These three pages cover most first questions — what the parts are, what they do on a real line, and who to ask.</p>
+    </div>
+    <div class="grid grid-3">
+      <article class="card" data-reveal>
+        <div class="card__body">
+          <span class="svc-card__num">01</span>
+          <h3 class="card__title">Browse the catalogue</h3>
+          <p class="card__desc">Cameras, lenses, lights and software with full specifications. Filter by resolution, interface, mount and more.</p>
+          <div class="card__foot"><a class="card__link" href="products.html">Open catalogue <span class="arrow">→</span></a></div>
+        </div>
+      </article>
+      <article class="card" data-reveal>
+        <div class="card__body">
+          <span class="svc-card__num">02</span>
+          <h3 class="card__title">See real applications</h3>
+          <p class="card__desc">Inspection tasks from electronics to logistics, each paired with the hardware we would actually spec.</p>
+          <div class="card__foot"><a class="card__link" href="applications.html">Applications <span class="arrow">→</span></a></div>
+        </div>
+      </article>
+      <article class="card" data-reveal>
+        <div class="card__body">
+          <span class="svc-card__num">03</span>
+          <h3 class="card__title">Talk to an engineer</h3>
+          <p class="card__desc">Send a photo of your part and what you want to check. We will tell you straight whether vision can solve it.</p>
+          <div class="card__foot"><a class="card__link" href="contact.html">Contact us <span class="arrow">→</span></a></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section theme-mist" id="guides">
+  <div class="container">
+    <div style="margin-bottom:var(--s-8)" data-reveal>
+      <span class="kicker">Downloadable guides</span>
+      <h2 class="display-l" style="margin-top:var(--s-4)">One-page cheat sheets (PDF)</h2>
+      <p class="text-dim" style="margin-top:var(--s-4); max-width:60ch">Free to download and share with your team. Keep them at your desk for the next spec meeting.</p>
+    </div>
+    <div class="grid grid-3">
+      <article class="card" data-reveal>
+        <div class="card__body">
+          <span class="chip">PDF · 1 page</span>
+          <h3 class="card__title" style="margin-top:var(--s-4)">Camera resolution cheat sheet</h3>
+          <p class="card__desc">Match megapixels to your field of view and accuracy target, with the mm-per-pixel formula and worked examples.</p>
+          <div class="card__foot"><a class="card__link" href="assets/knowledge/camera-resolution-cheatsheet.pdf" download>Download PDF <span class="arrow">↓</span></a></div>
+        </div>
+      </article>
+      <article class="card" data-reveal>
+        <div class="card__body">
+          <span class="chip">PDF · 1 page</span>
+          <h3 class="card__title" style="margin-top:var(--s-4)">Lighting basics</h3>
+          <p class="card__desc">Bright field, dark field, diffuse, coaxial and backlight — when to use each, and how to pick light colour.</p>
+          <div class="card__foot"><a class="card__link" href="assets/knowledge/machine-vision-lighting-basics.pdf" download>Download PDF <span class="arrow">↓</span></a></div>
+        </div>
+      </article>
+      <article class="card" data-reveal>
+        <div class="card__body">
+          <span class="chip">PDF · 1 page</span>
+          <h3 class="card__title" style="margin-top:var(--s-4)">Camera interfaces compared</h3>
+          <p class="card__desc">GigE, 10GigE, USB3 and Camera Link side by side — bandwidth, cable length and where each one fits.</p>
+          <div class="card__foot"><a class="card__link" href="assets/knowledge/camera-interface-comparison.pdf" download>Download PDF <span class="arrow">↓</span></a></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="cta-band cta-band--teal">
+  <div class="container cta-band__inner">
+    <div data-reveal>
+      <span class="kicker">Your question</span>
+      <h2 class="display-m" style="margin-top:var(--s-4)">Can't find what you need here?</h2>
+      <p class="lead" style="margin-top:var(--s-4)">Ask us directly — we're happy to explain the basics or go deep into a spec sheet with you.</p>
+    </div>
+    <div class="btn-row" data-reveal data-reveal-delay="100">
+      <a class="btn btn--primary btn--lg" href="contact.html">Ask a question <span class="arrow">→</span></a>
+      <a class="btn btn--on-teal btn--lg" href="products.html">Browse catalogue</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col footer-brand">
+        <a class="brand" href="index.html">
+          <img class="brand__mark brand__mark--grid" src="assets/img/logo.png" alt="" aria-hidden="true">
+          <span>
+            <span class="brand__name">Bitmap Engineering</span>
+            <span class="brand__sub">Machine Vision</span>
+          </span>
+        </a>
+        <p>The hybrid machine-vision company — components trading and system integration under one roof, since 2016.</p>
+      </div>
+      <div class="footer-col">
+        <h3>Products</h3>
+        <ul>
+          <li><a href="products.html#area-scan">Area Scan Cameras</a></li>
+          <li><a href="products.html#smart-camera">Smart Cameras</a></li>
+          <li><a href="products.html#fixed-code">Code Readers</a></li>
+          <li><a href="products.html#3d-laser">3D Sensors</a></li>
+          <li><a href="products.html#lens">Lenses</a></li>
+          <li><a href="products.html#light-source">Light Sources</a></li>
+          <li><a href="products.html#software">Software</a></li>
+          <li><a href="products.html">Browse catalogue →</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Engineering Services</h3>
+        <ul>
+          <li><a href="services.html#system-integration">System Integration</a></li>
+          <li><a href="services.html#vision-modules">Vision Modules</a></li>
+          <li><a href="services.html#software-development">Software Development</a></li>
+          <li><a href="services.html#algorithm-development">Algorithm (DLL)</a></li>
+          <li><a href="services.html#consultation">Consultation</a></li>
+          <li><a href="services.html#training">Training</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Company</h3>
+        <ul>
+          <li><a href="about.html">About us</a></li>
+          <li><a href="applications.html">Applications</a></li>
+          <li><a href="knowledge.html">Knowledge</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="mailto:sales@bitmap.com.my">sales@bitmap.com.my</a></li>
+          <li><a href="contact.html#offices">KL &amp; Penang offices</a></li>
+          <li><a href="admin.html">Catalogue admin</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-legal">
+      <span>© <span data-year>2026</span> Bitmap Engineering Sdn Bhd. All rights reserved.</span>
+      <span>Bitmap Engineering Sdn Bhd · 201601025332 (1196271-A)</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/data/whatsapp.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

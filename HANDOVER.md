@@ -5,7 +5,7 @@ Open `index.html` directly — everything works from `file://` (relative paths, 
 
 ## What was built
 
-A 6-page static site (index / products / services / **applications** / about / contact) in plain
+A 7-page static site (index / products / services / **applications** / **knowledge** / about / contact) in plain
 HTML/CSS/JS with a token-based design system, **plus a data-driven product shop**:
 
 - `assets/css/tokens.css` — all colors, fluid type scale, spacing, radii, shadows, motion
@@ -29,6 +29,9 @@ HTML/CSS/JS with a token-based design system, **plus a data-driven product shop*
   Export/Import catalog.js publishes them to the site
 - `research/benchmark-analysis.md` — critique of Hikrobotics / a leading vision-vendor site / Apple / Xiaomi MY
 - `research/content-inventory.md` — every fact extracted from the live bitmap.com.my
+- `knowledge.html` — **Knowledge hub**: "start here" cards + downloadable one-page PDF guides
+- `assets/knowledge/*.pdf` — 3 generated cheat sheets (camera resolution, lighting basics,
+  camera interface comparison). Plain factual content; regenerate with a small PDF script if edited
 - `DESIGN-NOTES.md` — full assumptions log (read this second)
 
 ### How the shop data flow works (important)
