@@ -1151,6 +1151,17 @@ body.nav-open .nav-toggle .icon-close { display: block; }
   line-height: 1.25;
   max-width: 60%;
 }
+.pcard__badge-chip {
+  display: inline-block;
+  margin-bottom: 0.6rem;
+  padding: 0.35em 0.75em;
+  border-radius: var(--r-md);
+  background: var(--c-scan-700);
+  color: #fff;
+  font-size: var(--t-xs);
+  font-weight: 600;
+  line-height: 1.25;
+}
 .pcard__body { padding: var(--s-5) var(--s-5) var(--s-3); }
 .pcard__brand {
   font-family: var(--f-mono);
@@ -1229,6 +1240,7 @@ body.nav-open .nav-toggle .icon-close { display: block; }
   align-items: start;
 }
 @media (max-width: 900px) { .pdp__top { grid-template-columns: 1fr; } }
+.pdp__top--single { grid-template-columns: 1fr; }
 .pdp__visual {
   position: relative;
   aspect-ratio: 4 / 3;

@@ -41,17 +41,20 @@
       "</ul></div>";
   }
 
+  var visualHTML = p.image
+    ? '<div class="pdp__visual">' +
+      (p.badge ? '<span class="pcard__badge">' + esc(p.badge) + "</span>" : "") +
+      '<img class="pdp__img" src="' + esc(p.image) + '" alt="' + esc(p.name) + '" onerror="this.parentNode.remove()">' +
+      "</div>"
+    : "";
+
   root.innerHTML =
     '<nav class="pdp__crumb" aria-label="Breadcrumb">' +
     '<a href="index.html">Home</a> / <a href="products.html">Products</a> / ' +
     '<a href="products.html#' + esc(tab.id) + '">' + esc(tab.label) + "</a> / " + esc(p.name) +
     "</nav>" +
-    '<div class="pdp__top">' +
-    '<div class="pdp__visual reticle">' +
-    (p.badge ? '<span class="pcard__badge">' + esc(p.badge) + "</span>" : "") +
-    window.CatalogArt.svg(p.art) +
-    (p.image ? '<img class="pdp__img" src="' + esc(p.image) + '" alt="' + esc(p.name) + '" onerror="this.remove()">' : "") +
-    "</div>" +
+    '<div class="pdp__top' + (p.image ? "" : " pdp__top--single") + '">' +
+    visualHTML +
     '<div class="pdp__head">' +
     '<p class="pdp__brand">' + esc(p.brand) + (p.sub ? " · " + esc(p.sub) : "") + "</p>" +
     "<h1 class=\"display-m\">" + esc(p.name) + "</h1>" +
@@ -74,7 +77,7 @@
     relatedEl.hidden = false;
     document.getElementById("related-grid").innerHTML = rel.map(function (r) {
       return '<a class="pcard pcard--mini" href="product.html?id=' + encodeURIComponent(r.id) + '">' +
-        '<div class="pcard__visual">' + window.CatalogArt.svg(r.art) + "</div>" +
+        (r.image ? '<div class="pcard__visual"><img class="pcard__img" src="' + esc(r.image) + '" alt="' + esc(r.name) + '" loading="lazy" onerror="this.parentNode.remove()"></div>' : "") +
         '<div class="pcard__body"><p class="pcard__brand">' + esc(r.brand) + "</p>" +
         '<h2 class="pcard__name">' + esc(r.name) + "</h2></div></a>";
     }).join("");

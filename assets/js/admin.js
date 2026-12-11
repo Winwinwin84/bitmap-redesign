@@ -147,7 +147,7 @@
     if (!editingId) { form.hidden = true; return; }
     form.hidden = false;
     var isNew = editingId === "new";
-    var p = isNew ? { name: "", brand: "", tab: db.tabs[0] && db.tabs[0].id, sub: "", badge: "", price: "", art: "camera", image: "", ref: "", description: "", attributes: {}, pros: [], cons: [] }
+    var p = isNew ? { name: "", brand: "", tab: db.tabs[0] && db.tabs[0].id, sub: "", badge: "", price: "", image: "", ref: "", description: "", attributes: {}, pros: [], cons: [] }
       : db.products.find(function (x) { return x.id === editingId; });
     if (!p) { editingId = null; form.hidden = true; return; }
 
@@ -162,15 +162,12 @@
     }).join("") || '<option value="">— no sub-categories yet —</option>';
     form.elements.badge.value = p.badge || "";
     form.elements.price.value = p.price || "";
-    form.elements.art.innerHTML = window.CatalogArt.keys.map(function (k) {
-      return '<option value="' + k + '"' + (k === p.art ? " selected" : "") + ">" + k + "</option>";
-    }).join("");
     form.elements.image.value = p.image || "";
     form.elements.ref.value = p.ref || "";
     form.elements.description.value = p.description || "";
     form.elements.pros.value = (p.pros || []).join("\n");
     form.elements.cons.value = (p.cons || []).join("\n");
-    form.elements.attrs.innerHTML = Object.keys(p.attributes || {}).map(function (k) { return attrRow(k, p.attributes[k]); }).join("");
+    document.getElementById("f-attrs").innerHTML = Object.keys(p.attributes || {}).map(function (k) { return attrRow(k, p.attributes[k]); }).join("");
     form.dataset.id = p.id === undefined ? "" : p.id;
   }
 
@@ -195,7 +192,7 @@
     var data = {
       name: f.name.value.trim(), brand: f.brand.value.trim() || "Bitmap Select",
       tab: f.tab.value, sub: f.sub.value, badge: f.badge.value.trim(),
-      price: f.price.value.trim(), art: f.art.value,
+      price: f.price.value.trim(), art: p.art || "",
       image: f.image.value.trim(), ref: f.ref.value.trim(),
       description: f.description.value.trim(),
       attributes: attrs,

@@ -129,13 +129,16 @@
     var price = p.price
       ? '<span class="pcard__price">' + esc(p.price) + "</span>"
       : '<span class="pcard__price pcard__price--quote">Request quote</span>';
+    var visual = p.image
+      ? '<div class="pcard__visual">' +
+        (p.badge ? '<span class="pcard__badge">' + esc(p.badge) + "</span>" : "") +
+        '<img class="pcard__img" src="' + esc(p.image) + '" alt="' + esc(p.name) + '" loading="lazy" onerror="this.parentNode.remove()">' +
+        "</div>"
+      : "";
     return '<article class="pcard">' +
-      '<div class="pcard__visual">' +
-      (p.badge ? '<span class="pcard__badge">' + esc(p.badge) + "</span>" : "") +
-      window.CatalogArt.svg(p.art) +
-      (p.image ? '<img class="pcard__img" src="' + esc(p.image) + '" alt="' + esc(p.name) + '" loading="lazy" onerror="this.remove()">' : "") +
-      "</div>" +
+      visual +
       '<div class="pcard__body">' +
+      (p.badge && !p.image ? '<span class="pcard__badge-chip">' + esc(p.badge) + "</span>" : "") +
       '<p class="pcard__brand">' + esc(p.brand) + "</p>" +
       '<h2 class="pcard__name">' + esc(p.name) + "</h2>" +
       "</div>" +
