@@ -355,6 +355,24 @@ body.nav-open .nav-toggle .icon-close { display: block; }
 }
 .mega__cta .link-arrow { display: block; margin-top: var(--s-3); }
 
+/* Simple catalogue grid: Products menu lists only the product categories */
+.mega__cats {
+  grid-template-columns: repeat(3, minmax(0, 260px));
+  gap: 0 var(--s-6);
+  padding-block: var(--s-6);
+}
+.mega__cats .mega__head { grid-column: 1 / -1; }
+.mega__cats a {
+  display: block;
+  padding: 0.42em 0;
+  font-size: var(--t-sm);
+  font-weight: 500;
+  color: var(--c-mist-700);
+  text-decoration: none;
+  transition: color var(--dur-fast) var(--ease-out), transform var(--dur-fast) var(--ease-out);
+}
+.mega__cats a:hover { color: var(--c-scan-700); transform: translateX(2px); }
+
 @media (max-width: 900px) {
   /* Inside the mobile drawer: render the mega inline as a compact grid */
   .nav-item { display: block; width: 100%; }
@@ -375,7 +393,8 @@ body.nav-open .nav-toggle .icon-close { display: block; }
     gap: var(--s-4) var(--s-5);
     padding-block: var(--s-2) var(--s-5);
   }
-  .mega__col a { padding: 0.5em 0; border-bottom: 1px solid var(--c-mist-100); }
+  .mega__col a, .mega__cats a { padding: 0.5em 0; border-bottom: 1px solid var(--c-mist-100); }
+  .mega__cats { grid-template-columns: 1fr 1fr; gap: 0 var(--s-5); }
   .mega__cta { display: none; }
 }
 
