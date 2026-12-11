@@ -40,6 +40,25 @@ if that tab's products carry the attribute (Cameras → Interface; Lighting → 
 Type/Colour; Lenses → Mount). Sample products are realistic placeholders — verify
 specs/prices before launch.
 
+### Hikrobot area-scan catalogue (added 2026-12-11)
+
+- 50 real Hikrobot 3rd-gen area-scan models (MV-CT… series) harvested from
+  hikrobotics.com's public JSON APIs: full spec tables (sensor, resolution, frame
+  rate, interface, ingress rating, dimensions…), generated descriptions and
+  honest pros/cons per BASE/PRO/MAX tier.
+- Product photos are stored locally in `assets/img/hikrobot/<product-id>.png`
+  (hotlinking is blocked by their CDN with 403/404). Each product page also links
+  to the official Hikrobot page (`ref` field). Image usage is per your distributor
+  permission — keep that on file.
+- New optional product fields: `image` (local path or URL; falls back to the SVG
+  illustration if missing/broken) and `ref` (official vendor page link). Both are
+  editable in admin.html.
+- New filter groups on Cameras: Colour, Shutter, Ingress Rating.
+- Re-run pipeline (if you want newer models later): the harvest script pattern is
+  list API `VisionProductContent?firstModuleId=78&secondaryModuleId=145&page=1&size=50`
+  + per-id `VisionProductConfig?id=`; images must be captured from rendered
+  product pages (canvas export), not fetched directly.
+
 ## Key design decisions
 
 0. **v3 light pivot (per client feedback).** The original dark "instrument panel"

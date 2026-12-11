@@ -1409,3 +1409,25 @@ body.nav-open .nav-toggle .icon-close { display: block; }
 .adm-attrrow { display: grid; grid-template-columns: 1fr 1.4fr auto; gap: var(--s-2); margin-bottom: var(--s-2); }
 .adm-actions { display: flex; gap: var(--s-3); margin-top: var(--s-6); flex-wrap: wrap; }
 .adm-hint { font-size: var(--t-xs); color: var(--on-light-dim); margin-top: var(--s-3); }
+
+/* Product photos (hotlinked, layered over the SVG fallback art) */
+.pcard__img {
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  width: 78%;
+  height: 78%;
+  object-fit: contain;
+  z-index: 1;
+}
+.pdp__img {
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  width: auto;
+  height: auto;
+  max-width: 72%;
+  max-height: 72%;
+  object-fit: contain;
+  z-index: 1;
+}

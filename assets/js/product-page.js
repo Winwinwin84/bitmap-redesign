@@ -50,6 +50,7 @@
     '<div class="pdp__visual reticle">' +
     (p.badge ? '<span class="pcard__badge">' + esc(p.badge) + "</span>" : "") +
     window.CatalogArt.svg(p.art) +
+    (p.image ? '<img class="pdp__img" src="' + esc(p.image) + '" alt="' + esc(p.name) + '" onerror="this.remove()">' : "") +
     "</div>" +
     '<div class="pdp__head">' +
     '<p class="pdp__brand">' + esc(p.brand) + (p.sub ? " · " + esc(p.sub) : "") + "</p>" +
@@ -59,6 +60,7 @@
     '<div class="pdp__actions">' +
     '<a class="btn btn--primary btn--lg" href="contact.html?product=' + encodeURIComponent(p.name) + '">Request a quote <span class="arrow">→</span></a>' +
     '<a class="btn btn--ghost-light btn--lg" href="mailto:sales@bitmap.com.my?subject=' + encodeURIComponent("Enquiry: " + p.name) + '">Email sales</a>' +
+    (p.ref ? '<a class="btn btn--ghost-light btn--lg" href="' + esc(p.ref) + '" target="_blank" rel="noopener">Official ' + esc(p.brand) + ' page ↗</a>' : "") +
     "</div></div></div>" +
     '<div class="pdp__specs">' +
     "<div><h2 class=\"h2\">Specifications</h2>" +

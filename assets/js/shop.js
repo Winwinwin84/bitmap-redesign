@@ -134,6 +134,7 @@
       '<div class="pcard__visual">' +
       (p.badge ? '<span class="pcard__badge">' + esc(p.badge) + "</span>" : "") +
       window.CatalogArt.svg(p.art) +
+      (p.image ? '<img class="pcard__img" src="' + esc(p.image) + '" alt="' + esc(p.name) + '" loading="lazy" onerror="this.remove()">' : "") +
       "</div>" +
       '<div class="pcard__body">' +
       '<p class="pcard__brand">' + esc(p.brand) + "</p>" +

@@ -147,7 +147,7 @@
     if (!editingId) { form.hidden = true; return; }
     form.hidden = false;
     var isNew = editingId === "new";
-    var p = isNew ? { name: "", brand: "", tab: db.tabs[0] && db.tabs[0].id, sub: "", badge: "", price: "", art: "camera", description: "", attributes: {}, pros: [], cons: [] }
+    var p = isNew ? { name: "", brand: "", tab: db.tabs[0] && db.tabs[0].id, sub: "", badge: "", price: "", art: "camera", image: "", ref: "", description: "", attributes: {}, pros: [], cons: [] }
       : db.products.find(function (x) { return x.id === editingId; });
     if (!p) { editingId = null; form.hidden = true; return; }
 
@@ -165,6 +165,8 @@
     form.elements.art.innerHTML = window.CatalogArt.keys.map(function (k) {
       return '<option value="' + k + '"' + (k === p.art ? " selected" : "") + ">" + k + "</option>";
     }).join("");
+    form.elements.image.value = p.image || "";
+    form.elements.ref.value = p.ref || "";
     form.elements.description.value = p.description || "";
     form.elements.pros.value = (p.pros || []).join("\n");
     form.elements.cons.value = (p.cons || []).join("\n");
@@ -194,6 +196,7 @@
       name: f.name.value.trim(), brand: f.brand.value.trim() || "Bitmap Select",
       tab: f.tab.value, sub: f.sub.value, badge: f.badge.value.trim(),
       price: f.price.value.trim(), art: f.art.value,
+      image: f.image.value.trim(), ref: f.ref.value.trim(),
       description: f.description.value.trim(),
       attributes: attrs,
       pros: f.pros.value.split("\n").map(function (s) { return s.trim(); }).filter(Boolean),
