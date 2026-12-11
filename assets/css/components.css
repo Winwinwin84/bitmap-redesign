@@ -1311,7 +1311,7 @@ body.nav-open .nav-toggle .icon-close { display: block; }
 .plist-wrap { overflow-x: auto; border: var(--border-light); border-radius: var(--r-lg); background: var(--c-white); }
 .plist { width: 100%; border-collapse: collapse; font-size: var(--t-sm); }
 .plist th {
-  text-align: left;
+  text-align: center;
   padding: 0.85rem 0.85rem;
   background: var(--c-mist-100);
   font-family: var(--f-mono);
@@ -1322,7 +1322,8 @@ body.nav-open .nav-toggle .icon-close { display: block; }
   color: var(--on-light);
   white-space: nowrap;
 }
-.plist td { padding: 0.7rem 0.85rem; border-top: 1px solid var(--c-mist-100); color: var(--on-light); white-space: nowrap; }
+.plist th:first-child, .plist td:first-child { text-align: left; }
+.plist td { padding: 0.7rem 0.85rem; border-top: 1px solid var(--c-mist-100); color: var(--on-light); white-space: nowrap; text-align: center; }
 .plist tbody tr:nth-child(even) { background: var(--c-mist-50); }
 .plist tbody tr:hover { background: var(--c-mist-100); }
 .plist__model a { color: var(--on-light); font-weight: 600; text-decoration: none; }
