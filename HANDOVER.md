@@ -48,6 +48,23 @@ space-separated word must appear in the product's name, brand, series, attribute
 or description. It narrows the grid, the result count and the filter counts
 together; it resets when you switch category tabs.
 
+### Colour distribution rebalance (2026-12-11)
+
+The four brand colours now each have a clear job instead of vermilion doing
+everything (was 82 uses vs 3 blue / 0 sand):
+
+| Colour | Role | Where |
+|---|---|---|
+| Vermilion `#E55437` | **actions** | primary buttons, kickers, active tab/nav underline, hero accent word, slideshow progress, focus rings, card links |
+| Blue `#3097BF` | **structure / info** | chips, card step numbers (01/02), stat numbers, timeline dots + years, category tab counts, family-bar label, Applications CTA band (was the old "teal" gradient), inline links |
+| Sand `#E1CF79` | **highlights** | product badges, hero meta underline, timeline spine, footer column headings (via new AA-safe `--c-sand-700: #7a6626` text token), kicker on dark bands |
+| Mist `#B4B4B4` | **neutrals** | borders, inputs, muted text (unchanged) |
+
+Note: `--c-sand-500` is only AA-safe as a *background* (badges) or on dark
+surfaces; for sand-coloured **text on light** use `--c-sand-700`.
+The class names `cta-band--teal` / `btn--on-teal` are legacy — the band is now
+the blue gradient.
+
 ### Hero slideshow + image manager (added 2026-12-11)
 
 - The hero's right column is no longer the canvas "LIVE CAM-01" mock (markup +

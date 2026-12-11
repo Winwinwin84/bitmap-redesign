@@ -111,8 +111,9 @@
   gap: 0.45em;
   padding: 0.32em 0.8em;
   border-radius: var(--r-full);
-  border: 1px solid var(--c-mist-300);
+  border: 1px solid rgba(48, 151, 191, 0.45);
   background: var(--c-white);
+  color: var(--c-blue-700);
   font-family: var(--f-mono);
   font-size: var(--t-xs);
   letter-spacing: 0.04em;
@@ -440,7 +441,7 @@ body.nav-open .nav-toggle .icon-close { display: block; }
   letter-spacing: 0.06em;
   color: var(--on-light-dim);
 }
-.hero__meta strong { color: var(--c-scan-700); font-weight: 600; }
+.hero__meta strong { color: var(--c-scan-700); font-weight: 600; border-bottom: 2px solid var(--c-sand-500); }
 
 .hero__grid {
   display: grid;
@@ -636,7 +637,7 @@ body.nav-open .nav-toggle .icon-close { display: block; }
   font-size: var(--t-xs);
   letter-spacing: 0.18em;
   text-transform: uppercase;
-  color: var(--on-light-dim);
+  color: var(--c-blue-700);
   border-right: 1px solid var(--c-mist-200);
   margin-right: var(--s-5);
 }
@@ -770,7 +771,7 @@ body.nav-open .nav-toggle .icon-close { display: block; }
   font-family: var(--f-mono);
   font-size: var(--t-xs);
   letter-spacing: 0.18em;
-  color: var(--c-scan-700);
+  color: var(--c-blue-700);
 }
 .svc-card h3 { font-size: var(--t-h3); }
 .svc-card p { font-size: var(--t-sm); color: var(--on-light-dim); }
@@ -832,7 +833,7 @@ body.nav-open .nav-toggle .icon-close { display: block; }
   font-size: clamp(2rem, 3.4vw, 2.9rem);
   font-weight: 700;
   letter-spacing: -0.025em;
-  color: var(--c-mist-900);
+  color: var(--c-blue-700);
   line-height: 1.1;
   font-variant-numeric: tabular-nums;
 }
@@ -884,8 +885,8 @@ body.nav-open .nav-toggle .icon-close { display: block; }
 
 .cta-band--teal {
   background:
-    radial-gradient(900px 420px at 85% -10%, rgba(225, 207, 121, 0.22), transparent 60%),
-    linear-gradient(135deg, var(--c-scan-700) 0%, #8a2c14 55%, var(--c-deep-950) 100%);
+    radial-gradient(900px 420px at 85% -10%, rgba(225, 207, 121, 0.18), transparent 60%),
+    linear-gradient(135deg, var(--c-blue-700) 0%, #14556f 55%, #0d2b3a 100%);
   color: rgba(255, 255, 255, 0.85);
 }
 .cta-band--teal h2 { color: #fff; }
@@ -935,7 +936,7 @@ body.nav-open .nav-toggle .icon-close { display: block; }
   top: 6px;
   bottom: 6px;
   width: 2px;
-  background: linear-gradient(var(--c-scan-600), var(--c-mist-300));
+  background: linear-gradient(var(--c-sand-500), var(--c-mist-300));
 }
 .timeline__item { position: relative; padding-left: var(--s-7); }
 .timeline__item + .timeline__item { margin-top: var(--s-7); }
@@ -947,7 +948,7 @@ body.nav-open .nav-toggle .icon-close { display: block; }
   width: 16px;
   height: 16px;
   border-radius: 50%;
-  border: 2px solid var(--c-scan-600);
+  border: 2px solid var(--c-blue-600);
   background: var(--c-white);
   box-shadow: 0 0 0 4px var(--c-white), 0 0 14px rgba(48, 151, 191, 0.4);
 }
@@ -955,7 +956,7 @@ body.nav-open .nav-toggle .icon-close { display: block; }
   font-family: var(--f-mono);
   font-size: var(--t-sm);
   letter-spacing: 0.18em;
-  color: var(--c-scan-700);
+  color: var(--c-blue-700);
 }
 .timeline__item h3 { margin: var(--s-2) 0 var(--s-3); font-size: var(--t-h3); }
 .timeline__item p { font-size: var(--t-sm); color: var(--on-light-dim); max-width: 62ch; }
@@ -1028,7 +1029,7 @@ body.nav-open .nav-toggle .icon-close { display: block; }
   font-weight: 500;
   letter-spacing: 0.2em;
   text-transform: uppercase;
-  color: var(--c-mist-900);
+  color: var(--c-sand-700);
   margin-bottom: var(--s-4);
 }
 .footer-col li + li { margin-top: var(--s-3); }
@@ -1128,7 +1129,7 @@ body.nav-open .nav-toggle .icon-close { display: block; }
   margin-left: 0.45em;
   font-family: var(--f-mono);
   font-size: var(--t-xs);
-  color: var(--on-light-dim);
+  color: var(--c-blue-700);
 }
 
 #tab-blurb {
@@ -1294,8 +1295,8 @@ body.nav-open .nav-toggle .icon-close { display: block; }
   top: 12px; left: 12px;
   padding: 0.4em 0.8em;
   border-radius: var(--r-md);
-  background: var(--c-scan-700);
-  color: #fff;
+  background: var(--c-sand-500);
+  color: var(--c-mist-900);
   font-size: var(--t-xs);
   font-weight: 600;
   line-height: 1.25;
@@ -1306,8 +1307,8 @@ body.nav-open .nav-toggle .icon-close { display: block; }
   margin-bottom: 0.6rem;
   padding: 0.35em 0.75em;
   border-radius: var(--r-md);
-  background: var(--c-scan-700);
-  color: #fff;
+  background: var(--c-sand-500);
+  color: var(--c-mist-900);
   font-size: var(--t-xs);
   font-weight: 600;
   line-height: 1.25;

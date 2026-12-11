@@ -38,6 +38,7 @@
   --c-blue-600: #3097bf;   /* secondary accent — graphics, focus rings */
   --c-blue-700: #1c6f92;   /* blue text on light — AA safe */
   --c-sand-500: #e1cf79;   /* warm highlight — dark surfaces & soft tints */
+  --c-sand-700: #7a6626;   /* deep sand — AA-safe sand-coloured text on light surfaces */
 
   --c-link-on-light: #1c6f92;  /* inline links blue; CTAs stay vermilion */
 
