@@ -98,7 +98,65 @@
     /* hero reflects the selected category */
     if (titleEl) titleEl.textContent = t.label || "Product catalogue";
     if (leadEl) leadEl.textContent = t.blurb || DEFAULT_LEAD;
+    /* keep the active tab visible in the strip */
+    var active = tabsEl.querySelector(".cat-tab.is-active");
+    if (active) {
+      var ar = active.getBoundingClientRect(), pr = tabsEl.getBoundingClientRect();
+      if (ar.left < pr.left) tabsEl.scrollLeft -= (pr.left - ar.left + 16);
+      else if (ar.right > pr.right) tabsEl.scrollLeft += (ar.right - pr.right + 16);
+    }
+    updateTabArrows();
   }
+
+  /* ---------------- Tab strip navigation (arrows + drag) ---------------- */
+  var prevBtn = document.getElementById("tabs-prev");
+  var nextBtn = document.getElementById("tabs-next");
+
+  function updateTabArrows() {
+    if (!prevBtn || !nextBtn) return;
+    var max = tabsEl.scrollWidth - tabsEl.clientWidth;
+    prevBtn.hidden = tabsEl.scrollLeft <= 2;
+    nextBtn.hidden = tabsEl.scrollLeft >= max - 2;
+  }
+
+  function scrollTabs(dir) {
+    tabsEl.scrollBy({ left: dir * Math.max(240, tabsEl.clientWidth * 0.7), behavior: "smooth" });
+  }
+  if (prevBtn) prevBtn.addEventListener("click", function () { scrollTabs(-1); });
+  if (nextBtn) nextBtn.addEventListener("click", function () { scrollTabs(1); });
+  tabsEl.addEventListener("scroll", updateTabArrows, { passive: true });
+  window.addEventListener("resize", updateTabArrows);
+
+  /* mouse drag-to-pan (touch keeps native scrolling) */
+  var drag = null;
+  tabsEl.addEventListener("pointerdown", function (e) {
+    if (e.pointerType !== "mouse" || e.button !== 0) return;
+    drag = { x: e.clientX, left: tabsEl.scrollLeft, moved: false };
+  });
+  tabsEl.addEventListener("pointermove", function (e) {
+    if (!drag) return;
+    var dx = e.clientX - drag.x;
+    if (Math.abs(dx) > 4) {
+      drag.moved = true;
+      tabsEl.classList.add("is-dragging");
+      tabsEl.scrollLeft = drag.left - dx;
+    }
+  });
+  function endDrag(e) {
+    if (drag && drag.moved) {
+      tabsEl.dataset.justDragged = "1";
+      setTimeout(function () { delete tabsEl.dataset.justDragged; }, 50);
+    }
+    drag = null;
+    tabsEl.classList.remove("is-dragging");
+  }
+  tabsEl.addEventListener("pointerup", endDrag);
+  tabsEl.addEventListener("pointercancel", endDrag);
+  tabsEl.addEventListener("pointerleave", endDrag);
+  /* a drag should not also fire the tab click */
+  tabsEl.addEventListener("click", function (e) {
+    if (tabsEl.dataset.justDragged) { e.stopPropagation(); e.preventDefault(); delete tabsEl.dataset.justDragged; }
+  }, true);
 
   /* ---------------- Filter sidebar ---------------- */
   function renderFilters() {

@@ -1120,12 +1120,37 @@ body.nav-open .nav-toggle .icon-close { display: block; }
   background: var(--c-white);
   border-bottom: 1px solid var(--c-mist-200);
 }
+.cat-tabs-row {
+  display: flex;
+  align-items: center;
+  gap: var(--s-3);
+}
+.tabs-arrow {
+  flex: none;
+  width: 30px;
+  height: 30px;
+  border: 1px solid var(--c-mist-200);
+  border-radius: 50%;
+  background: var(--c-white);
+  color: var(--on-light);
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(29, 29, 31, 0.08);
+  transition: background var(--dur-fast) var(--ease-out), color var(--dur-fast) var(--ease-out);
+}
+.tabs-arrow svg { width: 13px; height: 13px; }
+.tabs-arrow:hover { background: var(--c-mist-100); color: var(--c-scan-700); }
+.tabs-arrow:active { background: var(--c-mist-200); }
+.tabs-arrow[hidden] { display: none; }
 .cat-tabs {
   display: flex;
   gap: clamp(1rem, 2.6vw, 2.25rem);
   overflow-x: auto;
   scrollbar-width: none;
+  cursor: grab;
 }
+.cat-tabs.is-dragging { cursor: grabbing; scroll-behavior: auto; user-select: none; }
 .cat-tabs::-webkit-scrollbar { display: none; }
 .cat-tab {
   position: relative;
