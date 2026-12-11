@@ -1,0 +1,866 @@
+{
+  "basler": [
+    {
+      "file": "basler/use-case-baggage-profiling.webp",
+      "src": "https://images-ctf.baslerweb.com/dg51pdwahxgw/624RsaWYM2AJ97pNQokaxH/b8e390eb0d47053834e9b7f49c751d54/use-case-baggage-profiling.webp",
+      "alt": "Baggage profiling at the airport",
+      "page": "/en-sg/solutions/",
+      "bytes": 59470
+    },
+    {
+      "file": "basler/webuycars-vision-simulation.webp",
+      "src": "https://images-ctf.baslerweb.com/dg51pdwahxgw/4SYfCkFbu6lWuWZzqrAexs/544d61314f4ad1b3cb1680e7533e44c2/webuycars-vision-simulation.webp",
+      "alt": "View of the simulation software",
+      "page": "/en-sg/solutions/",
+      "bytes": 71564
+    },
+    {
+      "file": "basler/car-paint-3200x1800.webp",
+      "src": "https://images-ctf.baslerweb.com/dg51pdwahxgw/v3EfMmB8Yrne4qWmtekEu/23a3c7749592709d854bb895df5c401f/car_paint_3200x1800.webp",
+      "alt": "Production conditions in the paint shop place high demands on machine vision systems.",
+      "page": "/en-sg/solutions/",
+      "bytes": 87708
+    },
+    {
+      "file": "basler/deep-uv-imaging.webp",
+      "src": "https://images-ctf.baslerweb.com/dg51pdwahxgw/4lheaJhyAOa2lE5T6LEOqc/113f9d2e8bf99c7177fe324493ba9188/deep-uv-imaging.webp",
+      "alt": "Transparent adhesive on an aluminum substrate produces limited image contrast under conven",
+      "page": "/en-sg/solutions/",
+      "bytes": 64438
+    },
+    {
+      "file": "basler/2026-07-colour-inspection-use-case-images.webp",
+      "src": "https://images-ctf.baslerweb.com/dg51pdwahxgw/DFaIaGB2hWXnGFlFTkn0C/f65b0895561bc93bc4d0fdb828b52ade/2026-07_Colour_inspection_use_case_Images.webp",
+      "alt": "Ketchup Comparison",
+      "page": "/en-sg/solutions/",
+      "bytes": 15340
+    },
+    {
+      "file": "basler/pcb-1-small.webp",
+      "src": "https://images-ctf.baslerweb.com/dg51pdwahxgw/3qXigyIgJwgJsOJYvy7GpU/1e90cc8c482b01c1cad8ba202c8d52f4/PCB_1-small.jpg",
+      "alt": "Fine circuit patterns and structures on an FPCB require reliable inspection across large a",
+      "page": "/en-sg/solutions/",
+      "bytes": 395680
+    },
+    {
+      "file": "basler/pick-n-place.webp",
+      "src": "https://images-ctf.baslerweb.com/dg51pdwahxgw/3UIzGSto1tN3Xs6t5xdp15/a130f69ac5a58ca668de0a0435487aaa/Pick_n_Place.webp",
+      "alt": "Pick-and-Place robot arm",
+      "page": "/en-sg/solutions/",
+      "bytes": 91550
+    },
+    {
+      "file": "basler/test-handler-hero-image-1.webp",
+      "src": "https://images-ctf.baslerweb.com/dg51pdwahxgw/N8aY9u9gSVGR6RR6DjRxf/60270c3af26ce3f76915b077692c7dd2/Test_Handler_Hero_Image_1.png",
+      "alt": "Advanced packaging introduces additional test stages, increasing the demands on device han",
+      "page": "/en-sg/solutions/",
+      "bytes": 102114
+    },
+    {
+      "file": "basler/industry-applications-robotics-draft01.webp",
+      "src": "https://images-ctf.baslerweb.com/dg51pdwahxgw/4hCTTvUrkxMlOEhTorxwNa/08d57a17a96a030af350881900da74ad/industry-applications-robotics_draft01.webp",
+      "alt": "Vision-guided robotics",
+      "page": "/en-sg/industry-applications/",
+      "bytes": 86546
+    },
+    {
+      "file": "basler/amr-and-agv-in-warehouse-logistics.webp",
+      "src": "https://images-ctf.baslerweb.com/dg51pdwahxgw/7FyaQLP0ZXF84kkSCuYooS/7cbb73e1c526f5b0bc865e36234a66d0/amr-and-agv-in-warehouse-logistics.webp",
+      "alt": "Cameras for AMRs and AGVs",
+      "page": "/en-sg/industry-applications/",
+      "bytes": 103310
+    },
+    {
+      "file": "basler/industry-applications-retail-vending-machines.webp",
+      "src": "https://images-ctf.baslerweb.com/dg51pdwahxgw/6CRxvhFPPYKPbCq12GicKv/d92821ad04b9568d1b8d00b2fee082d3/industry-applications-retail-vending-machines.webp",
+      "alt": "Basler cameras are used in a variety of ways in the retail sector, in self-check-out syste",
+      "page": "/en-sg/industry-applications/",
+      "bytes": 58488
+    },
+    {
+      "file": "basler/industry-applications-smart-city-transportation.webp",
+      "src": "https://images-ctf.baslerweb.com/dg51pdwahxgw/4PEHSextnC2hG8Atgy9AMk/2e519693863f059650bccdb719a87fd6/industry-applications-smart-city-transportation.webp",
+      "alt": "Roads & Traffic",
+      "page": "/en-sg/industry-applications/",
+      "bytes": 190802
+    },
+    {
+      "file": "basler/industry-applications-mls-lab-automation.webp",
+      "src": "https://images-ctf.baslerweb.com/dg51pdwahxgw/5ngKJEPKuS8dZ0CRoSL6sw/24aff054e9a6ed3ec55e39a3b6a7f61a/industry-applications-mls-lab-automation.webp",
+      "alt": "Vision solutions in laboratory automation",
+      "page": "/en-sg/industry-applications/",
+      "bytes": 54058
+    },
+    {
+      "file": "basler/industry-applications-factory-automation.webp",
+      "src": "https://images-ctf.baslerweb.com/dg51pdwahxgw/IODk97hXVwGCyOxGhOwii/219088acdec07c799367e9959ec4ae4b/industry-applications-factory-automation.webp",
+      "alt": "Vision systems from Basler are used in a wide variety of industrial areas to optimize proc",
+      "page": "/en-sg/industry-applications/",
+      "bytes": 89202
+    },
+    {
+      "file": "basler/industry-applications-automotive-industry.webp",
+      "src": "https://images-ctf.baslerweb.com/dg51pdwahxgw/1HZwLJ5gtRLBkNdlx8cTaF/ca60b8a9091bd4fcf1ecb3baa851beff/industry-applications-automotive-industry.webp",
+      "alt": "Vision solutions in the automotive industry",
+      "page": "/en-sg/industry-applications/factory-automation/",
+      "bytes": 108676
+    },
+    {
+      "file": "basler/industry-applications-printing-industry.webp",
+      "src": "https://images-ctf.baslerweb.com/dg51pdwahxgw/31at9klUughet09K3SInb5/dc4a7e6433e917ea35dd2699c62e143d/industry-applications-printing-industry.webp",
+      "alt": "Inspection of printed image and continuous material",
+      "page": "/en-sg/industry-applications/factory-automation/",
+      "bytes": 119104
+    },
+    {
+      "file": "basler/industry-applications-mls-pharmaceutical-industr.webp",
+      "src": "https://images-ctf.baslerweb.com/dg51pdwahxgw/1ywYWcDQrvINmCVvKc6Nhu/fcc4c81294cda4b7ba76c7a6eba47715/industry-applications-mls-pharmaceutical-industry.webp",
+      "alt": "Optimal inspection and control of pharmaceutical products through vision system",
+      "page": "/en-sg/industry-applications/factory-automation/",
+      "bytes": 99776
+    },
+    {
+      "file": "basler/industry-applications-food-beverage-industry.webp",
+      "src": "https://images-ctf.baslerweb.com/dg51pdwahxgw/qfpVzfH36XbNHxK6AdFiJ/56616c042f50607b31799d8de40087c7/industry-applications-food-beverage-industry.webp",
+      "alt": "Vision technology for food and bottle inspection",
+      "page": "/en-sg/industry-applications/factory-automation/",
+      "bytes": 93620
+    },
+    {
+      "file": "basler/area-scan-cameras.webp",
+      "src": "https://images-ctf.baslerweb.com/dg51pdwahxgw/4AUnpSGFJosDDMEUKGECc5/9cb80d5f692502b190f359baa0932f1e/Area-Scan-Cameras.webp",
+      "alt": "Area scan cameras for first-class image quality",
+      "page": "/en-sg/industry-applications/factory-automation/",
+      "bytes": 96406
+    },
+    {
+      "file": "basler/accessories.webp",
+      "src": "https://images-ctf.baslerweb.com/dg51pdwahxgw/3AX91sB8zNiHM0D2EHEcut/77ea724aa957291f1a5449d9083007e0/Accessories.webp",
+      "alt": "Basler accessories for image processing include network and peripheral devices, mounting a",
+      "page": "/en-sg/industry-applications/factory-automation/",
+      "bytes": 113186
+    },
+    {
+      "file": "basler/industry-applications-battery-cell-manufacturing.webp",
+      "src": "https://images-ctf.baslerweb.com/dg51pdwahxgw/7Fc1TWC7AIiyp6H7sxXKC1/9fe0098c57c7ef58e9713d017d24cf3c/industry-applications-battery-cell-manufacturing.webp",
+      "alt": "Battery cell production",
+      "page": "/en-sg/industry-applications/electronics-industry/battery-cell-production/",
+      "bytes": 55198
+    },
+    {
+      "file": "basler/battery-inspection-stacking.webp",
+      "src": "https://images-ctf.baslerweb.com/dg51pdwahxgw/72gJqfvPAlyCDFnpms1iA9/d94232d42a0e8b957337f83eade1652d/battery-inspection-stacking.webp",
+      "alt": "Z-folding in the assembly of pouch battery cells",
+      "page": "/en-sg/industry-applications/electronics-industry/battery-cell-production/",
+      "bytes": 48532
+    },
+    {
+      "file": "basler/battery-inspection-coating.webp",
+      "src": "https://images-ctf.baslerweb.com/dg51pdwahxgw/1ZMY84JI6TsSawThQTMk5G/d3e5b8913e499503996359913232b3d5/battery-inspection-coating.webp",
+      "alt": "Quality assurance for Electrode coating in Battery cell production",
+      "page": "/en-sg/industry-applications/electronics-industry/battery-cell-production/",
+      "bytes": 43030
+    },
+    {
+      "file": "basler/visual-applets-02-t-20years.webp",
+      "src": "https://images-ctf.baslerweb.com/dg51pdwahxgw/4kiMSCnJG94GWmkOga7X1t/2157383adef856415c655f07885f42dc/visual-applets-02-t-20Years.webp",
+      "alt": "Visual Applets",
+      "page": "/en-sg/industry-applications/electronics-industry/battery-cell-production/",
+      "bytes": 32808
+    },
+    {
+      "file": "basler/heat-vision-for-hbm-thermo-compression-bonding.webp",
+      "src": "https://images-ctf.baslerweb.com/dg51pdwahxgw/4fdD1L3NF1KuChLd8K5rEy/88ddd5c054305403583f8c63ba37b5bb/heat-vision-for-HBM-thermo-compression-bonding.webp",
+      "alt": "HBM thermo-compression bonding vision inspection of semiconductor die",
+      "page": "/en-sg/industry-solutions/semicon-industry/",
+      "bytes": 52662
+    },
+    {
+      "file": "basler/cvp-pvd-process-monitoring-and-wafer-crack-check.webp",
+      "src": "https://images-ctf.baslerweb.com/dg51pdwahxgw/2rK7LZtsPb3I5TqHCbGVQA/391ab04418fe2b0ce5734789e75e0e8a/CVP_PVD_Process_Monitoring_and_wafer_crack_check.png",
+      "alt": "Wafer condition monitoring around CVD/PVD process",
+      "page": "/en-sg/industry-solutions/semicon-industry/",
+      "bytes": 79650
+    },
+    {
+      "file": "basler/die-bonding-teaser-image.webp",
+      "src": "https://images-ctf.baslerweb.com/dg51pdwahxgw/yDwYzjA9HH5BF5zo5wutr/9176f5b614aeb708b01b88a2b0eff11b/Die_bonding_Teaser_image.webp",
+      "alt": "Die Bonding Vision: Stable alignment and inspection",
+      "page": "/en-sg/industry-solutions/semicon-industry/",
+      "bytes": 51794
+    },
+    {
+      "file": "basler/tdi-based-wafer-surface-inspection.webp",
+      "src": "https://images-ctf.baslerweb.com/dg51pdwahxgw/ALBNWorIYY13BJfMwRdsl/e7be03edd70b643ab09398379f47bd3b/TDI-based_Wafer_surface_inspection.webp",
+      "alt": "Real-Time Wafer Defect Inspection Using High Speed TDI Imaging",
+      "page": "/en-sg/industry-solutions/semicon-industry/",
+      "bytes": 79358
+    },
+    {
+      "file": "basler/indium-thermal-interface.webp",
+      "src": "https://images-ctf.baslerweb.com/dg51pdwahxgw/sLZ3lHsCPzzQk7HZyAptJ/8aff73846fdc06ab099c422903e76124/indium-thermal-interface.webp",
+      "alt": "Indium TIM and heat spreader assembly in a high-power FCBGA package, where precise alignme",
+      "page": "/en-sg/industry-solutions/semicon-industry/",
+      "bytes": 22700
+    },
+    {
+      "file": "basler/wire-bonding-inspection.webp",
+      "src": "https://images-ctf.baslerweb.com/dg51pdwahxgw/6WO1C8K1I9TPzOlFiNerHv/c37e0dbd64992d0f754f2eff3fbce055/wire-bonding-inspection.webp",
+      "alt": "Shrinking wire geometries and higher package densities increase the complexity of wire bon",
+      "page": "/en-sg/industry-solutions/semicon-industry/",
+      "bytes": 175494
+    },
+    {
+      "file": "basler/2601-pcb-ocr-gated-content-page.webp",
+      "src": "https://images-ctf.baslerweb.com/dg51pdwahxgw/73gBFKeboHfigscj8Mv9Pj/671f40f032e46471c6e8c8c9baa8c0fc/2601_PCB_OCR_Gated_Content_Page.png",
+      "alt": "Non-uniform illumination and mark degradation reduce readability in real production condit",
+      "page": "/en-sg/industry-solutions/semicon-industry/",
+      "bytes": 45330
+    },
+    {
+      "file": "basler/website2-0-blob-analysis-3200px-1800px-2024.webp",
+      "src": "https://images-ctf.baslerweb.com/dg51pdwahxgw/6lj2bEOVvzwW7EJpBnMe6w/e960e11384acb738f1d61ddc50ae9610/Website2.0_Blob_Analysis_3200px_1800px_2024.webp",
+      "alt": "Before vs after FFC",
+      "page": "/en-sg/industry-solutions/semicon-industry/",
+      "bytes": 60324
+    },
+    {
+      "file": "basler/shape-centroid-finder-1.webp",
+      "src": "https://images-ctf.baslerweb.com/dg51pdwahxgw/1UZqVPNsCG30GStWDGRjsM/9b86f6a192fce3830d64f6fbdb86467e/Shape_Centroid_Finder-1.webp",
+      "alt": "Real-time circle matrix detection using the Shape Centroid Finder. The algorithm runs insi",
+      "page": "/en-sg/industry-solutions/semicon-industry/",
+      "bytes": 21504
+    },
+    {
+      "file": "basler/use-case-lens-distortion-correction-solution.webp",
+      "src": "https://images-ctf.baslerweb.com/dg51pdwahxgw/5BZMGN2LTT19QWQnVataNk/a0592eada92bf1cdbaf1dc3ada285a63/Use_Case_Lens_Distortion_Correction_Solution.webp",
+      "alt": "Solution for geometrical lens distortion correction",
+      "page": "/en-sg/industry-solutions/semicon-industry/",
+      "bytes": 138458
+    },
+    {
+      "file": "basler/jpeg-compression-for-machine-vision.webp",
+      "src": "https://images-ctf.baslerweb.com/dg51pdwahxgw/4gfoCT5JnqoNtlRGlmu7A8/da575c83fca8a7e154ce5de9f8f55702/JPEG_Compression_for_machine_vision.png",
+      "alt": "Effortless JPEG compression straight from your industrial cameras",
+      "page": "/en-sg/industry-solutions/semicon-industry/",
+      "bytes": 59292
+    },
+    {
+      "file": "basler/1.webp",
+      "src": "https://images-ctf.baslerweb.com/dg51pdwahxgw/ogIS0zldmPApwfHZgD5UY/c2d522c15637afd3f75d72bd7b4eed73/1.webp",
+      "alt": "Integrated focus stack camera solution for extended depth of field",
+      "page": "/en-sg/industry-solutions/semicon-industry/",
+      "bytes": 55424
+    },
+    {
+      "file": "basler/landing-page-va-hero-banner-3200px-1800px-2023-0.webp",
+      "src": "https://images-ctf.baslerweb.com/dg51pdwahxgw/6ZRnGyAfh2BM7tZraW3l1p/cfe5868931ed92570b78bf52d0ada1e8/Landing_Page_VA_Hero_Banner_3200px_1800px_2023-01.webp",
+      "alt": "Image-based Autofocus Solution with Algorithms on Frame Grabber FPGA",
+      "page": "/en-sg/industry-solutions/semicon-industry/",
+      "bytes": 68288
+    },
+    {
+      "file": "basler/4.webp",
+      "src": "https://images-ctf.baslerweb.com/dg51pdwahxgw/3VsooYG7YBzpx8t9zQyVOi/8a26eb8468badf34e87fbe5bcae5a029/4.webp",
+      "alt": "",
+      "page": "/en-sg/industry-solutions/semicon-industry/",
+      "bytes": 11818
+    },
+    {
+      "file": "basler/long-exposure-imaging-3200-x-1800-px.webp",
+      "src": "https://images-ctf.baslerweb.com/dg51pdwahxgw/6p4uSXZUwyU1SdOQk7BXSG/09244762e25acf035799274e2284eeac/Long_Exposure_Imaging___3200_x_1800_px_.jpg",
+      "alt": "Introducing an Advanced Solution for Long Exposure Imaging: Tackling Thermal Noise and Hot",
+      "page": "/en-sg/industry-solutions/semicon-industry/",
+      "bytes": 28486
+    },
+    {
+      "file": "basler/mlcc-stacking-alignment.webp",
+      "src": "https://images-ctf.baslerweb.com/dg51pdwahxgw/77SgPJNCTFW6mDXuQ9KTrP/a0efa9fa02e98bfa25c7e1597fe3a678/MLCC_stacking_alignment.webp",
+      "alt": "FPGA-based processing combines HDR image enhancement with real-time control signal generat",
+      "page": "/en-sg/industry-solutions/semicon-industry/",
+      "bytes": 78314
+    },
+    {
+      "file": "basler/1.webp",
+      "src": "https://images-ctf.baslerweb.com/dg51pdwahxgw/5Jl7f69g8uEMUXJyHZJq6U/b228d340b5c594d538092b542c563cb6/1.webp",
+      "alt": "bard board",
+      "page": "/en-sg/industry-solutions/pcb-industry/",
+      "bytes": 28222
+    },
+    {
+      "file": "basler/3.webp",
+      "src": "https://images-ctf.baslerweb.com/dg51pdwahxgw/7gaGJK8DMmAzXhbe64AROw/8aa6a87e807cd2552eb6041e043169fa/3.webp",
+      "alt": "Solder Paste (SPI)",
+      "page": "/en-sg/industry-solutions/pcb-industry/",
+      "bytes": 19288
+    },
+    {
+      "file": "basler/2025-10-pcb-market-webpage-graphic-3200px-1800px.webp",
+      "src": "https://images-ctf.baslerweb.com/dg51pdwahxgw/3YTSZKtBdsTzSmbQf1VBIL/dfb96bfa7cef3dd327b9af865902584e/2025-10_-PCB_Market-_Webpage__Graphic_3200px_1800px.webp",
+      "alt": "PCB AOI",
+      "page": "/en-sg/industry-solutions/pcb-industry/",
+      "bytes": 23264
+    },
+    {
+      "file": "basler/transparent-adhesive-inspection.webp",
+      "src": "https://images-ctf.baslerweb.com/dg51pdwahxgw/4CvnThxdd4sCEGlmLNjIEh/76e1acc7a8884275f92d96162e49bb5a/transparent-adhesive-inspection.webp",
+      "alt": "Accrurate Positioning and Quality Control in PCB Lamination",
+      "page": "/en-sg/industry-solutions/pcb-industry/",
+      "bytes": 45524
+    },
+    {
+      "file": "basler/cowop-1.webp",
+      "src": "https://images-ctf.baslerweb.com/dg51pdwahxgw/1Qpb0vUqGsJjLg7PAUpu4t/4dc0bce7f5b9af234140463ab0e4568b/CoWoP-1.webp",
+      "alt": "In CoWoP packaging, substrate-like PCB inspection requires scaling semiconductor-level ima",
+      "page": "/en-sg/industry-solutions/pcb-industry/",
+      "bytes": 107708
+    },
+    {
+      "file": "basler/high-precision-vias.webp",
+      "src": "https://images-ctf.baslerweb.com/dg51pdwahxgw/fP7DCRyZkzp5xvFvcsMJj/6c193e9704535a36ad542365ec901cf2/High-precision-vias.webp",
+      "alt": "By precise centroid calculation, the system reliably evaluates target and actual values.",
+      "page": "/en-sg/industry-solutions/pcb-industry/",
+      "bytes": 250634
+    },
+    {
+      "file": "basler/ccl-inspection.webp",
+      "src": "https://images-ctf.baslerweb.com/dg51pdwahxgw/27B6gXDIbFVVfbPuEpxbu1/568cab20e81abaad80d4faed869c0f02/CCL-inspection.webp",
+      "alt": "High-speed surface inspection of copper foil and finished CCL",
+      "page": "/en-sg/industry-solutions/pcb-industry/",
+      "bytes": 72404
+    },
+    {
+      "file": "basler/vision-system-inspecting-pcb-markers-v2.webp",
+      "src": "https://images-ctf.baslerweb.com/dg51pdwahxgw/4YGEdPaMgHiTg8XoaOThI2/520ca477ee685b85a0d82e45c7e8ad87/Vision_System_inspecting_PCB_markers_V2.png",
+      "alt": "Alignment mark on PCB",
+      "page": "/en-sg/industry-solutions/pcb-industry/",
+      "bytes": 39966
+    },
+    {
+      "file": "basler/3d-aoi-system-with-coaxpress-components.webp",
+      "src": "https://images-ctf.baslerweb.com/dg51pdwahxgw/2yY5j5F5xJZ5qdDb5KiHJ1/77cd21dfe906800776b9b60a44c6a140/3d-aoi-system-with-coaxpress-components.webp",
+      "alt": "Optical quality control of electronic components",
+      "page": "/en-sg/industry-solutions/pcb-industry/",
+      "bytes": 104396
+    },
+    {
+      "file": "basler/tdi-camera-system-02-t.webp",
+      "src": "https://images-ctf.baslerweb.com/dg51pdwahxgw/5Il293pmSEDBmX1mtVFZEO/f040843ad4b46e05b40f500d0f3cd74b/TDI-camera-system_02-t.webp",
+      "alt": "Complete system includes a TDI line scan camera, data forwarding frame grabber, software, ",
+      "page": "/en-sg/industry-solutions/pcb-industry/",
+      "bytes": 67268
+    },
+    {
+      "file": "basler/industry-applications-display-inspection.webp",
+      "src": "https://images-ctf.baslerweb.com/dg51pdwahxgw/4G7t4XfPUFsIiXekiawoPx/10937b43be0568c5910fb4abc71d36ea/industry-applications-display-inspection.webp",
+      "alt": "Inspection of flat panel displays",
+      "page": "/en-sg/industry-solutions/electronics-industry/",
+      "bytes": 120608
+    },
+    {
+      "file": "basler/pcba.webp",
+      "src": "https://images-ctf.baslerweb.com/dg51pdwahxgw/6w0JeIQ1UBsyd3qdj1WOPh/a20e664b461460c184a0e4dd2a0b1ad3/PCBA.webp",
+      "alt": "PCBA Inspection with Basler Vision",
+      "page": "/en-sg/industry-solutions/electronics-industry/",
+      "bytes": 118864
+    },
+    {
+      "file": "basler/component.webp",
+      "src": "https://images-ctf.baslerweb.com/dg51pdwahxgw/6gXRTOoPvN0EFHTEFrsdi6/1e65bf7f08cd77c5a43190f54295611a/Component.png",
+      "alt": "Electronic Component Quality Control",
+      "page": "/en-sg/industry-solutions/electronics-industry/",
+      "bytes": 32250
+    },
+    {
+      "file": "basler/consumer-device-01.webp",
+      "src": "https://images-ctf.baslerweb.com/dg51pdwahxgw/1x6NanbhTodnybr0OenjX6/56a5916a26ac06239c54081e79f03a98/Consumer_Device-01.png",
+      "alt": "Consumer device inspection",
+      "page": "/en-sg/industry-solutions/electronics-industry/",
+      "bytes": 12716
+    },
+    {
+      "file": "basler/battery-production-calendering-t.webp",
+      "src": "https://images-ctf.baslerweb.com/dg51pdwahxgw/2D6O75PURJU4Y0xHlGuaRs/3d079d81511123bf7781b5a4935289d1/battery-production-calendering-t.webp",
+      "alt": "Machine vision technology is used to monitor the calendering process in real time",
+      "page": "/en-sg/industry-solutions/electronics-industry/",
+      "bytes": 73180
+    },
+    {
+      "file": "basler/33.webp",
+      "src": "https://images-ctf.baslerweb.com/dg51pdwahxgw/18ISClCDg69Fw2fxXgirKK/8b5f5add92b5fd06d7b2cc9de5ff1877/33.webp",
+      "alt": "MLCC layer stacking illustration: Continuous build-up shifts the top surface, requiring re",
+      "page": "/en-sg/industry-solutions/electronics-industry/",
+      "bytes": 41772
+    },
+    {
+      "file": "basler/hdr-application-images-3200px-1800px-2025-3.webp",
+      "src": "https://images-ctf.baslerweb.com/dg51pdwahxgw/2VUOlzbRl8xwaIfsOLQCi9/bc3b6a11efaa90ae6dc7d0452a82fa5a/HDR_APPLICATION_IMAGES_3200px_1800px_2025_3.webp",
+      "alt": "HDR images are contrasted before and after, showing a significant improvement in the prese",
+      "page": "/en-sg/industry-solutions/electronics-industry/",
+      "bytes": 13034
+    },
+    {
+      "file": "basler/lens-and-light-control-application.webp",
+      "src": "https://images-ctf.baslerweb.com/dg51pdwahxgw/2lx7sVTYzLrtyAwFgJn4fL/5681279f1fe8a2828d6e521e38bdcc5a/lens-and-light-control-application.webp",
+      "alt": "Lens and Lighting Control at Basler",
+      "page": "/en-sg/industry-solutions/electronics-industry/",
+      "bytes": 46710
+    },
+    {
+      "file": "basler/vc-robotic-vision-02-2300px.webp",
+      "src": "https://images-ctf.baslerweb.com/dg51pdwahxgw/17ygt6cpnkDWgPKHf8yv4L/f7c220848852bdc9a1c828010b19b599/VC_Robotic_Vision_02_2300px.webp",
+      "alt": "Robot arm supports humans with machine vision",
+      "page": "/en-sg/industry-solutions/vision-guided-robotics/",
+      "bytes": 65064
+    },
+    {
+      "file": "basler/industry-applications-robotics-compatibility.webp",
+      "src": "https://images-ctf.baslerweb.com/dg51pdwahxgw/CYENpg04YnJiUuKJYJgGN/8d93e113d8532c5e57ebe104f18871b9/industry-applications-robotics-compatibility.webp",
+      "alt": "Robotics brands like ROS, Universal Robot work perfectly with Basler vision systems",
+      "page": "/en-sg/industry-solutions/vision-guided-robotics/",
+      "bytes": 30704
+    },
+    {
+      "file": "basler/iuna-inspection-paragraph.webp",
+      "src": "https://images-ctf.baslerweb.com/dg51pdwahxgw/47JxfpvhfbeFuqcmKjsUca/5d588b4baae7000f963fce9292c7a3c7/iuna-inspection-paragraph.webp",
+      "alt": "Basler cameras inspect weld seams for length, width, pores, cracks, and interruptions.",
+      "page": "/en-sg/industry-solutions/vision-guided-robotics/",
+      "bytes": 51610
+    },
+    {
+      "file": "basler/alsontech-roboter-vision-systeme.webp",
+      "src": "https://images-ctf.baslerweb.com/dg51pdwahxgw/76SzaYkQITRhvwur7DuTFv/48168e466e67b109664e55b61dd906b3/alsontech-roboter-vision-systeme.webp",
+      "alt": "3D robot vision systems for assembly lines of automotive industry",
+      "page": "/en-sg/industry-solutions/vision-guided-robotics/",
+      "bytes": 198124
+    },
+    {
+      "file": "basler/basler-itempickai-robotic-grasp-point-detection.webp",
+      "src": "https://images-ctf.baslerweb.com/dg51pdwahxgw/3zDeyC7LvxdHG3NeSF3UEQ/8104ccca08033beeaa01cb5f7faa599a/basler-itempickai-robotic-grasp-point-detection.webp",
+      "alt": "AI-based gripping point determination",
+      "page": "/en-sg/industry-solutions/vision-guided-robotics/",
+      "bytes": 106490
+    },
+    {
+      "file": "basler/autonomous-robots-3d-vision-soto-magazino.webp",
+      "src": "https://images-ctf.baslerweb.com/dg51pdwahxgw/2U6NFDXQKDQF1Xgofxp5Lk/d060e5b62c8638cbf154bb12aca0289c/autonomous_robots_3d_vision_soto_magazino.webp",
+      "alt": "Autonomous Robots with 3D Vision in Production Logistics",
+      "page": "/en-sg/industry-solutions/vision-guided-robotics/",
+      "bytes": 134978
+    },
+    {
+      "file": "basler/uc-apera-learning-process-1380x735px.webp",
+      "src": "https://images-ctf.baslerweb.com/dg51pdwahxgw/1XrqyghSfk3NdqzqJOfipd/08b8106718b00234e5dc3b37e7a4e2c0/UC_Apera_Learning_Process_1380x735px.jpg",
+      "alt": "Apera Vue generates 3D scene information from 2D images",
+      "page": "/en-sg/industry-solutions/vision-guided-robotics/",
+      "bytes": 41784
+    },
+    {
+      "file": "basler/bin-picking.webp",
+      "src": "https://images-ctf.baslerweb.com/dg51pdwahxgw/11V67rhwkif7WLZd5IPfC1/a89bd8dcdbde7e8e2977b41102e484ea/Bin-Picking.webp",
+      "alt": "Bin picking",
+      "page": "/en-sg/industry-solutions/vision-guided-robotics/",
+      "bytes": 31052
+    },
+    {
+      "file": "basler/industry-applications-robotics.webp",
+      "src": "https://images-ctf.baslerweb.com/dg51pdwahxgw/ZA8ApDCvORUmMnXp2KDZf/953134d9bc367910c738192fa7ca2ead/industry-applications-robotics.webp",
+      "alt": "Vanomation’s Robotic Print Applicator (RPA)",
+      "page": "/en-sg/industry-solutions/vision-guided-robotics/",
+      "bytes": 72354
+    },
+    {
+      "file": "basler/cs-flex-n-gate-apera-camera-bracket-1380x735px.webp",
+      "src": "https://images-ctf.baslerweb.com/dg51pdwahxgw/5Jixs2hTjhsiyN7fO6nVEY/b2ea8090e9027b90fc992a910f14cba7/CS_Flex_n_Gate_Apera_Camera_Bracket_1380x735px.webp",
+      "alt": "Precisely placed to the millimeter every time!",
+      "page": "/en-sg/industry-solutions/vision-guided-robotics/",
+      "bytes": 33538
+    },
+    {
+      "file": "basler/blaze.webp",
+      "src": "https://images-ctf.baslerweb.com/dg51pdwahxgw/vfZhYri2qplglEbChF56O/e37a69cf4ce646aebba1aeb9a2bb6bb3/blaze.webp",
+      "alt": "Basler ToF Camera",
+      "page": "/en-sg/industry-solutions/vision-guided-robotics/",
+      "bytes": 23488
+    },
+    {
+      "file": "basler/basler-ip67-system-t.webp",
+      "src": "https://images-ctf.baslerweb.com/dg51pdwahxgw/4spW7ASSxd1xVkCp9xUQ6G/2cbe9d6c9d318452b333091f8bb3a15a/basler-ip67-system-t.webp",
+      "alt": "Basler's IP67 camera & components form a complete, reliable solution.",
+      "page": "/en-sg/industry-solutions/vision-guided-robotics/",
+      "bytes": 45102
+    },
+    {
+      "file": "basler/industry-applications-mls-2.webp",
+      "src": "https://images-ctf.baslerweb.com/dg51pdwahxgw/1Lp7adOS51H1yXGfW9Kx9K/d36251752bd2458b558f387650d7810b/industry-applications-mls-2.webp",
+      "alt": "Medical imaging",
+      "page": "/en-sg/industry-applications/medical-life-sciences/",
+      "bytes": 65208
+    },
+    {
+      "file": "basler/industry-applications-mls-ophthalmology.webp",
+      "src": "https://images-ctf.baslerweb.com/dg51pdwahxgw/2VsU68IHlq9kffn1m57Bjd/0c994e4d7b1a4486894102ac346506d4/industry-applications-mls-ophthalmology.webp",
+      "alt": "Fundus camera and co. for ophthalmology",
+      "page": "/en-sg/industry-applications/medical-life-sciences/",
+      "bytes": 56704
+    },
+    {
+      "file": "basler/industry-applications-mls-microscopy.webp",
+      "src": "https://images-ctf.baslerweb.com/dg51pdwahxgw/7pxMAwPpJ1TB16CWi6M27X/cf9af3d638389ebe7e5896270caed788/industry-applications-mls-microscopy.webp",
+      "alt": "Vision solutions for microscopy",
+      "page": "/en-sg/industry-applications/medical-life-sciences/",
+      "bytes": 73368
+    },
+    {
+      "file": "basler/industry-applications-mls-medical-imaging-system.webp",
+      "src": "https://images-ctf.baslerweb.com/dg51pdwahxgw/1XMCKFD9e7acSiPrQFuDQc/6408db0401da0dcaf005e03fbeacc4ca/industry-applications-mls-medical-imaging-systems.webp",
+      "alt": "Cameras for medical imaging systems",
+      "page": "/en-sg/industry-applications/medical-life-sciences/",
+      "bytes": 89552
+    },
+    {
+      "file": "basler/2512-application-use-case-contact-lens-inspectio.webp",
+      "src": "https://images-ctf.baslerweb.com/dg51pdwahxgw/3BLzd8rKeqBY8TrNXe5x8F/2bbffe3313119df9a525777d58054c86/2512_Application_Use_Case__Contact_lens_inspection__1_.webp",
+      "alt": "Contact lenses are medical devices produced at high volume, requiring reliable automated i",
+      "page": "/en-sg/industry-applications/medical-life-sciences/",
+      "bytes": 66604
+    },
+    {
+      "file": "basler/medical-solutions-in-mls-patient-positioning-138.webp",
+      "src": "https://images-ctf.baslerweb.com/dg51pdwahxgw/3kxjaBCXItfW36AruobU0n/2eb060d25e48f4916662f8d63b934614/Medical_Solutions_in_MLS_Patient_positioning_1380x735px.webp",
+      "alt": "Vision solution for contactless patient positioning in CT",
+      "page": "/en-sg/industry-applications/medical-life-sciences/",
+      "bytes": 61774
+    },
+    {
+      "file": "basler/micro-color-calibration.webp",
+      "src": "https://images-ctf.baslerweb.com/dg51pdwahxgw/4dDEKGlhw40lPb2nZQB80A/365fd49b827270135d173d6a6efd2659/Micro-Color_Calibration.webp",
+      "alt": "Consistent Color Calibration Across High-Magnification Systems",
+      "page": "/en-sg/industry-applications/medical-life-sciences/",
+      "bytes": 22968
+    },
+    {
+      "file": "basler/cs-x-ray-fluoroscopy-system.webp",
+      "src": "https://images-ctf.baslerweb.com/dg51pdwahxgw/5BUSt7w6NeHjf47JdPIOwL/869908e3536c07e0695209e28609da18/CS-x-ray-fluoroscopy-system.webp",
+      "alt": "Fluoroscopic system",
+      "page": "/en-sg/industry-applications/medical-life-sciences/",
+      "bytes": 27900
+    },
+    {
+      "file": "basler/basler-ophthalmology-use-case-header-image.webp",
+      "src": "https://images-ctf.baslerweb.com/dg51pdwahxgw/cgML8UjmQbLbSN9hjKCDP/36ff87f8852184b3e22ded6aaad33365/Basler_Ophthalmology_Use_Case_Header_Image.webp",
+      "alt": "100 % Customized Vision System for Scalability in Ophthalmology",
+      "page": "/en-sg/industry-applications/medical-life-sciences/",
+      "bytes": 47618
+    },
+    {
+      "file": "basler/presence-of-lens.webp",
+      "src": "https://images-ctf.baslerweb.com/dg51pdwahxgw/1wPKU3PS9FYh5GYhrshXie/b7612cf5c9d17aa230a36e25875d9723/presence_of_lens.webp",
+      "alt": "Under visible light, the transparent lens is nearly invisible against its background. At 1",
+      "page": "/en-sg/industry-applications/medical-life-sciences/",
+      "bytes": 29432
+    },
+    {
+      "file": "basler/medical-solutions-in-mls-bacteria-classification.webp",
+      "src": "https://images-ctf.baslerweb.com/dg51pdwahxgw/4EAVSwyQMQvG7w1oj2cjfj/93b6292d1c842c76cde986af461c12d5/Medical_Solutions_in_MLS_Bacteria_classification_1380x735px.png",
+      "alt": "Compact CNN-Based Bacteria Classification",
+      "page": "/en-sg/industry-applications/medical-life-sciences/",
+      "bytes": 30716
+    },
+    {
+      "file": "basler/hbm-thermo-compression-bonding-camera-inspection.webp",
+      "src": "https://images-ctf.baslerweb.com/dg51pdwahxgw/2RzzpKqWB1N61U390h3SKj/79b3129fab5bb446323863c12f866cf8/hbm-thermo-compression-bonding-camera-inspection-stations.webp",
+      "alt": "Camera stations in an HBM thermo-compression bonder: wafer map and pick, up- and down-look",
+      "page": "/en-sg/use-cases/semicon-thermo-compression-bonding/",
+      "bytes": 27316
+    },
+    {
+      "file": "basler/imga-heat-stack.webp",
+      "src": "https://images-ctf.baslerweb.com/dg51pdwahxgw/siwj5wv09BPiB07yD37uX/835b6a9bd3bb9230c20af1a7a7fdfa0f/imgA_heat_stack.webp",
+      "alt": "Heat from the bond head and stage shifts the camera-to-tool offset, while the bond site ri",
+      "page": "/en-sg/use-cases/semicon-thermo-compression-bonding/",
+      "bytes": 12452
+    },
+    {
+      "file": "basler/image.webp",
+      "src": "https://images-ctf.baslerweb.com/dg51pdwahxgw/2gbH4PoxWQvkRzDH75zIrW/82a11c67523b28b6f104342d60cec7b1/image.png",
+      "alt": "Several small fields or fewer larger ones: larger fields cut moves per die but need a high",
+      "page": "/en-sg/use-cases/semicon-thermo-compression-bonding/",
+      "bytes": 30904
+    },
+    {
+      "file": "basler/109578-a2a5060-35cc-area-scan-camera-01.webp",
+      "src": "https://images-ctf.baslerweb.com/dg51pdwahxgw/10waOIoin1cfTG5B6sunmL/e68ff70c16dbb284aa1a7a603d81a49f/109578_a2A5060-35cc_area-scan-camera_01.webp",
+      "alt": "Basler ace 2 a2A5060-35cc Area Scan Camera",
+      "page": "/en-sg/use-cases/semicon-thermo-compression-bonding/",
+      "bytes": 73318
+    },
+    {
+      "file": "basler/illumination-overview-02.webp",
+      "src": "https://images-ctf.baslerweb.com/dg51pdwahxgw/1BJrII05VIt4POouMofQIv/9107a96cca40ae2d98a8fca460ed65d8/Illumination_Overview-02.webp",
+      "alt": "Basler's lighting portfolio for machine vision includes a wide variety of lighting types a",
+      "page": "/en-sg/use-cases/semicon-thermo-compression-bonding/",
+      "bytes": 72954
+    },
+    {
+      "file": "basler/adhesive-comparison-under-white-light.webp",
+      "src": "https://images-ctf.baslerweb.com/dg51pdwahxgw/4boMhtp14zuFmp095tJKFz/e9150501498c3288c9a80f29fe3a2461/adhesive-comparison-under-white-light.webp",
+      "alt": "Under white light (0.4 ms), only faint adhesive boundaries are visible. With 280 nm DeepUV",
+      "page": "/en-sg/use-cases/transparent-material-uv-inspection/",
+      "bytes": 242596
+    },
+    {
+      "file": "basler/accessories-for-lenses.webp",
+      "src": "https://images-ctf.baslerweb.com/dg51pdwahxgw/7mWvBTjI0iuHiF5o9ClEng/fa5557e809fa8bda37f997e52764ebcf/accessories-for-lenses.webp",
+      "alt": "Lenses accessories",
+      "page": "/en-sg/use-cases/transparent-material-uv-inspection/",
+      "bytes": 44880
+    },
+    {
+      "file": "basler/accessories-illumination-bsl-foil-bracket-set-ri.webp",
+      "src": "https://images-ctf.baslerweb.com/dg51pdwahxgw/4ucuHi2neCLX4Zq7BhMpqb/7833bfff6a72d72421a3e50107d29ea0/accessories-illumination-bsl-foil-bracket-set-ring.webp",
+      "alt": "Accessories for illumination",
+      "page": "/en-sg/use-cases/transparent-material-uv-inspection/",
+      "bytes": 84518
+    },
+    {
+      "file": "basler/smart-blaze-101-edge-processing.webp",
+      "src": "https://images-ctf.baslerweb.com/dg51pdwahxgw/55DgrwDCfy1PpL3CN1vToo/810091a2e9c90248a8fa3545b28c6c0c/smart-blaze-101-edge-processing.webp",
+      "alt": "The smart blaze ToF Camera features an integrated processing unit for running application-",
+      "page": "/en-sg/use-cases/baggage-profiling/",
+      "bytes": 43060
+    },
+    {
+      "file": "basler/baggage-profiling-3d-camera-tof-angle-determinat.webp",
+      "src": "https://images-ctf.baslerweb.com/dg51pdwahxgw/2cmH03hFoYf79z6vmJW2AW/5746f363e3328291ebc9e7a0a7bfe759/baggage-profiling-3d-camera-tof-angle-determination.webp",
+      "alt": "By determining the rotation angle, baggage can be aligned parallel to the edges of conveyo",
+      "page": "/en-sg/use-cases/baggage-profiling/",
+      "bytes": 30668
+    },
+    {
+      "file": "basler/fpcb-line-space-100um.webp",
+      "src": "https://images-ctf.baslerweb.com/dg51pdwahxgw/6imPuWm763ixhqkSHa19o5/838c767a3c13d17eabcbd92cfb97e4a7/fpcb_line_space_100um.png",
+      "alt": "",
+      "page": "/en-sg/use-cases/flexible-pcb-circuit-pattern-defect-inspection/",
+      "bytes": 75642
+    },
+    {
+      "file": "basler/fpcb-line-space-50um.webp",
+      "src": "https://images-ctf.baslerweb.com/dg51pdwahxgw/5iSdJjWdvi5eTt9X0hZ0K1/e671ae9a81b2a50380b79ef7a8c84f58/fpcb_line_space_50um.png",
+      "alt": "Fine-line FPCB (~50 / 50 µm)",
+      "page": "/en-sg/use-cases/flexible-pcb-circuit-pattern-defect-inspection/",
+      "bytes": 94516
+    },
+    {
+      "file": "basler/fpcb-line-space-25um.webp",
+      "src": "https://images-ctf.baslerweb.com/dg51pdwahxgw/3UNUeq2yx0a4HlpNCttK0G/83b700cfc25396fbba44a5bb15d94209/fpcb_line_space_25um.png",
+      "alt": "Advanced FPCB ~25 / 25 µm",
+      "page": "/en-sg/use-cases/flexible-pcb-circuit-pattern-defect-inspection/",
+      "bytes": 115488
+    },
+    {
+      "file": "basler/tdi-line-scan-cameras.webp",
+      "src": "https://images-ctf.baslerweb.com/dg51pdwahxgw/5wtWy0AAZOcvEcByMHlcC4/855093692b347ccc4ff1e4dbe93737bb/tdi-line-scan-cameras.webp",
+      "alt": "tdi-line-scan-cameras",
+      "page": "/en-sg/use-cases/flexible-pcb-circuit-pattern-defect-inspection/",
+      "bytes": 34304
+    },
+    {
+      "file": "basler/pcb-2.webp",
+      "src": "https://images-ctf.baslerweb.com/dg51pdwahxgw/637Xslz5EjSzpEw7oqNdQN/5a51dbf459cbcf80bcc6f5792023427c/PCB_2.jpg",
+      "alt": "High-resolution area-scan imaging supports detailed inspection of localized FPCB features ",
+      "page": "/en-sg/use-cases/flexible-pcb-circuit-pattern-defect-inspection/",
+      "bytes": 265342
+    },
+    {
+      "file": "basler/20217-3d-load-carrier-software-01.webp",
+      "src": "https://images-ctf.baslerweb.com/dg51pdwahxgw/1wQet6j26vDcKp3H9yVAen/fc18c004bf817d86a3f3b02d2f4a373f/20217_3D-load-carrier_software_01.webp",
+      "alt": "3D LoadCarrier",
+      "page": "/en-sg/industry-solutions/pick-and-place-warehouse-automation-intralogistics/",
+      "bytes": 74638
+    },
+    {
+      "file": "basler/20052-basler-3d-itempick-software-01.webp",
+      "src": "https://images-ctf.baslerweb.com/dg51pdwahxgw/4w6Xr2ysik9kcgFcPL4Hbg/aeba24af09db2a9baed9c1a00e54bbdb/20052_basler-3d-itempick_software_01.webp",
+      "alt": "",
+      "page": "/en-sg/industry-solutions/pick-and-place-warehouse-automation-intralogistics/",
+      "bytes": 93346
+    },
+    {
+      "file": "basler/20053-basler-3d-boxpick-software-01.webp",
+      "src": "https://images-ctf.baslerweb.com/dg51pdwahxgw/4rJTpYJqkX51aI1JmLqaDv/ee1320b4891d51ed8f4fb3adbf7ba02a/20053_basler-3d-boxpick_software_01.webp",
+      "alt": "",
+      "page": "/en-sg/industry-solutions/pick-and-place-warehouse-automation-intralogistics/",
+      "bytes": 80130
+    },
+    {
+      "file": "basler/20302-gri-software-01.webp",
+      "src": "https://images-ctf.baslerweb.com/dg51pdwahxgw/0H98SAqxJmyVVLBsSDTsw/f9f2807a95021b5c1912b38366eda942/20302_GRI_software_01.webp",
+      "alt": "3D LoadCarrier",
+      "page": "/en-sg/industry-solutions/pick-and-place-warehouse-automation-intralogistics/",
+      "bytes": 41404
+    },
+    {
+      "file": "basler/basler-support.webp",
+      "src": "https://images-ctf.baslerweb.com/dg51pdwahxgw/2Sj5HAJEYJNaJN5KzERtHd/9dcb57dc431d8b6387ccd83306405c6c/basler-support.webp",
+      "alt": "Efficient integration for a quick start thanks to pylon Software Suite and competent suppo",
+      "page": "/en-sg/industry-solutions/pick-and-place-warehouse-automation-intralogistics/",
+      "bytes": 43222
+    },
+    {
+      "file": "basler/uc-bin-picking-stereo-vision.webp",
+      "src": "https://images-ctf.baslerweb.com/dg51pdwahxgw/20StENBTNuzYdm3indN6sP/edf96cbdc88d8d16b305475054ad4190/UC-bin-picking-stereo-vision.webp",
+      "alt": "Bin Picking Stereo Vision",
+      "page": "/en-sg/industry-solutions/pick-and-place-warehouse-automation-intralogistics/",
+      "bytes": 80710
+    },
+    {
+      "file": "basler/visioncampus-robotic-vision-1422x800px.webp",
+      "src": "https://images-ctf.baslerweb.com/dg51pdwahxgw/40OW6OijjPQ9IQoKZENRlx/f727a503cb327abccd76fe2949f0bde9/VisionCampus_Robotic_Vision_1422x800px.webp",
+      "alt": "Robots with sight can perform tasks that take humans a lot of time and effort. Computer vi",
+      "page": "/en-sg/industry-solutions/pick-and-place-warehouse-automation-intralogistics/",
+      "bytes": 79438
+    },
+    {
+      "file": "basler/f3f15747-ad86-4c04-a5fb-2a603a5c730d.webp",
+      "src": "https://images-ctf.baslerweb.com/dg51pdwahxgw/UlBOJEHGFcQQ8YddneljZ/161f58eba6820abcdea573612ee0ba40/f3f15747-ad86-4c04-a5fb-2a603a5c730d.webp",
+      "alt": "Time-of-Flight and Stereovision: two of several 3D technologies",
+      "page": "/en-sg/industry-solutions/pick-and-place-warehouse-automation-intralogistics/",
+      "bytes": 57532
+    },
+    {
+      "file": "basler/quad-shutter-control.webp",
+      "src": "https://images-ctf.baslerweb.com/dg51pdwahxgw/4jH0MYht4umIRcTFpW9fQw/9ba7a2d0692a8d241629d05ebf77d8d9/quad_shutter_control.webp",
+      "alt": "Left: Albedo (surface appearance). Right: Surface Gradient (surface geometry). Photometric",
+      "page": "/en-sg/industry-solutions/pick-and-place-warehouse-automation-intralogistics/",
+      "bytes": 54494
+    },
+    {
+      "file": "basler/website-test-handler-images-3200px-1800px-2026.webp",
+      "src": "https://images-ctf.baslerweb.com/dg51pdwahxgw/W1NmtRFhmjG7L7q4pTTna/7d5de559bdc4fdaec2b0a115d256ac1a/Website_Test-Handler_Images_3200px_1800px_2026.webp",
+      "alt": "Vision provides precise X/Y/θ position data to support reliable device-to-contactor alignm",
+      "page": "/en-sg/use-cases/semicon-test-handler-alignment/",
+      "bytes": 54990
+    },
+    {
+      "file": "basler/website-test-handler-images-3200px-1800px-2026.webp",
+      "src": "https://images-ctf.baslerweb.com/dg51pdwahxgw/5fmx71Ky26eGNeUtjENU5K/08f6aa52574e2277bc9db927d066de13/Website_Test-Handler_Images_3200px_1800px_2026.webp",
+      "alt": "Different vision stations require different combinations of image detail, field of view, s",
+      "page": "/en-sg/use-cases/semicon-test-handler-alignment/",
+      "bytes": 88766
+    },
+    {
+      "file": "basler/288c6471-fef6-4e2a-b4a3-60efbba4df1b.webp",
+      "src": "https://images-ctf.baslerweb.com/dg51pdwahxgw/6W04wUqqVxgSUtd952Cyu0/fd921920ec93584b70054786f64a2ee4/288c6471-fef6-4e2a-b4a3-60efbba4df1b.png",
+      "alt": "3D height imaging reveals stacked or tilted chips in a tray, helping verify device placeme",
+      "page": "/en-sg/use-cases/semicon-test-handler-alignment/",
+      "bytes": 114128
+    }
+  ],
+  "hikrobot": [
+    {
+      "file": "hikrobot/fpd-display-display-screen-production-management-code-readin.jpg",
+      "src": "https://www.hikrobotics.com/en2/source/robot/image/2021/1/12/20210112080516633.jpg",
+      "title": "Display Screen Production Management Code Reading",
+      "sub": "Product ID QR code information is identified and extracted at each production stage",
+      "cat": "FPD / Display",
+      "bytes": 63895
+    },
+    {
+      "file": "hikrobot/fpd-display-screen-defect-detection.jpg",
+      "src": "https://www.hikrobotics.com/en2/source/robot/image/2021/1/12/20210112080815218.jpg",
+      "title": "Screen Defect Detection",
+      "sub": "Automatic detection of glass edge breakage, dirt, water droplets and cracks",
+      "cat": "FPD / Display",
+      "bytes": 24434
+    },
+    {
+      "file": "hikrobot/fpd-display-lcd-aoi-visual-inspection.jpg",
+      "src": "https://www.hikrobotics.com/en2/source/robot/image/2021/1/12/20210112080838353.jpg",
+      "title": "LCD AOI Visual Inspection",
+      "sub": "Accurate quantitative detection of LCD point, line and mura defects",
+      "cat": "FPD / Display",
+      "bytes": 58073
+    },
+    {
+      "file": "hikrobot/electronics-vision-positioning-guidance.jpg",
+      "src": "https://www.hikrobotics.com/en2/source/robot/image/2021/1/12/20210112082915427.jpg",
+      "title": "Vision Positioning Guidance",
+      "sub": "Position information guides the robot for pick-and-place operations",
+      "cat": "Electronics",
+      "bytes": 52974
+    },
+    {
+      "file": "hikrobot/electronics-code-system-identification.jpg",
+      "src": "https://www.hikrobotics.com/en2/source/robot/image/2021/1/12/20210112082921673.jpg",
+      "title": "Code System Identification",
+      "sub": "Product identity ID reading across electronics manufacturing links",
+      "cat": "Electronics",
+      "bytes": 42013
+    },
+    {
+      "file": "hikrobot/electronics-electronic-defect-detection.jpg",
+      "src": "https://www.hikrobotics.com/en2/source/robot/image/2021/1/12/20210112082928987.jpg",
+      "title": "Electronic Defect Detection",
+      "sub": "Scratch, damage, spot and color-difference detection on electronic product surfaces",
+      "cat": "Electronics",
+      "bytes": 31892
+    },
+    {
+      "file": "hikrobot/semiconductor-integrated-circuit-electronic-component-appearance-inspection.jpg",
+      "src": "https://www.hikrobotics.com/en2/source/robot/image/2021/1/13/20210113024549919.jpg",
+      "title": "Electronic Component Appearance Inspection",
+      "sub": "Appearance inspection of SMD products and silicon chips",
+      "cat": "Semiconductor / Integrated Circuit",
+      "bytes": 190555
+    },
+    {
+      "file": "hikrobot/semiconductor-integrated-circuit-chip-appearance-inspection.jpg",
+      "src": "https://www.hikrobotics.com/en2/source/robot/image/2021/1/13/20210113024805838.jpg",
+      "title": "Chip Appearance Inspection",
+      "sub": "IC chip size, appearance and flatness inspection",
+      "cat": "Semiconductor / Integrated Circuit",
+      "bytes": 43007
+    },
+    {
+      "file": "hikrobot/semiconductor-integrated-circuit-pcb-printed-circuit-detection.jpg",
+      "src": "https://www.hikrobotics.com/en2/source/robot/image/2021/1/13/20210113024851008.jpg",
+      "title": "PCB Printed Circuit Detection",
+      "sub": "Appearance size, position and defect detection of PCBs",
+      "cat": "Semiconductor / Integrated Circuit",
+      "bytes": 59595
+    },
+    {
+      "file": "hikrobot/logistics-visual-tracking-management.jpg",
+      "src": "https://www.hikrobotics.com/en2/source/robot/image/2021/1/13/20210113030559415.jpg",
+      "title": "Visual Tracking Management",
+      "sub": "Supervise key production nodes and trace problem scenes accurately",
+      "cat": "Logistics",
+      "bytes": 112759
+    },
+    {
+      "file": "hikrobot/logistics-automatic-cargo-sensing-dws.png",
+      "src": "https://www.hikrobotics.com/en2/source/robot/image/2021/1/13/20210113030415100.png",
+      "title": "Automatic Cargo Sensing (DWS)",
+      "sub": "Packages automatically weighed, volume-measured and barcode-recognized",
+      "cat": "Logistics",
+      "bytes": 170206
+    },
+    {
+      "file": "hikrobot/logistics-logistics-perception.jpg",
+      "src": "https://www.hikrobotics.com/en2/source/robot/image/2021/1/13/20210113030551560.jpg",
+      "title": "Logistics Perception",
+      "sub": "Deep learning and multi-dimensional sensing for logistics operations",
+      "cat": "Logistics",
+      "bytes": 72682
+    },
+    {
+      "file": "hikrobot/logistics-single-piece-separation-system.png",
+      "src": "https://www.hikrobotics.com/en2/source/robot/image/2021/1/13/20210113033824121.png",
+      "title": "Single Piece Separation System",
+      "sub": "Automated singulation replacing manual unloading for higher efficiency",
+      "cat": "Logistics",
+      "bytes": 187641
+    }
+  ]
+}

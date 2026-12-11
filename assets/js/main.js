@@ -116,21 +116,8 @@
     });
   }
 
-  /* ---- Subtle hero parallax (pointer, desktop only) ---- */
-  var vp = document.querySelector(".viewport");
-  if (vp && window.matchMedia("(pointer: fine)").matches &&
-      !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-    var hero = vp.closest(".hero") || document;
-    hero.addEventListener("pointermove", function (e) {
-      var r = vp.getBoundingClientRect();
-      var dx = (e.clientX - (r.left + r.width / 2)) / r.width;
-      var dy = (e.clientY - (r.top + r.height / 2)) / r.height;
-      vp.style.transform = "perspective(900px) rotateY(" + (dx * 3.5) + "deg) rotateX(" + (-dy * 3.5) + "deg)";
-    });
-    hero.addEventListener("pointerleave", function () {
-      vp.style.transform = "";
-    });
-  }
+  /* ---- Hero slideshow parallax removed — hero now uses the image slideshow
+     rendered by assets/js/hero-slideshow.js ---- */
 })();
 
 /* ------------------------------------------------------------------

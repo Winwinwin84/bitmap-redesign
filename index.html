@@ -103,17 +103,15 @@
       </div>
     </div>
     <div class="hero__visual" data-reveal data-reveal-delay="200">
-      <div class="viewport" aria-hidden="true">
-        <div class="viewport__grid"></div>
-        <div class="viewport__part" style="left:22%; top:30%; width:30%; height:22%;"></div>
-        <div class="viewport__part" style="left:56%; top:52%; width:22%; height:26%;"></div>
-        <div class="viewport__target" style="left:20%; top:27%;"></div>
-        <div class="viewport__scan"></div>
-        <span class="viewport__hud viewport__hud--tl"><span class="dot"></span>LIVE · CAM-01</span>
-        <span class="viewport__hud viewport__hud--tr">INSPECT</span>
-        <span class="viewport__hud viewport__hud--bl">RES 5472 × 3648</span>
-        <span class="viewport__hud viewport__hud--br">PASS 144 / 144</span>
-      </div>
+      <figure class="showcase" id="hero-showcase">
+        <div class="showcase__stage" id="showcase-stage"></div>
+        <figcaption class="showcase__caption" id="showcase-caption"></figcaption>
+        <div class="showcase__bar" aria-hidden="true"><span id="showcase-progress"></span></div>
+        <div class="showcase__ctrl">
+          <div class="showcase__dots" id="showcase-dots"></div>
+          <button class="showcase__pause" id="showcase-pause" type="button" aria-pressed="false">Pause</button>
+        </div>
+      </figure>
     </div>
   </div>
 </section>
@@ -234,6 +232,8 @@
 </footer>
 
 <script src="assets/data/whatsapp.js"></script>
+<script src="assets/data/hero.js"></script>
+<script src="assets/js/hero-slideshow.js"></script>
 <script src="assets/js/main.js"></script>
 </body>
 </html>

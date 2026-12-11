@@ -13,7 +13,10 @@ HTML/CSS/JS with a token-based design system, **plus a data-driven product shop*
 - `assets/css/components.css` — nav, buttons, cards, hero viewport, family bar, stats,
   timeline, forms, footer, scroll-progress, shop (tabs/filters/cards), product detail, admin
 - `assets/js/main.js` — sticky nav, mobile menu, mega menu aria, scroll-reveal (IO + fallback), progress
-  bar, form stub, hero parallax
+  bar, form stub
+- `assets/data/hero.js` + `assets/js/hero-slideshow.js` — homepage hero slideshow
+  (shipped data + localStorage overlay, crossfade/Ken Burns, dots, pause)
+- `image-manager.html` + `assets/js/image-manager.js` — add/remove/reorder hero images
 - `assets/data/catalog.js` — **the catalogue database** (tabs, sub-categories, filter groups,
   card attributes, products with attributes/pros/cons/optional price). Single source of truth.
 - `assets/js/catalog-store.js` — loads catalog + localStorage overlay; shared SVG art library
@@ -44,6 +47,37 @@ specs/prices before launch.
 space-separated word must appear in the product's name, brand, series, attributes
 or description. It narrows the grid, the result count and the filter counts
 together; it resets when you switch category tabs.
+
+### Hero slideshow + image manager (added 2026-12-11)
+
+- The hero's right column is no longer the canvas "LIVE CAM-01" mock (markup +
+  main.js parallax removed). It is now a **photo slideshow** of real machine-vision
+  applications: crossfade + Ken Burns drift, caption chip, progress bar, dots and
+  a pause button. Auto-advance pauses off-screen / on hidden tabs; with
+  `prefers-reduced-motion` there is no auto-advance (dots only) and no Ken Burns.
+- `assets/data/hero.js` — `window.BITMAP_HERO = { interval, images:[{src, caption}] }`
+  (12 curated slides shipped). Same shipped+overlay pattern as the catalogue:
+  localStorage key **`bitmap-hero`** overrides it in the browser.
+- `assets/js/hero-slideshow.js` — renders the slideshow on any page containing a
+  `#hero-showcase` figure (homepage + the manager's preview). Re-runnable: it
+  clears its containers first, which is how the manager refreshes its live preview.
+- `image-manager.html` + `assets/js/image-manager.js` — add / remove / reorder /
+  re-caption slides with a live preview; **Export hero.js** downloads the file to
+  upload back to `assets/data/hero.js`. Linked from admin.html's nav ("Hero images").
+- `assets/img/showcase/` — harvested application photography:
+  - `basler/` — 108 images (webp, 1280w) crawled from baslerweb.com/en-sg/solutions/
+    + its industry/use-case subpages (Contentful CDN, `?w=&fm=webp` params).
+  - `hikrobot/` — 13 application images with titles/subtitles from
+    hikrobotics.com/en/machinevision/application/ (4 category list pages).
+  - `manifest.json` — every file with its source URL + original caption.
+  The 12 in hero.js are a curated mix; swap freely via the manager.
+
+> **⚠️ Copyright — read before launch.** The Basler photos are Basler AG's
+> copyrighted marketing material and **Bitmap is not a Basler partner** — these
+> must be replaced with the client's own project photos (or licensed) before the
+> site goes live. The Image Manager exists precisely so this swap is a
+> content task, not a code change. Hikrobot images are defensible under the
+> distributor relationship, but confirm with Hikrobot's channel marketing terms.
 
 ### Applications page (added 2026-12-11)
 
