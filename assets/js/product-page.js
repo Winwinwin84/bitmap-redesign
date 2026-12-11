@@ -30,29 +30,9 @@
     ? '<p class="pdp__price">' + esc(p.price) + "</p>"
     : '<p class="pdp__price pdp__price--quote">Price on application</p>';
 
-  /* Full harvested spec sheet (grouped) when available, curated attributes otherwise */
-  var specTableHTML;
-  if (p.specs && p.specs.length) {
-    var groups = [];
-    p.specs.forEach(function (s) {
-      var g = s.group || "General";
-      if (!groups.length || groups[groups.length - 1][0] !== g) groups.push([g, []]);
-      groups[groups.length - 1][1].push(s);
-    });
-    specTableHTML = groups.map(function (g) {
-      return '<h3 class="spec-group-title">' + esc(g[0]) + "</h3>" +
-        '<table class="spec-table"><caption class="visually-hidden">' + esc(g[0]) + " specifications</caption><tbody>" +
-        g[1].map(function (s) {
-          return '<tr><th scope="row">' + esc(s.name) + "</th><td>" + esc(s.value) + "</td></tr>";
-        }).join("") +
-        "</tbody></table>";
-    }).join("");
-  } else {
-    specTableHTML = '<table class="spec-table"><caption class="visually-hidden">Specifications</caption><tbody>' + Object.keys(p.attributes || {}).map(function (k) {
-      return '<tr><th scope="row">' + esc(k) + "</th><td>" + esc(p.attributes[k]) + "</td></tr>";
-    }).join("") + "</tbody></table>";
-  }
-
+  /* ---- Detail panels (specs / features / downloads) ----
+     Heavy data lives in assets/data/details/<id>.js and is injected on demand;
+     until (or unless) it arrives we fall back to fields on the product itself. */
   function list(items, cls, label) {
     if (!items || !items.length) return "";
     return '<div class="pdp-pl ' + cls + '"><h3>' + label + "</h3><ul>" +
@@ -60,24 +40,81 @@
       "</ul></div>";
   }
 
-  /* Features: harvested vendor data first, editorial pros/cons as fallback */
-  var featHTML = "";
-  if (p.features && p.features.length) {
-    featHTML = '<div class="pdp-pl pdp-pl--feat"><h3>Key features</h3><ul>' +
-      p.features.map(function (t) { return "<li>" + esc(t) + "</li>"; }).join("") +
-      "</ul><p class=\"pdp-pl__src\">Feature list as published by " + esc(p.brand) + ".</p></div>";
-  } else {
-    featHTML = list(p.pros, "pdp-pl--pros", "Why we like it") + list(p.cons, "pdp-pl--cons", "Trade-offs");
-  }
-  var hasFeatures = !!featHTML;
+  var detailHost = document.createElement("div");
+  detailHost.id = "pdp-detail";
 
-  /* Downloads: real document links; mailto fallback when none are known */
-  var docsList = (p.docs || []).filter(function (d) { return d && d.url; });
-  var docsHTML = docsList.length
-    ? '<ul class="pdp-docs">' + docsList.map(function (d) {
-        return '<li><a href="' + esc(d.url) + '" target="_blank" rel="noopener">' + esc(d.label) + ' <span class="arrow">↗</span></a></li>';
-      }).join("") + "</ul>"
-    : '<p><a class="btn btn--primary" href="mailto:sales@bitmap.com.my?subject=' + encodeURIComponent("Documentation request: " + p.name) + '">Request documentation <span class="arrow">→</span></a></p>';
+  function renderDetail(d) {
+    d = d || {};
+    /* Full harvested spec sheet (grouped) when available, curated attributes otherwise */
+    var specTableHTML;
+    if (d.specs && d.specs.length) {
+      var groups = [];
+      d.specs.forEach(function (s) {
+        var g = s.group || "General";
+        if (!groups.length || groups[groups.length - 1][0] !== g) groups.push([g, []]);
+        groups[groups.length - 1][1].push(s);
+      });
+      specTableHTML = groups.map(function (g) {
+        return '<h3 class="spec-group-title">' + esc(g[0]) + "</h3>" +
+          '<table class="spec-table"><caption class="visually-hidden">' + esc(g[0]) + " specifications</caption><tbody>" +
+          g[1].map(function (s) {
+            return '<tr><th scope="row">' + esc(s.name) + "</th><td>" + esc(s.value) + "</td></tr>";
+          }).join("") +
+          "</tbody></table>";
+      }).join("");
+    } else {
+      specTableHTML = '<table class="spec-table"><caption class="visually-hidden">Specifications</caption><tbody>' + Object.keys(p.attributes || {}).map(function (k) {
+        return '<tr><th scope="row">' + esc(k) + "</th><td>" + esc(p.attributes[k]) + "</td></tr>";
+      }).join("") + "</tbody></table>";
+    }
+
+    /* Features: harvested vendor data first, editorial pros/cons as fallback */
+    var featHTML = "";
+    if (d.features && d.features.length) {
+      featHTML = '<div class="pdp-pl pdp-pl--feat"><h3>Key features</h3><ul>' +
+        d.features.map(function (t) { return "<li>" + esc(t) + "</li>"; }).join("") +
+        "</ul><p class=\"pdp-pl__src\">Feature list as published by " + esc(p.brand) + ".</p></div>";
+    } else {
+      featHTML = list(d.pros, "pdp-pl--pros", "Why we like it") + list(d.cons, "pdp-pl--cons", "Trade-offs");
+    }
+    var hasFeatures = !!featHTML;
+
+    /* Downloads: real document links; mailto fallback when none are known */
+    var docsList = (d.docs || []).filter(function (doc) { return doc && doc.url; });
+    var docsHTML = docsList.length
+      ? '<ul class="pdp-docs">' + docsList.map(function (doc) {
+          return '<li><a href="' + esc(doc.url) + '" target="_blank" rel="noopener">' + esc(doc.label) + ' <span class="arrow">↗</span></a></li>';
+        }).join("") + "</ul>"
+      : '<p><a class="btn btn--primary" href="mailto:sales@bitmap.com.my?subject=' + encodeURIComponent("Documentation request: " + p.name) + '">Request documentation <span class="arrow">→</span></a></p>';
+
+    detailHost.innerHTML =
+      '<div class="pdp-tabs" role="tablist" aria-label="Product information">' +
+      '<button class="pdp-tab is-active" role="tab" id="pdp-tab-specs" aria-selected="true" aria-controls="pdp-panel-specs">Specifications</button>' +
+      (hasFeatures ? '<button class="pdp-tab" role="tab" id="pdp-tab-features" aria-selected="false" aria-controls="pdp-panel-features" tabindex="-1">Features</button>' : "") +
+      '<button class="pdp-tab" role="tab" id="pdp-tab-docs" aria-selected="false" aria-controls="pdp-panel-docs">Downloads &amp; Documentation</button>' +
+      "</div>" +
+      '<div class="pdp-panel" id="pdp-panel-specs" role="tabpanel" aria-labelledby="pdp-tab-specs">' +
+      '<h2 class="visually-hidden">Specifications</h2>' +
+      specTableHTML + "</div>" +
+      (hasFeatures
+        ? '<div class="pdp-panel" id="pdp-panel-features" role="tabpanel" aria-labelledby="pdp-tab-features" hidden>' +
+          '<h2 class="visually-hidden">Features</h2>' + featHTML + "</div>"
+        : "") +
+      '<div class="pdp-panel" id="pdp-panel-docs" role="tabpanel" aria-labelledby="pdp-tab-docs" hidden>' +
+      '<h2 class="visually-hidden">Downloads &amp; Documentation</h2>' +
+      docsHTML + "</div>";
+
+    detailHost.querySelector(".pdp-tabs").addEventListener("click", function (e) {
+      var b = e.target.closest(".pdp-tab");
+      if (!b) return;
+      detailHost.querySelectorAll(".pdp-tab").forEach(function (x) {
+        var on = x === b;
+        x.classList.toggle("is-active", on);
+        x.setAttribute("aria-selected", String(on));
+      });
+      detailHost.querySelectorAll(".pdp-panel").forEach(function (pn) { pn.hidden = pn.id !== b.getAttribute("aria-controls"); });
+    });
+  }
 
   var imgs = window.CatalogStore.imagesOf(p);
 
@@ -115,37 +152,25 @@
     price +
     '<div class="pdp__actions">' +
     '<a class="btn btn--primary btn--lg" href="contact.html?product=' + encodeURIComponent(p.name) + '">Request a quote <span class="arrow">→</span></a>' +
-    "</div></div></div>" +
-    '<div class="pdp-tabs" role="tablist" aria-label="Product information">' +
-    '<button class="pdp-tab is-active" role="tab" id="pdp-tab-specs" aria-selected="true" aria-controls="pdp-panel-specs">Specifications</button>' +
-    (hasFeatures ? '<button class="pdp-tab" role="tab" id="pdp-tab-features" aria-selected="false" aria-controls="pdp-panel-features" tabindex="-1">Features</button>' : "") +
-    '<button class="pdp-tab" role="tab" id="pdp-tab-docs" aria-selected="false" aria-controls="pdp-panel-docs" tabindex="-1">Downloads &amp; Documentation</button>' +
-    "</div>" +
-    '<div class="pdp-panel" id="pdp-panel-specs" role="tabpanel" aria-labelledby="pdp-tab-specs">' +
-    '<h2 class="visually-hidden">Specifications</h2>' +
-    specTableHTML + "</div>" +
-    (hasFeatures
-      ? '<div class="pdp-panel" id="pdp-panel-features" role="tabpanel" aria-labelledby="pdp-tab-features" hidden>' +
-        '<h2 class="visually-hidden">Features</h2>' + featHTML + "</div>"
-      : "") +
-    '<div class="pdp-panel" id="pdp-panel-docs" role="tabpanel" aria-labelledby="pdp-tab-docs" hidden>' +
-    '<h2 class="visually-hidden">Downloads &amp; Documentation</h2>' +
-    docsHTML +
-    "</div>";
+    "</div></div></div>";
 
-  /* Tab switching */
-  var tabbar = root.querySelector(".pdp-tabs");
-  tabbar.addEventListener("click", function (e) {
-    var b = e.target.closest(".pdp-tab");
-    if (!b) return;
-    tabbar.querySelectorAll(".pdp-tab").forEach(function (x) {
-      var on = x === b;
-      x.classList.toggle("is-active", on);
-      x.setAttribute("aria-selected", String(on));
-      x.tabIndex = on ? 0 : -1;
+  /* Detail panels: render from inline fields first (older admin exports still
+     carry them), then load the split-out details file and re-render if it has
+     richer data. Works on file:// because the file is injected as a <script>. */
+  renderDetail({ specs: p.specs, features: p.features, docs: p.docs, pros: p.pros, cons: p.cons });
+  root.appendChild(detailHost);
+
+  if (!(p.specs && p.specs.length) && !(p.features && p.features.length) && !(p.docs && p.docs.length)) {
+    var dsc = document.createElement("script");
+    dsc.src = "assets/data/details/" + encodeURIComponent(p.id) + ".js";
+    dsc.addEventListener("load", function () {
+      var d = (window.BITMAP_DETAILS || {})[p.id];
+      if (d) renderDetail(d);
     });
-    document.querySelectorAll(".pdp-panel").forEach(function (pn) { pn.hidden = pn.id !== b.getAttribute("aria-controls"); });
-  });
+    /* onerror: no details file for this product — the attribute-table fallback stays */
+    dsc.addEventListener("error", function () {});
+    document.head.appendChild(dsc);
+  }
 
   /* ---------------- Image gallery: auto-rotate + click-to-view ---------------- */
   var gallery = root.querySelector(".pdp-gallery");

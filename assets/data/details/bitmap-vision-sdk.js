@@ -1,0 +1,1 @@
+window.BITMAP_DETAILS=window.BITMAP_DETAILS||{};window.BITMAP_DETAILS["bitmap-vision-sdk"]={"pros":["Clean C++ and .NET APIs","Hides camera-vendor plumbing"],"cons":["No GUI — you bring the application shell"]};

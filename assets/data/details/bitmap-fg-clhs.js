@@ -1,0 +1,1 @@
+window.BITMAP_DETAILS=window.BITMAP_DETAILS||{};window.BITMAP_DETAILS["bitmap-fg-clhs"]={"pros":["Deterministic capture for line-scan","Fibre runs up to 100 m between camera and IPC"],"cons":["CLHS cameras and grabbers cost more than GigE equivalents"]};

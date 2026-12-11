@@ -1,0 +1,1 @@
+window.BITMAP_DETAILS=window.BITMAP_DETAILS||{};window.BITMAP_DETAILS["bitmap-lc4d-controller"]={"pros":["Hardware strobe extends LED life and brightness","Per-channel dimming saved in profiles"],"cons":["DIN-rail space and 24 V supply required"]};

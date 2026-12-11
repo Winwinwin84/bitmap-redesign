@@ -1,0 +1,1 @@
+window.BITMAP_DETAILS=window.BITMAP_DETAILS||{};window.BITMAP_DETAILS["bitmap-visionstudio-runtime"]={"pros":["Configured for your line, not a generic toolbox","Direct support from the engineers who integrate it"],"cons":["Custom tooling beyond the standard set is a paid change"]};
