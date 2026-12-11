@@ -200,10 +200,36 @@
       (p.price ? '<div class="pcard__foot">' + price + "</div>" : "") + "</article>";
   }
 
+  /* List view: compact spec table, columns = the attributes this tab's products carry */
+  function tableHTML(list) {
+    var keys = (db.cardAttributes || []).filter(function (k) {
+      return list.some(function (p) { return p.attributes && p.attributes[k]; });
+    });
+    /* drop columns where every row has the same value (redundant with the tab) */
+    var useful = keys.filter(function (k) {
+      var seen = {};
+      list.forEach(function (p) { seen[(p.attributes || {})[k] || ""] = 1; });
+      return Object.keys(seen).length > 1;
+    });
+    if (useful.length) keys = useful;
+    var head = "<tr><th>Product model</th>" + keys.map(function (k) {
+      return "<th>" + esc(k) + "</th>";
+    }).join("") + "</tr>";
+    var rows = list.map(function (p) {
+      return "<tr><td class=\"plist__model\"><a href=\"product.html?id=" + encodeURIComponent(p.id) + "\">" +
+        esc(p.name) + "</a></td>" +
+        keys.map(function (k) { return "<td>" + esc((p.attributes || {})[k] || "—") + "</td>"; }).join("") +
+        "</tr>";
+    }).join("");
+    return '<div class="plist-wrap"><table class="plist">' +
+      '<caption class="visually-hidden">Product list with specifications</caption>' +
+      "<thead>" + head + "</thead><tbody>" + rows + "</tbody></table></div>";
+  }
+
   function renderGrid() {
     var list = filtered();
     countEl.textContent = list.length + (list.length === 1 ? " product" : " products");
-    gridEl.innerHTML = list.map(cardHTML).join("");
+    gridEl.innerHTML = state.view === "list" ? tableHTML(list) : list.map(cardHTML).join("");
     emptyEl.hidden = list.length > 0;
   }
 
@@ -223,7 +249,7 @@
   }
   Object.keys(viewBtns).forEach(function (v) {
     var b = viewBtns[v];
-    if (b) b.addEventListener("click", function () { state.view = v; applyView(); });
+    if (b) b.addEventListener("click", function () { state.view = v; applyView(); renderGrid(); });
   });
 
   function renderAll() { renderTabs(); renderFilters(); renderGrid(); }
