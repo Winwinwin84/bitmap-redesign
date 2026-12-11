@@ -200,16 +200,19 @@ the blue gradient.
   `assets/img/hikrobot/<id>.png`. Descriptions are generated from real spec
   values (generation, MP, colour, sensor, interface, BASE/PRO/MAX tier) — no
   invented copy. Resumable script pattern: `harvest-hik-all.js` + `hik-state.json`.
-- The Area Scan tab now holds **580 products** → the shop paginates them (below).
+- The Area Scan tab now holds **934 products** (580 Hikrobot + 354 Daheng) → the
+  shop paginates them (below).
 - Brand filter picks up Hikrobot/Daheng automatically via the "Brand" filter group.
 
-### Daheng area-scan catalogue (2026-12-11 overnight)
+### Daheng area-scan catalogue (2026-12-11 overnight — COMPLETE)
 
-- **Daheng Imaging is a close partner** (like Hikrobot). All area-scan series from
-  en.daheng-imaging.com are harvested into the Area Scan tab: MERCURY3 (MER3-X2,
-  MER3-G3-P), MERCURY2 (MER2-G, MER2-G-P, MER2-U3, MER2-U3-L), MERCURY2 Super
-  (ME2S-U3, ME2S-G-P), MERCURY2 Plus (ME2P-G-P, ME2P-U3), MARS (G-P, U3, G5-P,
-  GT, X2), VENUS (U3 board, G board) and legacy MERCURY (U3, U3-L, G-P) — 20 series.
+- **Daheng Imaging is a close partner** (like Hikrobot). **All 20 area-scan series
+  / 354 models** from en.daheng-imaging.com are harvested into the Area Scan tab:
+  MERCURY3 (MER3-X2, MER3-G3-P), MERCURY2 (MER2-G, MER2-G-P, MER2-U3, MER2-U3-L),
+  MERCURY2 Super (ME2S-U3, ME2S-G-P), MERCURY2 Plus (ME2P-G-P, ME2P-U3), MARS
+  (G-P, U3, G5-P, GT, X2), VENUS (U3 board, G board) and legacy MERCURY (U3,
+  U3-L, G-P). 354/354 models have full spec tables + vendor descriptions;
+  345/354 have product photos (9 models' detail pages carried no main image).
 - Three-phase resumable pipeline (site 504s constantly — every phase retries and
   caches to disk, re-run to resume):
   1. `daheng-p1-series.js` → `daheng-models.json`: each series' model table
