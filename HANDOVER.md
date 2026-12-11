@@ -6,17 +6,39 @@ Open `index.html` directly — everything works from `file://` (relative paths, 
 ## What was built
 
 A 5-page static site (index / products / services / about / contact) in plain
-HTML/CSS/JS with a token-based design system:
+HTML/CSS/JS with a token-based design system, **plus a data-driven product shop**:
 
 - `assets/css/tokens.css` — all colors, fluid type scale, spacing, radii, shadows, motion
 - `assets/css/base.css` — reset, themes (dark/light tiles), reveal motion, reticle motif
 - `assets/css/components.css` — nav, buttons, cards, hero viewport, family bar, stats,
-  timeline, forms, footer, scroll-progress
-- `assets/js/main.js` — sticky nav, mobile menu, scroll-reveal (IO + fallback), progress
-  bar, form stub, hero parallax (~120 lines, zero deps)
+  timeline, forms, footer, scroll-progress, shop (tabs/filters/cards), product detail, admin
+- `assets/js/main.js` — sticky nav, mobile menu, mega menu aria, scroll-reveal (IO + fallback), progress
+  bar, form stub, hero parallax
+- `assets/data/catalog.js` — **the catalogue database** (tabs, sub-categories, filter groups,
+  card attributes, products with attributes/pros/cons/optional price). Single source of truth.
+- `assets/js/catalog-store.js` — loads catalog + localStorage overlay; shared SVG art library
+- `assets/js/shop.js` — products.html: category tabs, Basler-style filter sidebar
+  (per-category groups, live counts, group search, show-more), sort, card grid
+- `assets/js/product-page.js` — product.html?id=…: detail page with spec table, pros/cons,
+  related products
+- `assets/js/admin.js` + `admin.html` — **catalogue admin studio**: CRUD categories,
+  sub-categories, products, attribute→filter/card config; edits persist in localStorage;
+  Export/Import catalog.js publishes them to the site
 - `research/benchmark-analysis.md` — critique of Hikrobotics / Basler / Apple / Xiaomi MY
 - `research/content-inventory.md` — every fact extracted from the live bitmap.com.my
 - `DESIGN-NOTES.md` — full assumptions log (read this second)
+
+### How the shop data flow works (important)
+
+`catalog.js` (shipped) → `CatalogStore.get()` overlays any localStorage copy →
+shop/product pages render from that. Admin edits live in **this browser only**;
+`Publish → Export catalog.js` downloads the updated file; replacing
+`assets/data/catalog.js` on the host publishes it for everyone. No backend needed.
+
+**Per-category filters are automatic**: a filter group appears on a category tab only
+if that tab's products carry the attribute (Cameras → Interface; Lighting → Light
+Type/Colour; Lenses → Mount). Sample products are realistic placeholders — verify
+specs/prices before launch.
 
 ## Key design decisions
 

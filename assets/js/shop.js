@@ -1,0 +1,218 @@
+/* Bitmap Engineering — shop page (products.html): category tabs + filters + grid */
+(function () {
+  "use strict";
+  var db = window.CatalogStore.get();
+  var ALL = "__all";
+
+  var state = {
+    tab: ALL,
+    filters: {},          // groupKey -> Set of values
+    groupSearch: {},      // groupKey -> search string
+    expanded: {},         // groupKey -> bool (show more)
+    sort: "featured"
+  };
+
+  var tabsEl = document.getElementById("cat-tabs");
+  var filtersEl = document.getElementById("filters");
+  var gridEl = document.getElementById("product-grid");
+  var countEl = document.getElementById("result-count");
+  var emptyEl = document.getElementById("empty-state");
+  var blurbEl = document.getElementById("tab-blurb");
+  var sortEl = document.getElementById("sort-select");
+
+  function esc(s) {
+    return String(s == null ? "" : s).replace(/[&<>"]/g, function (c) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c];
+    });
+  }
+
+  function tabProducts() {
+    return db.products.filter(function (p) { return state.tab === ALL || p.tab === state.tab; });
+  }
+
+  function attrVal(p, key) {
+    return key === "Brand" ? p.brand : (p.attributes || {})[key];
+  }
+
+  /* Products matching filters, optionally ignoring one group (for counts) */
+  function matches(products, ignoreGroup) {
+    return products.filter(function (p) {
+      for (var key in state.filters) {
+        if (key === ignoreGroup) continue;
+        var sel = state.filters[key];
+        if (!sel || !sel.size) continue;
+        var val = attrVal(p, key);
+        if (!val || !sel.has(val)) return false;
+      }
+      return true;
+    });
+  }
+
+  function filtered() {
+    var list = matches(tabProducts());
+    if (state.sort === "az") list = list.slice().sort(function (a, b) { return a.name.localeCompare(b.name); });
+    if (state.sort === "brand") list = list.slice().sort(function (a, b) { return a.brand.localeCompare(b.brand) || a.name.localeCompare(b.name); });
+    return list;
+  }
+
+  /* ---------------- Tabs ---------------- */
+  function renderTabs() {
+    var html = '<button class="cat-tab' + (state.tab === ALL ? " is-active" : "") + '" data-tab="' + ALL + '" aria-pressed="' + (state.tab === ALL) + '">All products</button>';
+    db.tabs.forEach(function (t) {
+      var n = db.products.filter(function (p) { return p.tab === t.id; }).length;
+      html += '<button class="cat-tab' + (state.tab === t.id ? " is-active" : "") + '" data-tab="' + esc(t.id) + '" aria-pressed="' + (state.tab === t.id) + '">' +
+        esc(t.label) + '<span class="cat-tab__n">' + n + "</span></button>";
+    });
+    tabsEl.innerHTML = html;
+    var blurb = state.tab === ALL ? "" : (db.tabs.find(function (t) { return t.id === state.tab; }) || {}).blurb || "";
+    blurbEl.textContent = blurb;
+    blurbEl.hidden = !blurb;
+  }
+
+  /* ---------------- Filter sidebar ---------------- */
+  function renderFilters() {
+    var pool = tabProducts();
+    var html = "";
+    var anyActive = false;
+
+    (db.filterGroups || []).forEach(function (key) {
+      // values present in this tab's products
+      var counts = {};
+      pool.forEach(function (p) {
+        var v = attrVal(p, key);
+        if (v) counts[v] = (counts[v] || 0) + 1;
+      });
+      var values = Object.keys(counts).sort(function (a, b) { return counts[b] - counts[a] || a.localeCompare(b); });
+      if (!values.length) return; // group not relevant to this tab
+
+      var sel = state.filters[key] || (state.filters[key] = new Set());
+      if (sel.size) anyActive = true;
+
+      var q = (state.groupSearch[key] || "").toLowerCase();
+      var shown = values.filter(function (v) { return !q || v.toLowerCase().indexOf(q) !== -1; });
+      var cap = 8;
+      var visible = state.expanded[key] ? shown : shown.slice(0, cap);
+
+      html += '<div class="fgroup">' +
+        '<button class="fgroup__head" aria-expanded="true" data-group="' + esc(key) + '">' +
+        "<span>" + esc(key) + "</span><span class=\"fgroup__chev\">⌃</span></button>" +
+        '<div class="fgroup__body">';
+      if (values.length > 6) {
+        html += '<div class="fgroup__search"><input type="search" placeholder="Search ' + esc(key) + '" data-gsearch="' + esc(key) + '" value="' + esc(state.groupSearch[key] || "") + '"></div>';
+      }
+      visible.forEach(function (v) {
+        // Basler-style count: how many would remain if this value were toggled on
+        var probe = new Set(sel); probe.add(v);
+        var saved = state.filters[key]; state.filters[key] = probe;
+        var n = matches(pool, key).filter(function (p) { return attrVal(p, key) === v; }).length;
+        state.filters[key] = saved;
+        html += '<label class="fcheck"><input type="checkbox" data-g="' + esc(key) + '" data-v="' + esc(v) + '"' + (sel.has(v) ? " checked" : "") + ">" +
+          "<span>" + esc(v) + ' <em>(' + (sel.has(v) ? counts[v] : n) + ")</em></span></label>";
+      });
+      if (shown.length > cap && !state.expanded[key]) {
+        html += '<button class="fgroup__more" data-more="' + esc(key) + '">Show more (' + (shown.length - cap) + ")</button>";
+      }
+      html += "</div></div>";
+    });
+
+    var activeCount = 0;
+    for (var k in state.filters) activeCount += state.filters[k].size;
+    if (activeCount) html = '<button class="filters__clear" id="clear-filters">Clear all filters (' + activeCount + ")</button>" + html;
+
+    filtersEl.innerHTML = html || '<p class="text-dim" style="font-size:var(--t-sm)">No filters available for this category yet.</p>';
+  }
+
+  /* ---------------- Product grid ---------------- */
+  function cardHTML(p) {
+    var attrs = (db.cardAttributes || [])
+      .map(function (k) { return p.attributes && p.attributes[k] ? { k: k, v: p.attributes[k] } : null; })
+      .filter(Boolean).slice(0, 4);
+    var price = p.price
+      ? '<span class="pcard__price">' + esc(p.price) + "</span>"
+      : '<span class="pcard__price pcard__price--quote">Request quote</span>';
+    return '<article class="pcard">' +
+      '<div class="pcard__visual">' +
+      (p.badge ? '<span class="pcard__badge">' + esc(p.badge) + "</span>" : "") +
+      window.CatalogArt.svg(p.art) +
+      "</div>" +
+      '<div class="pcard__body">' +
+      '<p class="pcard__brand">' + esc(p.brand) + "</p>" +
+      '<h2 class="pcard__name">' + esc(p.name) + "</h2>" +
+      "</div>" +
+      '<dl class="pcard__attrs">' +
+      attrs.map(function (a) {
+        return "<div><dt>" + esc(a.k.toUpperCase()) + "</dt><dd>" + esc(a.v) + "</dd></div>";
+      }).join("") +
+      "</dl>" +
+      '<div class="pcard__foot">' + price +
+      '<a class="btn btn--ghost-light btn--sm" href="product.html?id=' + encodeURIComponent(p.id) + '">View product</a>' +
+      "</div></article>";
+  }
+
+  function renderGrid() {
+    var list = filtered();
+    countEl.textContent = list.length + (list.length === 1 ? " product" : " products");
+    gridEl.innerHTML = list.map(cardHTML).join("");
+    emptyEl.hidden = list.length > 0;
+  }
+
+  function renderAll() { renderTabs(); renderFilters(); renderGrid(); }
+
+  /* ---------------- Events ---------------- */
+  tabsEl.addEventListener("click", function (e) {
+    var b = e.target.closest(".cat-tab");
+    if (!b) return;
+    state.tab = b.dataset.tab;
+    state.filters = {};
+    history.replaceState(null, "", state.tab === ALL ? "products.html" : "#" + state.tab);
+    renderAll();
+  });
+
+  filtersEl.addEventListener("click", function (e) {
+    var more = e.target.closest("[data-more]");
+    if (more) { state.expanded[more.dataset.more] = true; renderFilters(); return; }
+    var head = e.target.closest(".fgroup__head");
+    if (head) {
+      var body = head.nextElementSibling;
+      var open = body.style.display !== "none";
+      body.style.display = open ? "none" : "";
+      head.setAttribute("aria-expanded", String(!open));
+      head.querySelector(".fgroup__chev").textContent = open ? "⌄" : "⌃";
+      return;
+    }
+    if (e.target.id === "clear-filters") {
+      for (var k in state.filters) state.filters[k].clear();
+      renderFilters(); renderGrid();
+    }
+  });
+
+  filtersEl.addEventListener("change", function (e) {
+    var cb = e.target.closest("input[type=checkbox][data-g]");
+    if (!cb) return;
+    var set = state.filters[cb.dataset.g] || (state.filters[cb.dataset.g] = new Set());
+    if (cb.checked) set.add(cb.dataset.v); else set.delete(cb.dataset.v);
+    renderFilters(); renderGrid();
+  });
+
+  filtersEl.addEventListener("input", function (e) {
+    var s = e.target.closest("[data-gsearch]");
+    if (!s) return;
+    state.groupSearch[s.dataset.gsearch] = s.value;
+    var pos = s.selectionStart;
+    renderFilters();
+    var again = filtersEl.querySelector('[data-gsearch="' + CSS.escape(s.dataset.gsearch) + '"]');
+    if (again) { again.focus(); try { again.setSelectionRange(pos, pos); } catch (e2) {} }
+  });
+
+  sortEl.addEventListener("change", function () { state.sort = sortEl.value; renderGrid(); });
+
+  /* Deep links: products.html#cameras etc. */
+  function applyHash() {
+    var h = decodeURIComponent(location.hash.replace("#", ""));
+    if (h && db.tabs.some(function (t) { return t.id === h; })) state.tab = h;
+  }
+  window.addEventListener("hashchange", function () { state.tab = ALL; applyHash(); state.filters = {}; renderAll(); });
+
+  applyHash();
+  renderAll();
+})();
