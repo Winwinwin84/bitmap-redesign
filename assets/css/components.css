@@ -445,7 +445,13 @@ body.nav-open .nav-toggle .icon-close { display: block; }
   padding-top: calc(var(--nav-h) + clamp(3.5rem, 8vw, 6.5rem));
   padding-bottom: clamp(4rem, 9vw, 7.5rem);
 }
-.hero h1 { color: var(--c-mist-900); max-width: 15ch; }
+.hero h1 {
+  color: var(--c-mist-900);
+  max-width: 15ch;
+  text-transform: uppercase;
+  /* cap so the widest line (FROM A TO Z ≈ 5.65em) never exceeds the column */
+  font-size: min(var(--t-display-xl), 17.4cqi);
+}
 .hero h1 .accent { color: var(--c-scan-700); }
 .hero .kicker { margin-bottom: var(--s-5); display: flex; }
 .hero__lead { margin-top: var(--s-5); max-width: 52ch; }
@@ -477,6 +483,8 @@ body.nav-open .nav-toggle .icon-close { display: block; }
 }
 /* image column stretches to the full text column height: top edge level with the kicker */
 .hero__visual { align-self: stretch; }
+/* text column is a size container so the h1 can be capped to its width (see below) */
+.hero__grid > div:first-child { container-type: inline-size; }
 @media (max-width: 980px) {
   .hero__grid { grid-template-columns: 1fr; }
   .hero__visual { max-width: 560px; }
