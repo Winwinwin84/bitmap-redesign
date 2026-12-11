@@ -264,6 +264,104 @@ body.nav-open .nav-toggle .icon-close { display: block; }
 }
 
 /* --------------------------------------------------------------------------
+   Mega menu (Basler-style hover panel under Products)
+   -------------------------------------------------------------------------- */
+
+.nav-item { position: relative; display: inline-flex; }
+
+.mega-trigger { display: inline-flex; align-items: center; gap: 0.45em; }
+.mega-caret {
+  width: 10px; height: 10px; flex: none;
+  transition: transform var(--dur-fast) var(--ease-out);
+}
+.has-mega:hover .mega-caret,
+.has-mega:focus-within .mega-caret { transform: rotate(180deg); }
+
+.mega {
+  position: fixed;
+  top: var(--nav-h);
+  left: 0; right: 0;
+  background: rgba(255, 255, 255, 0.98);
+  -webkit-backdrop-filter: blur(18px) saturate(1.6);
+  backdrop-filter: blur(18px) saturate(1.6);
+  border-bottom: 1px solid var(--c-mist-200);
+  box-shadow: 0 24px 48px rgba(29, 29, 31, 0.12);
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-10px);
+  transition:
+    opacity var(--dur-mid) var(--ease-out),
+    transform var(--dur-mid) var(--ease-out),
+    visibility 0s linear var(--dur-mid);
+}
+.has-mega:hover .mega,
+.has-mega:focus-within .mega {
+  opacity: 1;
+  visibility: visible;
+  transform: none;
+  transition-delay: 0s;
+}
+
+.mega__inner {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: clamp(1.5rem, 4vw, 3.5rem);
+  padding-block: var(--s-7) var(--s-7);
+}
+.mega__head {
+  font-family: var(--f-mono);
+  font-size: var(--t-xs);
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--c-mist-900);
+  padding-bottom: var(--s-3);
+  margin-bottom: var(--s-3);
+  border-bottom: 1px solid var(--c-mist-200);
+}
+.mega__col a {
+  display: block;
+  padding: 0.42em 0;
+  font-size: var(--t-sm);
+  font-weight: 500;
+  color: var(--c-mist-700);
+  text-decoration: none;
+  transition: color var(--dur-fast) var(--ease-out), transform var(--dur-fast) var(--ease-out);
+}
+.mega__col a:hover { color: var(--c-scan-700); transform: translateX(2px); }
+.mega__text {
+  font-size: var(--t-sm);
+  color: var(--on-light-dim);
+  line-height: 1.55;
+  margin-bottom: var(--s-4);
+}
+.mega__cta .link-arrow { display: block; margin-top: var(--s-3); }
+
+@media (max-width: 900px) {
+  /* Inside the mobile drawer: render the mega inline as a compact grid */
+  .nav-item { display: block; width: 100%; }
+  .mega-caret { display: none; }
+  .mega {
+    position: static;
+    opacity: 1;
+    visibility: visible;
+    transform: none;
+    background: transparent;
+    border: 0;
+    box-shadow: none;
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
+  .mega__inner {
+    grid-template-columns: 1fr 1fr;
+    gap: var(--s-4) var(--s-5);
+    padding-block: var(--s-2) var(--s-5);
+  }
+  .mega__col a { padding: 0.5em 0; border-bottom: 1px solid var(--c-mist-100); }
+  .mega__cta { display: none; }
+}
+
+/* --------------------------------------------------------------------------
    Hero (home) — light, with dark "device screen" visual
    -------------------------------------------------------------------------- */
 

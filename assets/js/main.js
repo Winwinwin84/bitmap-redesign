@@ -31,6 +31,22 @@
     });
   }
 
+  /* ---- Mega menu: aria state + Escape to close ---- */
+  var megaItem = document.querySelector(".has-mega");
+  if (megaItem) {
+    var megaTrigger = megaItem.querySelector(".mega-trigger");
+    function setMega(open) { megaTrigger.setAttribute("aria-expanded", open ? "true" : "false"); }
+    megaItem.addEventListener("pointerenter", function () { setMega(true); });
+    megaItem.addEventListener("pointerleave", function () { setMega(false); });
+    megaItem.addEventListener("focusin", function () { setMega(true); });
+    megaItem.addEventListener("focusout", function (e) {
+      if (!megaItem.contains(e.relatedTarget)) setMega(false);
+    });
+    megaItem.addEventListener("keydown", function (e) {
+      if (e.key === "Escape") { setMega(false); megaTrigger.blur(); }
+    });
+  }
+
   /* ---- Active nav link by pathname ---- */
   var path = (location.pathname.split("/").pop() || "index.html").toLowerCase();
   document.querySelectorAll(".nav-links a").forEach(function (a) {
