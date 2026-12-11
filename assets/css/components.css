@@ -1270,6 +1270,48 @@ body.nav-open .nav-toggle .icon-close { display: block; }
   grid-template-columns: repeat(auto-fill, minmax(255px, 1fr));
   gap: var(--s-5);
 }
+/* List layout: one row per product */
+.shop__grid--list { grid-template-columns: 1fr; gap: var(--s-4); }
+.shop__grid--list .pcard { flex-direction: row; align-items: center; gap: var(--s-5); padding: var(--s-4); }
+.shop__grid--list .pcard__visual {
+  flex: 0 0 190px;
+  width: 190px;
+  aspect-ratio: 4 / 3;
+  border: 1px solid var(--c-mist-100);
+  border-radius: var(--r-md);
+}
+.shop__grid--list .pcard__body { flex: 1 1 auto; padding: 0; min-width: 0; }
+.shop__grid--list .pcard__attrs {
+  flex: 0 1 auto;
+  margin: 0;
+  padding: 0 0 0 var(--s-5);
+  border-top: 0;
+  border-left: 1px solid var(--c-mist-100);
+  grid-template-columns: repeat(2, minmax(96px, max-content));
+  gap: 0.5rem 1.6rem;
+}
+.shop__grid--list .pcard__foot { padding: 0 0 0 var(--s-5); }
+@media (max-width: 760px) {
+  .shop__grid--list .pcard { flex-wrap: wrap; }
+  .shop__grid--list .pcard__attrs { flex: 1 1 100%; border-left: 0; padding-left: 0; border-top: 1px solid var(--c-mist-100); padding-top: var(--s-3); }
+}
+
+/* Grid/list layout toggle buttons (toolbar) */
+.viewtoggle { display: inline-flex; border: 1px solid var(--c-mist-300); border-radius: var(--r-sm); overflow: hidden; }
+.viewtoggle__btn {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 34px;
+  background: var(--c-white);
+  border: 0;
+  color: var(--on-light-dim);
+  cursor: pointer;
+}
+.viewtoggle__btn + .viewtoggle__btn { border-left: 1px solid var(--c-mist-300); }
+.viewtoggle__btn svg { width: 15px; height: 15px; fill: currentColor; }
+.viewtoggle__btn.is-active { background: var(--c-scan-600); color: #fff; }
+.viewtoggle__btn:focus-visible { outline: 2px solid var(--c-scan-600); outline-offset: 2px; }
 
 /* Product card */
 .pcard {

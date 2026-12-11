@@ -10,8 +10,13 @@
     expanded: {},         // groupKey -> bool (show more)
     sort: "featured",
     q: "",                // free-text search within the tab
+    view: "grid",         // "grid" | "list" layout for the result cards
     range: { min: "", max: "" }   // numeric range on the Resolution attribute (MP)
   };
+  try {
+    var savedView = localStorage.getItem("bitmap-shop-view");
+    if (savedView === "list" || savedView === "grid") state.view = savedView;
+  } catch (e) { /* ignore */ }
 
   var tabsEl = document.getElementById("cat-tabs");
   var filtersEl = document.getElementById("filters");
@@ -202,6 +207,25 @@
     emptyEl.hidden = list.length > 0;
   }
 
+  /* Grid / list layout toggle (persisted in localStorage) */
+  var viewBtns = {
+    grid: document.getElementById("view-grid"),
+    list: document.getElementById("view-list")
+  };
+  function applyView() {
+    gridEl.classList.toggle("shop__grid--list", state.view === "list");
+    for (var v in viewBtns) {
+      if (!viewBtns[v]) continue;
+      viewBtns[v].classList.toggle("is-active", state.view === v);
+      viewBtns[v].setAttribute("aria-pressed", state.view === v ? "true" : "false");
+    }
+    try { localStorage.setItem("bitmap-shop-view", state.view); } catch (e) { /* ignore */ }
+  }
+  Object.keys(viewBtns).forEach(function (v) {
+    var b = viewBtns[v];
+    if (b) b.addEventListener("click", function () { state.view = v; applyView(); });
+  });
+
   function renderAll() { renderTabs(); renderFilters(); renderGrid(); }
 
   /* ---------------- Events ---------------- */
@@ -286,4 +310,5 @@
 
   applyHash();
   renderAll();
+  applyView();
 })();
