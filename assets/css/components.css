@@ -1441,7 +1441,17 @@ body.lb-open { overflow: hidden; }
   text-transform: uppercase;
   color: var(--on-light-dim);
 }
-.spec-table td { color: var(--c-mist-900); }
+.spec-table td { color: var(--c-mist-900); white-space: pre-line; }
+.spec-group-title {
+  margin-top: var(--s-6);
+  font-family: var(--f-display);
+  font-size: var(--t-xs);
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--c-scan-700);
+}
+.spec-group-title:first-child { margin-top: 0; }
 .pdp-pl { margin-bottom: var(--s-6); }
 .pdp-pl h3 { font-size: var(--t-h4); margin-bottom: var(--s-3); }
 .pdp-pl li {

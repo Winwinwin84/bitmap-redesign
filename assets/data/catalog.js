@@ -589,6 +589,173 @@ window.BITMAP_CATALOG = {
           "label": "User Manual (PDF)",
           "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:704373125&appId=OR:wt.content.ApplicationData:704373142"
         }
+      ],
+      "specs": [
+        {
+          "group": "Model",
+          "name": "Type",
+          "value": "0.4MP Area Scan Camera, 3rd Gen., GigE, Mono, BASE"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor type",
+          "value": "CMOS, global shutter"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor model",
+          "value": "Stacked BSI"
+        },
+        {
+          "group": "Performance",
+          "name": "Pixel size",
+          "value": "6.9 μm × 6.9 μm"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor size",
+          "value": "1/2.9\""
+        },
+        {
+          "group": "Performance",
+          "name": "Resolution",
+          "value": "720 × 540"
+        },
+        {
+          "group": "Performance",
+          "name": "Max. frame rate",
+          "value": "200.5 fps @ 720 × 540 Mono 8"
+        },
+        {
+          "group": "Performance",
+          "name": "Dynamic range",
+          "value": "62.3 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "SNR",
+          "value": "43.8 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "Gain",
+          "value": "0 dB to 24 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "Exposure time",
+          "value": "23 μs to 10 sec"
+        },
+        {
+          "group": "Performance",
+          "name": "Exposure mode",
+          "value": "Off/Once/Continuous exposure mode, supports Trigger Width and Trigger Controlled"
+        },
+        {
+          "group": "Performance",
+          "name": "Mono/color",
+          "value": "Mono"
+        },
+        {
+          "group": "Performance",
+          "name": "Pixel format",
+          "value": "Mono 8/10/10Packed/12/12Packed"
+        },
+        {
+          "group": "Performance",
+          "name": "Binning",
+          "value": "Not supported"
+        },
+        {
+          "group": "Performance",
+          "name": "Decimation",
+          "value": "Not supported"
+        },
+        {
+          "group": "Performance",
+          "name": "Reverse image",
+          "value": "Supports horizontal and vertical reverse image output"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Data interface",
+          "value": "Gigabit Ethernet (1000 Mbit/s), compatible with Fast Ethernet (100 Mbit/s)"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Data interface type",
+          "value": "RJ45 connector"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Control interface",
+          "value": "Not supported"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Digital I/O",
+          "value": "8-pin M8 A-Code aviation connector provides power and I/O, including opto-isolated input × 1 (Line 0), opto-isolated output × 1 (Line 1), bi-directional non-isolated I/O × 1 (Line 2)."
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Power supply",
+          "value": "9 VDC to 24 VDC, supports PoE"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Power consumption",
+          "value": "Typ. 1.5 W @ 12 VDC"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Lens mount",
+          "value": "C-mount"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Dimension",
+          "value": "29 mm × 29 mm × 42 mm (1.1\" × 1.1\" × 1.7\")"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Weight",
+          "value": "Approx. 116 g (0.3 lb.)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Ingress protection",
+          "value": "IP40 (under proper lens installation and wiring)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Temperature",
+          "value": "Working temperature: –30 °C to 60 °C (–22 °F to 140 °F)\nStorage temperature: –30 °C to 80 °C (–22 °F to 176 °F)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Humidity",
+          "value": "20% RH to 95% RH (no condensation)"
+        },
+        {
+          "group": "General",
+          "name": "Client software",
+          "value": "MVS or third-party software meeting with GigE Vision Protocol"
+        },
+        {
+          "group": "General",
+          "name": "Operating system",
+          "value": "32/64-bit Windows 7/10, 64-bit Windows 11, Linux"
+        },
+        {
+          "group": "General",
+          "name": "Compatibility",
+          "value": "GigE Vision V2.0, GenICam"
+        },
+        {
+          "group": "General",
+          "name": "Certification",
+          "value": "CE, RoHS, KC"
+        }
       ]
     },
     {
@@ -635,6 +802,173 @@ window.BITMAP_CATALOG = {
         {
           "label": "User Manual (PDF)",
           "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:704373125&appId=OR:wt.content.ApplicationData:704373142"
+        }
+      ],
+      "specs": [
+        {
+          "group": "Model",
+          "name": "Type",
+          "value": "0.4MP Area Scan Camera, 3rd Gen., GigE, Color, BASE"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor type",
+          "value": "CMOS, global shutter"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor model",
+          "value": "Stacked BSI"
+        },
+        {
+          "group": "Performance",
+          "name": "Pixel size",
+          "value": "6.9 μm × 6.9 μm"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor size",
+          "value": "1/2.9\""
+        },
+        {
+          "group": "Performance",
+          "name": "Resolution",
+          "value": "720 × 540"
+        },
+        {
+          "group": "Performance",
+          "name": "Max. frame rate",
+          "value": "200.5 fps @ 720 × 540 Bayer GB 8"
+        },
+        {
+          "group": "Performance",
+          "name": "Dynamic range",
+          "value": "62.6 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "SNR",
+          "value": "43.9 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "Gain",
+          "value": "0 dB to 24 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "Exposure time",
+          "value": "23 μs to 10 sec"
+        },
+        {
+          "group": "Performance",
+          "name": "Exposure mode",
+          "value": "Off/Once/Continuous exposure mode, supports Trigger Width and Trigger Controlled"
+        },
+        {
+          "group": "Performance",
+          "name": "Mono/color",
+          "value": "Color"
+        },
+        {
+          "group": "Performance",
+          "name": "Pixel format",
+          "value": "Mono 8,\nBayer GB 8/10/10Packed/12/12Packed, YUV422Packed, YUV422_YUYV_Packed,\nRGB 8, BGR 8"
+        },
+        {
+          "group": "Performance",
+          "name": "Binning",
+          "value": "Not supported"
+        },
+        {
+          "group": "Performance",
+          "name": "Decimation",
+          "value": "Not supported"
+        },
+        {
+          "group": "Performance",
+          "name": "Reverse image",
+          "value": "Supports horizontal and vertical reverse image output"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Data interface",
+          "value": "Gigabit Ethernet (1000 Mbit/s), compatible with Fast Ethernet (100 Mbit/s)"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Data interface type",
+          "value": "RJ45 connector"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Control interface",
+          "value": "Not supported"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Digital I/O",
+          "value": "8-pin M8 A-Code aviation connector provides power and I/O, including opto-isolated input × 1 (Line 0), opto-isolated output × 1 (Line 1), bi-directional non-isolated I/O × 1 (Line 2)."
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Power supply",
+          "value": "9 VDC to 24 VDC, supports PoE"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Power consumption",
+          "value": "Typ. 1.6 W @ 12 VDC"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Lens mount",
+          "value": "C-mount"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Dimension",
+          "value": "29 mm × 29 mm × 42 mm (1.1\" × 1.1\" × 1.7\")"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Weight",
+          "value": "Approx. 116 g (0.3 lb.)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Ingress protection",
+          "value": "IP40 (under proper lens installation and wiring)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Temperature",
+          "value": "Working temperature: –30 °C to 60 °C (–22 °F to 140 °F)\nStorage temperature: –30 °C to 80 °C (–22 °F to 176 °F)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Humidity",
+          "value": "20% RH to 95% RH (no condensation)"
+        },
+        {
+          "group": "General",
+          "name": "Client software",
+          "value": "MVS or third-party software meeting with GigE Vision Protocol"
+        },
+        {
+          "group": "General",
+          "name": "Operating system",
+          "value": "32/64-bit Windows 7/10, 64-bit Windows 11, Linux"
+        },
+        {
+          "group": "General",
+          "name": "Compatibility",
+          "value": "GigE Vision V2.0, GenICam"
+        },
+        {
+          "group": "General",
+          "name": "Certification",
+          "value": "CE, RoHS, KC"
         }
       ]
     },
@@ -683,6 +1017,173 @@ window.BITMAP_CATALOG = {
           "label": "User Manual (PDF)",
           "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:704373125&appId=OR:wt.content.ApplicationData:704373142"
         }
+      ],
+      "specs": [
+        {
+          "group": "Model",
+          "name": "Type",
+          "value": "0.4MP Area Scan Camera, 3rd Gen., GigE, Color, PRO"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor type",
+          "value": "CMOS, global shutter"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor model",
+          "value": "Stacked BSI"
+        },
+        {
+          "group": "Performance",
+          "name": "Pixel size",
+          "value": "6.9 μm × 6.9 μm"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor size",
+          "value": "1/2.9\""
+        },
+        {
+          "group": "Performance",
+          "name": "Resolution",
+          "value": "720 × 540"
+        },
+        {
+          "group": "Performance",
+          "name": "Max. frame rate",
+          "value": "200.5 fps @ 720 × 540 Bayer GB 8"
+        },
+        {
+          "group": "Performance",
+          "name": "Dynamic range",
+          "value": "62.6 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "SNR",
+          "value": "43.9 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "Gain",
+          "value": "0 dB to 24 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "Exposure time",
+          "value": "23 μs to 10 sec"
+        },
+        {
+          "group": "Performance",
+          "name": "Exposure mode",
+          "value": "Off/Once/Continuous exposure mode, supports Trigger Width and Trigger Controlled"
+        },
+        {
+          "group": "Performance",
+          "name": "Mono/color",
+          "value": "Color"
+        },
+        {
+          "group": "Performance",
+          "name": "Pixel format",
+          "value": "Mono 8,\nBayer GB 8/10/10Packed/12/12Packed, YUV422Packed, YUV422_YUYV_Packed,\nRGB 8, BGR 8"
+        },
+        {
+          "group": "Performance",
+          "name": "Binning",
+          "value": "Not supported"
+        },
+        {
+          "group": "Performance",
+          "name": "Decimation",
+          "value": "Not supported"
+        },
+        {
+          "group": "Performance",
+          "name": "Reverse image",
+          "value": "Supports horizontal and vertical reverse image output"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Data interface",
+          "value": "Gigabit Ethernet (1000 Mbit/s), compatible with Fast Ethernet (100 Mbit/s)"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Data interface type",
+          "value": "8-pin M12 X-Code waterproof aviation connector"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Control interface",
+          "value": "Not supported"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Digital I/O",
+          "value": "8-pin M8 A-Code aviation connector provides power and I/O, including opto-isolated input × 1 (Line 0), opto-isolated output × 1 (Line 1), bi-directional non-isolated I/O × 1 (Line 2)."
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Power supply",
+          "value": "9 VDC to 24 VDC, supports PoE"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Power consumption",
+          "value": "Typ. 1.8 W @ 12 VDC (fast heat balance not enabled)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Lens mount",
+          "value": "C-mount"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Dimension",
+          "value": "29 mm × 29 mm × 42 mm (1.1\" × 1.1\" × 1.7\")"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Weight",
+          "value": "Approx. 124 g (0.3 lb.)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Ingress protection",
+          "value": "IP67 (under proper lens and lens cap installation and wiring)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Temperature",
+          "value": "Working temperature: –30 °C to 60 °C (–22 °F to 140 °F)\nStorage temperature: –30 °C to 80 °C (–22 °F to 176 °F)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Humidity",
+          "value": "20% RH to 95% RH (no condensation)"
+        },
+        {
+          "group": "General",
+          "name": "Client software",
+          "value": "MVS or third-party software meeting with GigE Vision Protocol"
+        },
+        {
+          "group": "General",
+          "name": "Operating system",
+          "value": "32/64-bit Windows 7/10, 64-bit Windows 11, Linux"
+        },
+        {
+          "group": "General",
+          "name": "Compatibility",
+          "value": "GigE Vision V2.0, GenICam"
+        },
+        {
+          "group": "General",
+          "name": "Certification",
+          "value": "CE, RoHS, KC"
+        }
       ]
     },
     {
@@ -729,6 +1230,173 @@ window.BITMAP_CATALOG = {
         {
           "label": "User Manual (PDF)",
           "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:704373125&appId=OR:wt.content.ApplicationData:704373142"
+        }
+      ],
+      "specs": [
+        {
+          "group": "Model",
+          "name": "Type",
+          "value": "0.4MP Area Scan Camera, 3rd Gen., GigE, Mono, PRO"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor type",
+          "value": "CMOS, global shutter"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor model",
+          "value": "Stacked BSI"
+        },
+        {
+          "group": "Performance",
+          "name": "Pixel size",
+          "value": "6.9 μm × 6.9 μm"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor size",
+          "value": "1/2.9\""
+        },
+        {
+          "group": "Performance",
+          "name": "Resolution",
+          "value": "720 × 540"
+        },
+        {
+          "group": "Performance",
+          "name": "Max. frame rate",
+          "value": "200.5 fps @ 720 × 540 Mono 8"
+        },
+        {
+          "group": "Performance",
+          "name": "Dynamic range",
+          "value": "62.3 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "SNR",
+          "value": "43.8 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "Gain",
+          "value": "0 dB to 24 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "Exposure time",
+          "value": "23 μs to 10 sec"
+        },
+        {
+          "group": "Performance",
+          "name": "Exposure mode",
+          "value": "Off/Once/Continuous exposure mode, supports Trigger Width and Trigger Controlled"
+        },
+        {
+          "group": "Performance",
+          "name": "Mono/color",
+          "value": "Mono"
+        },
+        {
+          "group": "Performance",
+          "name": "Pixel format",
+          "value": "Mono 8/10/10Packed/12/12Packed"
+        },
+        {
+          "group": "Performance",
+          "name": "Binning",
+          "value": "Not supported"
+        },
+        {
+          "group": "Performance",
+          "name": "Decimation",
+          "value": "Not supported"
+        },
+        {
+          "group": "Performance",
+          "name": "Reverse image",
+          "value": "Supports horizontal and vertical reverse image output"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Data interface",
+          "value": "Gigabit Ethernet (1000 Mbit/s), compatible with Fast Ethernet (100 Mbit/s)"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Data interface type",
+          "value": "8-pin M12 X-Code waterproof aviation connector"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Control interface",
+          "value": "Not supported"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Digital I/O",
+          "value": "8-pin M8 A-Code aviation connector provides power and I/O, including opto-isolated input × 1 (Line 0), opto-isolated output × 1 (Line 1), bi-directional non-isolated I/O × 1 (Line 2)."
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Power supply",
+          "value": "9 VDC to 24 VDC, supports PoE"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Power consumption",
+          "value": "Typ. 1.7 W @ 12 VDC (fast heat balance not enabled)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Lens mount",
+          "value": "C-mount"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Dimension",
+          "value": "29 mm × 29 mm × 42 mm (1.1\" × 1.1\" × 1.7\")"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Weight",
+          "value": "Approx. 124 g (0.3 lb.)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Ingress protection",
+          "value": "IP67 (under proper lens and lens cap installation and wiring)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Temperature",
+          "value": "Working temperature: –30 °C to 60 °C (–22 °F to 140 °F)\nStorage temperature: –30 °C to 80 °C (–22 °F to 176 °F)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Humidity",
+          "value": "20% RH to 95% RH (no condensation)"
+        },
+        {
+          "group": "General",
+          "name": "Client software",
+          "value": "MVS or third-party software meeting with GigE Vision Protocol"
+        },
+        {
+          "group": "General",
+          "name": "Operating system",
+          "value": "32/64-bit Windows 7/10, 64-bit Windows 11, Linux"
+        },
+        {
+          "group": "General",
+          "name": "Compatibility",
+          "value": "GigE Vision V2.0, GenICam"
+        },
+        {
+          "group": "General",
+          "name": "Certification",
+          "value": "CE, RoHS, KC"
         }
       ]
     },
@@ -777,6 +1445,173 @@ window.BITMAP_CATALOG = {
           "label": "User Manual (PDF)",
           "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:704373125&appId=OR:wt.content.ApplicationData:704373142"
         }
+      ],
+      "specs": [
+        {
+          "group": "Model",
+          "name": "Type",
+          "value": "0.4MP Area Scan Camera, 3rd Gen., GigE, Mono, MAX"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor type",
+          "value": "CMOS, global shutter"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor model",
+          "value": "Stacked BSI"
+        },
+        {
+          "group": "Performance",
+          "name": "Pixel size",
+          "value": "6.9 μm × 6.9 μm"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor size",
+          "value": "1/2.9\""
+        },
+        {
+          "group": "Performance",
+          "name": "Resolution",
+          "value": "720 × 540"
+        },
+        {
+          "group": "Performance",
+          "name": "Max. frame rate",
+          "value": "200.5 fps @ 720 × 540 Mono 8"
+        },
+        {
+          "group": "Performance",
+          "name": "Dynamic range",
+          "value": "62.3 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "SNR",
+          "value": "43.8 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "Gain",
+          "value": "0 dB to 24 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "Exposure time",
+          "value": "23 μs to 10 sec"
+        },
+        {
+          "group": "Performance",
+          "name": "Exposure mode",
+          "value": "Off/Once/Continuous exposure mode, supports Trigger Width and Trigger Controlled"
+        },
+        {
+          "group": "Performance",
+          "name": "Mono/color",
+          "value": "Mono"
+        },
+        {
+          "group": "Performance",
+          "name": "Pixel format",
+          "value": "Mono 8/10/10Packed/12/12Packed"
+        },
+        {
+          "group": "Performance",
+          "name": "Binning",
+          "value": "Not supported"
+        },
+        {
+          "group": "Performance",
+          "name": "Decimation",
+          "value": "Not supported"
+        },
+        {
+          "group": "Performance",
+          "name": "Reverse image",
+          "value": "Supports horizontal and vertical reverse image output"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Data interface",
+          "value": "Gigabit Ethernet (1000 Mbit/s), compatible with Fast Ethernet (100 Mbit/s)"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Data interface type",
+          "value": "8-pin M12 X-Code waterproof aviation connector"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Control interface",
+          "value": "8-pin M12 A-Code waterproof aviation connector"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Digital I/O",
+          "value": "8-pin M8 A-Code aviation connector provides power and I/O, including opto-isolated input × 1 (Line 0), opto-isolated output × 1 (Line 1), bi-directional non-isolated I/O × 1 (Line 2)."
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Power supply",
+          "value": "9 VDC to 24 VDC, supports PoE"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Power consumption",
+          "value": "Typ. 1.8 W @ 24 VDC (fast heat balance not enabled and external device not be controlled)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Lens mount",
+          "value": "C-mount"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Dimension",
+          "value": "42 mm × 42 mm × 43 mm (1.7\" × 1.7\" × 1.7\")"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Weight",
+          "value": "Approx. 120 g (0.3 lb.)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Ingress protection",
+          "value": "IP67 (under proper lens and lens cap installation and wiring)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Temperature",
+          "value": "Working temperature: –30 °C to 60 °C (–22 °F to 140 °F)\nStorage temperature: –30 °C to 80 °C (–22 °F to 176 °F)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Humidity",
+          "value": "20% RH to 95% RH (no condensation)"
+        },
+        {
+          "group": "General",
+          "name": "Client software",
+          "value": "MVS or third-party software meeting with GigE Vision Protocol"
+        },
+        {
+          "group": "General",
+          "name": "Operating system",
+          "value": "32/64-bit Windows 7/10, 64-bit Windows 11, Linux"
+        },
+        {
+          "group": "General",
+          "name": "Compatibility",
+          "value": "GigE Vision V2.0, GenICam"
+        },
+        {
+          "group": "General",
+          "name": "Certification",
+          "value": "CE, RoHS, KC"
+        }
       ]
     },
     {
@@ -823,6 +1658,173 @@ window.BITMAP_CATALOG = {
         {
           "label": "User Manual (PDF)",
           "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:704373125&appId=OR:wt.content.ApplicationData:704373142"
+        }
+      ],
+      "specs": [
+        {
+          "group": "Model",
+          "name": "Type",
+          "value": "0.4MP Area Scan Camera, 3rd Gen., GigE, Color, MAX"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor type",
+          "value": "CMOS, global shutter"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor model",
+          "value": "Stacked BSI"
+        },
+        {
+          "group": "Performance",
+          "name": "Pixel size",
+          "value": "6.9 μm × 6.9 μm"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor size",
+          "value": "1/2.9\""
+        },
+        {
+          "group": "Performance",
+          "name": "Resolution",
+          "value": "720 × 540"
+        },
+        {
+          "group": "Performance",
+          "name": "Max. frame rate",
+          "value": "200.5 fps @ 720 × 540 Bayer GB 8"
+        },
+        {
+          "group": "Performance",
+          "name": "Dynamic range",
+          "value": "62.6 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "SNR",
+          "value": "43.9 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "Gain",
+          "value": "0 dB to 24 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "Exposure time",
+          "value": "23 μs to 10 sec"
+        },
+        {
+          "group": "Performance",
+          "name": "Exposure mode",
+          "value": "Off/Once/Continuous exposure mode, supports Trigger Width and Trigger Controlled"
+        },
+        {
+          "group": "Performance",
+          "name": "Mono/color",
+          "value": "Color"
+        },
+        {
+          "group": "Performance",
+          "name": "Pixel format",
+          "value": "Mono 8,\nBayer GB 8/10/10Packed/12/12Packed, YUV422Packed, YUV422_YUYV_Packed,\nRGB 8, BGR 8"
+        },
+        {
+          "group": "Performance",
+          "name": "Binning",
+          "value": "Not supported"
+        },
+        {
+          "group": "Performance",
+          "name": "Decimation",
+          "value": "Not supported"
+        },
+        {
+          "group": "Performance",
+          "name": "Reverse image",
+          "value": "Supports horizontal and vertical reverse image output"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Data interface",
+          "value": "Gigabit Ethernet (1000 Mbit/s), compatible with Fast Ethernet (100 Mbit/s)"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Data interface type",
+          "value": "8-pin M12 X-Code waterproof aviation connector"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Control interface",
+          "value": "8-pin M12 A-Code waterproof aviation connector"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Digital I/O",
+          "value": "8-pin M8 A-Code aviation connector provides power and I/O, including opto-isolated input × 1 (Line 0), opto-isolated output × 1 (Line 1), bi-directional non-isolated I/O × 1 (Line 2)."
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Power supply",
+          "value": "9 VDC to 24 VDC, supports PoE"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Power consumption",
+          "value": "Typ. 1.9 W @ 24 VDC (fast heat balance not enabled and external device not be controlled)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Lens mount",
+          "value": "C-mount"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Dimension",
+          "value": "42 mm × 42 mm × 43 mm (1.7\" × 1.7\" × 1.7\")"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Weight",
+          "value": "Approx. 120 g (0.3 lb.)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Ingress protection",
+          "value": "IP67 (under proper lens and lens cap installation and wiring)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Temperature",
+          "value": "Working temperature: –30 °C to 60 °C (–22 °F to 140 °F)\nStorage temperature: –30 °C to 80 °C (–22 °F to 176 °F)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Humidity",
+          "value": "20% RH to 95% RH (no condensation)"
+        },
+        {
+          "group": "General",
+          "name": "Client software",
+          "value": "MVS or third-party software meeting with GigE Vision Protocol"
+        },
+        {
+          "group": "General",
+          "name": "Operating system",
+          "value": "32/64-bit Windows 7/10, 64-bit Windows 11, Linux"
+        },
+        {
+          "group": "General",
+          "name": "Compatibility",
+          "value": "GigE Vision V2.0, GenICam"
+        },
+        {
+          "group": "General",
+          "name": "Certification",
+          "value": "CE, RoHS, KC"
         }
       ]
     },
@@ -871,6 +1873,173 @@ window.BITMAP_CATALOG = {
           "label": "Drawing (ZIP)",
           "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:603209739&appId=OR:wt.content.ApplicationData:603209757"
         }
+      ],
+      "specs": [
+        {
+          "group": "Model",
+          "name": "Type",
+          "value": "1.6MP Area Scan Camera, 3rd Gen., GigE, Mono, BASE"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor type",
+          "value": "CMOS, global shutter"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor model",
+          "value": "Stacked BSI"
+        },
+        {
+          "group": "Performance",
+          "name": "Pixel size",
+          "value": "3.45 μm × 3.45 μm"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor size",
+          "value": "1/2.9\""
+        },
+        {
+          "group": "Performance",
+          "name": "Resolution",
+          "value": "1440 × 1080"
+        },
+        {
+          "group": "Performance",
+          "name": "Max. frame rate",
+          "value": "78.2 fps @ 1440 × 1080 Mono 8"
+        },
+        {
+          "group": "Performance",
+          "name": "Dynamic range",
+          "value": "68.5 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "SNR",
+          "value": "44 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "Gain",
+          "value": "0 dB to 24 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "Exposure time",
+          "value": "23 μs to 10 sec"
+        },
+        {
+          "group": "Performance",
+          "name": "Exposure mode",
+          "value": "Off/Once/Continuous exposure mode, supports Trigger Width and Trigger Controlled"
+        },
+        {
+          "group": "Performance",
+          "name": "Mono/color",
+          "value": "Mono"
+        },
+        {
+          "group": "Performance",
+          "name": "Pixel format",
+          "value": "Mono 8/10/10Packed/12/12Packed"
+        },
+        {
+          "group": "Performance",
+          "name": "Binning",
+          "value": "Supports 1 × 1, 2 × 2, 4 × 4"
+        },
+        {
+          "group": "Performance",
+          "name": "Decimation",
+          "value": "Supports 1 × 1, 2 × 2, 4 × 4"
+        },
+        {
+          "group": "Performance",
+          "name": "Reverse image",
+          "value": "Supports horizontal and vertical reverse image output"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Data interface",
+          "value": "Gigabit Ethernet (1000 Mbit/s), compatible with Fast Ethernet (100 Mbit/s)"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Data interface type",
+          "value": "RJ45 connector"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Control interface",
+          "value": "Not supported"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Digital I/O",
+          "value": "8-pin M8 A-Code aviation connector provides power and I/O, including opto-isolated input × 1 (Line 0), opto-isolated output × 1 (Line 1), bi-directional non-isolated I/O × 1 (Line 2)."
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Power supply",
+          "value": "9 VDC to 24 VDC, supports PoE"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Power consumption",
+          "value": "Typ. 1.4 W @ 12 VDC"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Lens mount",
+          "value": "C-mount"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Dimension",
+          "value": "29 mm × 29 mm × 42 mm (1.1\" × 1.1\" × 1.7\")"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Weight",
+          "value": "Approx. 116 g (0.3 lb.)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Ingress protection",
+          "value": "IP40 (under proper lens installation and wiring)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Temperature",
+          "value": "Working temperature: –30 °C to 60 °C (–22 °F to 140 °F)\nStorage temperature: –30 °C to 80 °C (–22 °F to 176 °F)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Humidity",
+          "value": "20% RH to 95% RH (no condensation)"
+        },
+        {
+          "group": "General",
+          "name": "Client software",
+          "value": "MVS or third-party software meeting with GigE Vision Protocol"
+        },
+        {
+          "group": "General",
+          "name": "Operating system",
+          "value": "32/64-bit Windows 7/10, 64-bit Windows 11, Linux"
+        },
+        {
+          "group": "General",
+          "name": "Compatibility",
+          "value": "GigE Vision V2.0, GenICam"
+        },
+        {
+          "group": "General",
+          "name": "Certification",
+          "value": "CE, RoHS, KC"
+        }
       ]
     },
     {
@@ -917,6 +2086,173 @@ window.BITMAP_CATALOG = {
         {
           "label": "Drawing (ZIP)",
           "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:603209739&appId=OR:wt.content.ApplicationData:603209757"
+        }
+      ],
+      "specs": [
+        {
+          "group": "Model",
+          "name": "Type",
+          "value": "1.6MP Area Scan Camera, 3rd Gen., GigE, Color, BASE"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor type",
+          "value": "CMOS, global shutter"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor model",
+          "value": "Stacked BSI"
+        },
+        {
+          "group": "Performance",
+          "name": "Pixel size",
+          "value": "3.45 μm × 3.45 μm"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor size",
+          "value": "1/2.9\""
+        },
+        {
+          "group": "Performance",
+          "name": "Resolution",
+          "value": "1440 × 1080"
+        },
+        {
+          "group": "Performance",
+          "name": "Max. frame rate",
+          "value": "78.2 fps @ 1440 × 1080 Bayer GB 8"
+        },
+        {
+          "group": "Performance",
+          "name": "Dynamic range",
+          "value": "68.3 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "SNR",
+          "value": "44 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "Gain",
+          "value": "0 dB to 24 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "Exposure time",
+          "value": "23 μs to 10 sec"
+        },
+        {
+          "group": "Performance",
+          "name": "Exposure mode",
+          "value": "Off/Once/Continuous exposure mode, supports Trigger Width and Trigger Controlled"
+        },
+        {
+          "group": "Performance",
+          "name": "Mono/color",
+          "value": "Color"
+        },
+        {
+          "group": "Performance",
+          "name": "Pixel format",
+          "value": "Mono 8,\nBayer GB 8/10/10Packed/12/12Packed, YUV422Packed, YUV422_YUYV_Packed,\nRGB 8, BGR 8"
+        },
+        {
+          "group": "Performance",
+          "name": "Binning",
+          "value": "Supports 1 × 1, 2 × 2, 4 × 4"
+        },
+        {
+          "group": "Performance",
+          "name": "Decimation",
+          "value": "Supports 1 × 1, 2 × 2, 4 × 4"
+        },
+        {
+          "group": "Performance",
+          "name": "Reverse image",
+          "value": "Supports horizontal and vertical reverse image output"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Data interface",
+          "value": "Gigabit Ethernet (1000 Mbit/s), compatible with Fast Ethernet (100 Mbit/s)"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Data interface type",
+          "value": "RJ45 connector"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Control interface",
+          "value": "Not supported"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Digital I/O",
+          "value": "8-pin M8 A-Code aviation connector provides power and I/O, including opto-isolated input × 1 (Line 0), opto-isolated output × 1 (Line 1), bi-directional non-isolated I/O × 1 (Line 2)."
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Power supply",
+          "value": "9 VDC to 24 VDC, supports PoE"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Power consumption",
+          "value": "Typ. 1.4 W @ 12 VDC"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Lens mount",
+          "value": "C-mount"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Dimension",
+          "value": "29 mm × 29 mm × 42 mm (1.1\" × 1.1\" × 1.7\")"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Weight",
+          "value": "Approx. 116 g (0.3 lb.)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Ingress protection",
+          "value": "IP40 (under proper lens installation and wiring)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Temperature",
+          "value": "Working temperature: –30 °C to 60 °C (–22 °F to 140 °F)\nStorage temperature: –30 °C to 80 °C (–22 °F to 176 °F)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Humidity",
+          "value": "20% RH to 95% RH (no condensation)"
+        },
+        {
+          "group": "General",
+          "name": "Client software",
+          "value": "MVS or third-party software meeting with GigE Vision Protocol"
+        },
+        {
+          "group": "General",
+          "name": "Operating system",
+          "value": "32/64-bit Windows 7/10, 64-bit Windows 11, Linux"
+        },
+        {
+          "group": "General",
+          "name": "Compatibility",
+          "value": "GigE Vision V2.0, GenICam"
+        },
+        {
+          "group": "General",
+          "name": "Certification",
+          "value": "CE, RoHS, KC"
         }
       ]
     },
@@ -965,6 +2301,173 @@ window.BITMAP_CATALOG = {
           "label": "User Manual (PDF)",
           "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:704373436&appId=OR:wt.content.ApplicationData:704373450"
         }
+      ],
+      "specs": [
+        {
+          "group": "Model",
+          "name": "Type",
+          "value": "1.6MP Area Scan Camera, 3rd Gen., USB3.0, Mono, BASE"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor type",
+          "value": "CMOS, global shutter"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor model",
+          "value": "Stacked BSI"
+        },
+        {
+          "group": "Performance",
+          "name": "Pixel size",
+          "value": "3.45 μm × 3.45 μm"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor size",
+          "value": "1/2.9\""
+        },
+        {
+          "group": "Performance",
+          "name": "Resolution",
+          "value": "1440 × 1080"
+        },
+        {
+          "group": "Performance",
+          "name": "Max. frame rate",
+          "value": "249 fps @ 1440 × 1080 Mono 8"
+        },
+        {
+          "group": "Performance",
+          "name": "Dynamic range",
+          "value": "61 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "SNR",
+          "value": "44 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "Gain",
+          "value": "0 dB to 24 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "Exposure time",
+          "value": "23 μs to 10 sec"
+        },
+        {
+          "group": "Performance",
+          "name": "Exposure mode",
+          "value": "Off/Once/Continuous exposure mode, supports Trigger Width and Trigger Controlled"
+        },
+        {
+          "group": "Performance",
+          "name": "Mono/color",
+          "value": "Mono"
+        },
+        {
+          "group": "Performance",
+          "name": "Pixel format",
+          "value": "Mono 8/10/10Packed/12/12Packed"
+        },
+        {
+          "group": "Performance",
+          "name": "Binning",
+          "value": "Supports 1 × 1, 2 × 2, 4 × 4"
+        },
+        {
+          "group": "Performance",
+          "name": "Decimation",
+          "value": "Supports 1 × 1, 2 × 2, 4 × 4"
+        },
+        {
+          "group": "Performance",
+          "name": "Reverse image",
+          "value": "Supports horizontal and vertical reverse image output"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Data interface",
+          "value": "USB 3.0, compatible with USB 2.0"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Data interface type",
+          "value": "Type-C interface"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Control interface",
+          "value": "Not supported"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Digital I/O",
+          "value": "8-pin M8 A-Code aviation connector provides power and I/O, including opto-isolated input × 1 (Line 0), opto-isolated output × 1 (Line 1), bi-directional non-isolated I/O × 1 (Line 2)."
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Power supply",
+          "value": "9 VDC to 24 VDC, supports USB 3.0 power supply"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Power consumption",
+          "value": "Typ. 1.4 W @ 5 VDC\n(USB 3.0 provides power supply)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Lens mount",
+          "value": "C-mount"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Dimension",
+          "value": "29 mm × 29 mm × 30 mm (1.1\" × 1.1\" × 1.2\")"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Weight",
+          "value": "Approx. 72 g (0.2 lb.)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Ingress protection",
+          "value": "IP40 (under proper lens installation and wiring)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Temperature",
+          "value": "Working temperature: –30 °C to 60 °C (–22 °F to 140 °F)\nStorage temperature: –30 °C to 80 °C (–22 °F to 176 °F)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Humidity",
+          "value": "20% RH to 95% RH (no condensation)"
+        },
+        {
+          "group": "General",
+          "name": "Client software",
+          "value": "MVS or third-party software meeting with USB3 Vision Protocol"
+        },
+        {
+          "group": "General",
+          "name": "Operating system",
+          "value": "32/64-bit Windows 7/10, 64-bit Windows 11, Linux"
+        },
+        {
+          "group": "General",
+          "name": "Compatibility",
+          "value": "USB3 Vision, GenICam"
+        },
+        {
+          "group": "General",
+          "name": "Certification",
+          "value": "CE, RoHS, KC"
+        }
       ]
     },
     {
@@ -1011,6 +2514,173 @@ window.BITMAP_CATALOG = {
         {
           "label": "User Manual (PDF)",
           "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:704373436&appId=OR:wt.content.ApplicationData:704373450"
+        }
+      ],
+      "specs": [
+        {
+          "group": "Model",
+          "name": "Type",
+          "value": "1.6MP Area Scan Camera, 3rd Gen., USB3.0, Color, BASE"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor type",
+          "value": "CMOS, global shutter"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor model",
+          "value": "Stacked BSI"
+        },
+        {
+          "group": "Performance",
+          "name": "Pixel size",
+          "value": "3.45 μm × 3.45 μm"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor size",
+          "value": "1/2.9\""
+        },
+        {
+          "group": "Performance",
+          "name": "Resolution",
+          "value": "1440 × 1080"
+        },
+        {
+          "group": "Performance",
+          "name": "Max. frame rate",
+          "value": "249 fps @ 1440 × 1080 Bayer GB 8"
+        },
+        {
+          "group": "Performance",
+          "name": "Dynamic range",
+          "value": "61 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "SNR",
+          "value": "44 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "Gain",
+          "value": "0 dB to 24 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "Exposure time",
+          "value": "23 μs to 10 sec"
+        },
+        {
+          "group": "Performance",
+          "name": "Exposure mode",
+          "value": "Off/Once/Continuous exposure mode, supports Trigger Width and Trigger Controlled"
+        },
+        {
+          "group": "Performance",
+          "name": "Mono/color",
+          "value": "Color"
+        },
+        {
+          "group": "Performance",
+          "name": "Pixel format",
+          "value": "Mono 8,\nBayer GB 8/10/10Packed/12/12Packed, YUV422Packed, YUV422_YUYV_Packed,\nRGB 8, BGR 8"
+        },
+        {
+          "group": "Performance",
+          "name": "Binning",
+          "value": "Supports 1 × 1, 2 × 2, 4 × 4"
+        },
+        {
+          "group": "Performance",
+          "name": "Decimation",
+          "value": "Supports 1 × 1, 2 × 2, 4 × 4"
+        },
+        {
+          "group": "Performance",
+          "name": "Reverse image",
+          "value": "Supports horizontal and vertical reverse image output"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Data interface",
+          "value": "USB 3.0, compatible with USB 2.0"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Data interface type",
+          "value": "Type-C interface"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Control interface",
+          "value": "Not supported"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Digital I/O",
+          "value": "8-pin M8 A-Code aviation connector provides power and I/O, including opto-isolated input × 1 (Line 0), opto-isolated output × 1 (Line 1), bi-directional non-isolated I/O × 1 (Line 2)."
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Power supply",
+          "value": "9 VDC to 24 VDC, supports USB 3.0 power supply"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Power consumption",
+          "value": "Typ. 1.5 W @ 5 VDC\n(USB 3.0 provides power supply)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Lens mount",
+          "value": "C-mount"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Dimension",
+          "value": "29 mm × 29 mm × 30 mm (1.1\" × 1.1\" × 1.2\")"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Weight",
+          "value": "Approx. 72 g (0.2 lb.)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Ingress protection",
+          "value": "IP40 (under proper lens installation and wiring)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Temperature",
+          "value": "Working temperature: –30 °C to 60 °C (–22 °F to 140 °F)\nStorage temperature: –30 °C to 80 °C (–22 °F to 176 °F)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Humidity",
+          "value": "20% RH to 95% RH (no condensation)"
+        },
+        {
+          "group": "General",
+          "name": "Client software",
+          "value": "MVS or third-party software meeting with USB3 Vision Protocol"
+        },
+        {
+          "group": "General",
+          "name": "Operating system",
+          "value": "32/64-bit Windows 7/10, 64-bit Windows 11, Linux"
+        },
+        {
+          "group": "General",
+          "name": "Compatibility",
+          "value": "USB3 Vision, GenICam"
+        },
+        {
+          "group": "General",
+          "name": "Certification",
+          "value": "CE, RoHS, KC"
         }
       ]
     },
@@ -1059,6 +2729,173 @@ window.BITMAP_CATALOG = {
           "label": "Drawing (ZIP)",
           "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:603209739&appId=OR:wt.content.ApplicationData:603209757"
         }
+      ],
+      "specs": [
+        {
+          "group": "Model",
+          "name": "Type",
+          "value": "1.6MP Area Scan Camera, 3rd Gen., GigE, Mono, PRO"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor type",
+          "value": "CMOS, global shutter"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor model",
+          "value": "Stacked BSI"
+        },
+        {
+          "group": "Performance",
+          "name": "Pixel size",
+          "value": "3.45 μm × 3.45 μm"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor size",
+          "value": "1/2.9\""
+        },
+        {
+          "group": "Performance",
+          "name": "Resolution",
+          "value": "1440 × 1080"
+        },
+        {
+          "group": "Performance",
+          "name": "Max. frame rate",
+          "value": "78.2 fps @ 1440 × 1080 Mono 8\n180 fps @ 1440 × 1080 Mono 8 (lossless compression mode enabled)"
+        },
+        {
+          "group": "Performance",
+          "name": "Dynamic range",
+          "value": "68.5 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "SNR",
+          "value": "44 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "Gain",
+          "value": "0 dB to 24 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "Exposure time",
+          "value": "23 μs to 10 sec"
+        },
+        {
+          "group": "Performance",
+          "name": "Exposure mode",
+          "value": "Off/Once/Continuous exposure mode, supports Trigger Width and Trigger Controlled"
+        },
+        {
+          "group": "Performance",
+          "name": "Mono/color",
+          "value": "Mono"
+        },
+        {
+          "group": "Performance",
+          "name": "Pixel format",
+          "value": "Mono 8/10/10Packed/12/12Packed"
+        },
+        {
+          "group": "Performance",
+          "name": "Binning",
+          "value": "Supports 1 × 1, 2 × 2, 4 × 4"
+        },
+        {
+          "group": "Performance",
+          "name": "Decimation",
+          "value": "Supports 1 × 1, 2 × 2, 4 × 4"
+        },
+        {
+          "group": "Performance",
+          "name": "Reverse image",
+          "value": "Supports horizontal and vertical reverse image output"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Data interface",
+          "value": "Gigabit Ethernet (1000 Mbit/s), compatible with Fast Ethernet (100 Mbit/s)"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Data interface type",
+          "value": "8-pin M12 X-Code waterproof aviation connector"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Control interface",
+          "value": "Not supported"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Digital I/O",
+          "value": "8-pin M8 A-Code aviation connector provides power and I/O, including opto-isolated input × 1 (Line 0), opto-isolated output × 1 (Line 1), bi-directional non-isolated I/O × 1 (Line 2)."
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Power supply",
+          "value": "9 VDC to 24 VDC, supports PoE"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Power consumption",
+          "value": "Typ. 1.6 W @ 12 VDC (fast heat balance not enabled)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Lens mount",
+          "value": "C-mount"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Dimension",
+          "value": "29 mm × 29 mm × 42 mm (1.1\" × 1.1\" × 1.7\")"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Weight",
+          "value": "Approx. 124 g (0.3 lb.)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Ingress protection",
+          "value": "IP67 (under proper lens and lens cap installation and wiring)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Temperature",
+          "value": "Working temperature: –30 °C to 60 °C (–22 °F to 140 °F)\nStorage temperature: –30 °C to 80 °C (–22 °F to 176 °F)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Humidity",
+          "value": "20% RH to 95% RH (no condensation)"
+        },
+        {
+          "group": "General",
+          "name": "Client software",
+          "value": "MVS or third-party software meeting with GigE Vision Protocol"
+        },
+        {
+          "group": "General",
+          "name": "Operating system",
+          "value": "32/64-bit Windows 7/10, 64-bit Windows 11, Linux"
+        },
+        {
+          "group": "General",
+          "name": "Compatibility",
+          "value": "GigE Vision V2.0, GenICam"
+        },
+        {
+          "group": "General",
+          "name": "Certification",
+          "value": "CE, RoHS, KC"
+        }
       ]
     },
     {
@@ -1105,6 +2942,173 @@ window.BITMAP_CATALOG = {
         {
           "label": "Drawing (ZIP)",
           "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:603209739&appId=OR:wt.content.ApplicationData:603209757"
+        }
+      ],
+      "specs": [
+        {
+          "group": "Model",
+          "name": "Type",
+          "value": "1.6MP Area Scan Camera, 3rd Gen., GigE, Color, PRO"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor type",
+          "value": "CMOS, global shutter"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor model",
+          "value": "Stacked BSI"
+        },
+        {
+          "group": "Performance",
+          "name": "Pixel size",
+          "value": "3.45 μm × 3.45 μm"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor size",
+          "value": "1/2.9\""
+        },
+        {
+          "group": "Performance",
+          "name": "Resolution",
+          "value": "1440 × 1080"
+        },
+        {
+          "group": "Performance",
+          "name": "Max. frame rate",
+          "value": "78.2 fps @ 1440 × 1080 Bayer GB 8\n180 fps @ 1440 × 1080 Bayer GB 8 (lossless compression mode enabled)"
+        },
+        {
+          "group": "Performance",
+          "name": "Dynamic range",
+          "value": "68.3 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "SNR",
+          "value": "44 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "Gain",
+          "value": "0 dB to 24 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "Exposure time",
+          "value": "23 μs to 10 sec"
+        },
+        {
+          "group": "Performance",
+          "name": "Exposure mode",
+          "value": "Off/Once/Continuous exposure mode, supports Trigger Width and Trigger Controlled"
+        },
+        {
+          "group": "Performance",
+          "name": "Mono/color",
+          "value": "Color"
+        },
+        {
+          "group": "Performance",
+          "name": "Pixel format",
+          "value": "Mono 8,\nBayer GB 8/10/10Packed/12/12Packed, YUV422Packed, YUV422_YUYV_Packed,\nRGB 8, BGR 8"
+        },
+        {
+          "group": "Performance",
+          "name": "Binning",
+          "value": "Supports 1 × 1, 2 × 2, 4 × 4"
+        },
+        {
+          "group": "Performance",
+          "name": "Decimation",
+          "value": "Supports 1 × 1, 2 × 2, 4 × 4"
+        },
+        {
+          "group": "Performance",
+          "name": "Reverse image",
+          "value": "Supports horizontal and vertical reverse image output"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Data interface",
+          "value": "Gigabit Ethernet (1000 Mbit/s), compatible with Fast Ethernet (100 Mbit/s)"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Data interface type",
+          "value": "8-pin M12 X-Code waterproof aviation connector"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Control interface",
+          "value": "Not supported"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Digital I/O",
+          "value": "8-pin M8 A-Code aviation connector provides power and I/O, including opto-isolated input × 1 (Line 0), opto-isolated output × 1 (Line 1), bi-directional non-isolated I/O × 1 (Line 2)."
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Power supply",
+          "value": "9 VDC to 24 VDC, supports PoE"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Power consumption",
+          "value": "Typ. 1.6 W @ 12 VDC (fast heat balance not enabled)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Lens mount",
+          "value": "C-mount"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Dimension",
+          "value": "29 mm × 29 mm × 42 mm (1.1\" × 1.1\" × 1.7\")"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Weight",
+          "value": "Approx. 124 g (0.3 lb.)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Ingress protection",
+          "value": "IP67 (under proper lens and lens cap installation and wiring)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Temperature",
+          "value": "Working temperature: –30 °C to 60 °C (–22 °F to 140 °F)\nStorage temperature: –30 °C to 80 °C (–22 °F to 176 °F)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Humidity",
+          "value": "20% RH to 95% RH (no condensation)"
+        },
+        {
+          "group": "General",
+          "name": "Client software",
+          "value": "MVS or third-party software meeting with GigE Vision Protocol"
+        },
+        {
+          "group": "General",
+          "name": "Operating system",
+          "value": "32/64-bit Windows 7/10, 64-bit Windows 11, Linux"
+        },
+        {
+          "group": "General",
+          "name": "Compatibility",
+          "value": "GigE Vision V2.0, GenICam"
+        },
+        {
+          "group": "General",
+          "name": "Certification",
+          "value": "CE, RoHS, KC"
         }
       ]
     },
@@ -1153,6 +3157,173 @@ window.BITMAP_CATALOG = {
           "label": "Drawing (ZIP)",
           "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:603209739&appId=OR:wt.content.ApplicationData:603209757"
         }
+      ],
+      "specs": [
+        {
+          "group": "Model",
+          "name": "Type",
+          "value": "1.6MP Area Scan Camera, 3rd Gen., GigE, Mono, MAX"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor type",
+          "value": "CMOS, global shutter"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor model",
+          "value": "Stacked BSI"
+        },
+        {
+          "group": "Performance",
+          "name": "Pixel size",
+          "value": "3.45 μm × 3.45 μm"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor size",
+          "value": "1/2.9\""
+        },
+        {
+          "group": "Performance",
+          "name": "Resolution",
+          "value": "1440 × 1080"
+        },
+        {
+          "group": "Performance",
+          "name": "Max. frame rate",
+          "value": "78.2 fps @ 1440 × 1080 Mono 8\n180 fps @ 1440 × 1080 Mono 8 (lossless compression mode enabled)"
+        },
+        {
+          "group": "Performance",
+          "name": "Dynamic range",
+          "value": "68.5 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "SNR",
+          "value": "44 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "Gain",
+          "value": "0 dB to 24 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "Exposure time",
+          "value": "23 μs to 10 sec"
+        },
+        {
+          "group": "Performance",
+          "name": "Exposure mode",
+          "value": "Off/Once/Continuous exposure mode, supports Trigger Width and Trigger Controlled"
+        },
+        {
+          "group": "Performance",
+          "name": "Mono/color",
+          "value": "Mono"
+        },
+        {
+          "group": "Performance",
+          "name": "Pixel format",
+          "value": "Mono 8/10/10Packed/12/12Packed"
+        },
+        {
+          "group": "Performance",
+          "name": "Binning",
+          "value": "Supports 1 × 1, 2 × 2, 4 × 4"
+        },
+        {
+          "group": "Performance",
+          "name": "Decimation",
+          "value": "Supports 1 × 1, 2 × 2, 4 × 4"
+        },
+        {
+          "group": "Performance",
+          "name": "Reverse image",
+          "value": "Supports horizontal and vertical reverse image output"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Data interface",
+          "value": "Gigabit Ethernet (1000 Mbit/s), compatible with Fast Ethernet (100 Mbit/s)"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Data interface type",
+          "value": "8-pin M12 X-Code waterproof aviation connector"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Control interface",
+          "value": "8-pin M12 A-Code waterproof aviation connector"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Digital I/O",
+          "value": "8-pin M8 A-Code aviation connector provides power and I/O, including opto-isolated input × 1 (Line 0), opto-isolated output × 1 (Line 1), bi-directional non-isolated I/O × 1 (Line 2)."
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Power supply",
+          "value": "9 VDC to 24 VDC, supports PoE"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Power consumption",
+          "value": "Typ. 1.6 W @ 24 VDC (fast heat balance not enabled and external device not be controlled)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Lens mount",
+          "value": "C-mount"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Dimension",
+          "value": "42 mm × 42 mm × 43 mm (1.7\" × 1.7\" × 1.7\")"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Weight",
+          "value": "Approx. 120 g (0.3 lb.)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Ingress protection",
+          "value": "IP67 (under proper lens and lens cap installation and wiring)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Temperature",
+          "value": "Working temperature: –30 °C to 60 °C (–22 °F to 140 °F)\nStorage temperature: –30 °C to 80 °C (–22 °F to 176 °F)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Humidity",
+          "value": "20% RH to 95% RH (no condensation)"
+        },
+        {
+          "group": "General",
+          "name": "Client software",
+          "value": "MVS or third-party software meeting with GigE Vision Protocol"
+        },
+        {
+          "group": "General",
+          "name": "Operating system",
+          "value": "32/64-bit Windows 7/10, 64-bit Windows 11, Linux"
+        },
+        {
+          "group": "General",
+          "name": "Compatibility",
+          "value": "GigE Vision V2.0, GenICam"
+        },
+        {
+          "group": "General",
+          "name": "Certification",
+          "value": "CE, RoHS, KC"
+        }
       ]
     },
     {
@@ -1199,6 +3370,173 @@ window.BITMAP_CATALOG = {
         {
           "label": "Drawing (ZIP)",
           "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:603209739&appId=OR:wt.content.ApplicationData:603209757"
+        }
+      ],
+      "specs": [
+        {
+          "group": "Model",
+          "name": "Type",
+          "value": "1.6MP Area Scan Camera, 3rd Gen., GigE, Color, MAX"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor type",
+          "value": "CMOS, global shutter"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor model",
+          "value": "Stacked BSI"
+        },
+        {
+          "group": "Performance",
+          "name": "Pixel size",
+          "value": "3.45 μm × 3.45 μm"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor size",
+          "value": "1/2.9\""
+        },
+        {
+          "group": "Performance",
+          "name": "Resolution",
+          "value": "1440 × 1080"
+        },
+        {
+          "group": "Performance",
+          "name": "Max. frame rate",
+          "value": "78.2 fps @ 1440 × 1080 Bayer GB 8\n180 fps @ 1440 × 1080 Bayer GB 8 (lossless compression mode enabled)"
+        },
+        {
+          "group": "Performance",
+          "name": "Dynamic range",
+          "value": "68.3 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "SNR",
+          "value": "44 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "Gain",
+          "value": "0 dB to 24 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "Exposure time",
+          "value": "23 μs to 10 sec"
+        },
+        {
+          "group": "Performance",
+          "name": "Exposure mode",
+          "value": "Off/Once/Continuous exposure mode, supports Trigger Width and Trigger Controlled"
+        },
+        {
+          "group": "Performance",
+          "name": "Mono/color",
+          "value": "Color"
+        },
+        {
+          "group": "Performance",
+          "name": "Pixel format",
+          "value": "Mono 8,\nBayer GB 8/10/10Packed/12/12Packed, YUV422Packed, YUV422_YUYV_Packed,\nRGB 8, BGR 8"
+        },
+        {
+          "group": "Performance",
+          "name": "Binning",
+          "value": "Supports 1 × 1, 2 × 2, 4 × 4"
+        },
+        {
+          "group": "Performance",
+          "name": "Decimation",
+          "value": "Supports 1 × 1, 2 × 2, 4 × 4"
+        },
+        {
+          "group": "Performance",
+          "name": "Reverse image",
+          "value": "Supports horizontal and vertical reverse image output"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Data interface",
+          "value": "Gigabit Ethernet (1000 Mbit/s), compatible with Fast Ethernet (100 Mbit/s)"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Data interface type",
+          "value": "8-pin M12 X-Code waterproof aviation connector"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Control interface",
+          "value": "8-pin M12 A-Code waterproof aviation connector"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Digital I/O",
+          "value": "8-pin M8 A-Code aviation connector provides power and I/O, including opto-isolated input × 1 (Line 0), opto-isolated output × 1 (Line 1), bi-directional non-isolated I/O × 1 (Line 2)."
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Power supply",
+          "value": "9 VDC to 24 VDC, supports PoE"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Power consumption",
+          "value": "Typ. 1.7 W @ 24 VDC (fast heat balance not enabled and external device not be controlled)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Lens mount",
+          "value": "C-mount"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Dimension",
+          "value": "42 mm × 42 mm × 43 mm (1.7\" × 1.7\" × 1.7\")"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Weight",
+          "value": "Approx. 120 g (0.3 lb.)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Ingress protection",
+          "value": "IP67 (under proper lens and lens cap installation and wiring)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Temperature",
+          "value": "Working temperature: –30 °C to 60 °C (–22 °F to 140 °F)\nStorage temperature: –30 °C to 80 °C (–22 °F to 176 °F)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Humidity",
+          "value": "20% RH to 95% RH (no condensation)"
+        },
+        {
+          "group": "General",
+          "name": "Client software",
+          "value": "MVS or third-party software meeting with GigE Vision Protocol"
+        },
+        {
+          "group": "General",
+          "name": "Operating system",
+          "value": "32/64-bit Windows 7/10, 64-bit Windows 11, Linux"
+        },
+        {
+          "group": "General",
+          "name": "Compatibility",
+          "value": "GigE Vision V2.0, GenICam"
+        },
+        {
+          "group": "General",
+          "name": "Certification",
+          "value": "CE, RoHS, KC"
         }
       ]
     },
@@ -1247,6 +3585,173 @@ window.BITMAP_CATALOG = {
           "label": "Drawing (ZIP)",
           "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:603209785&appId=OR:wt.content.ApplicationData:603210003"
         }
+      ],
+      "specs": [
+        {
+          "group": "Model",
+          "name": "Type",
+          "value": "2MP Area Scan Camera, 3rd Gen., GigE, Mono, BASE"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor type",
+          "value": "CMOS, global shutter"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor model",
+          "value": "Stacked BSI"
+        },
+        {
+          "group": "Performance",
+          "name": "Pixel size",
+          "value": "3.45 μm × 3.45 μm"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor size",
+          "value": "1/2.53\""
+        },
+        {
+          "group": "Performance",
+          "name": "Resolution",
+          "value": "1624 × 1240"
+        },
+        {
+          "group": "Performance",
+          "name": "Max. frame rate",
+          "value": "60.3 fps @ 1624 × 1240 Mono 8"
+        },
+        {
+          "group": "Performance",
+          "name": "Dynamic range",
+          "value": "68.5 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "SNR",
+          "value": "44.1 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "Gain",
+          "value": "0 dB to 24 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "Exposure time",
+          "value": "23 μs to 10 sec"
+        },
+        {
+          "group": "Performance",
+          "name": "Exposure mode",
+          "value": "Off/Once/Continuous exposure mode, supports Trigger Width and Trigger Controlled"
+        },
+        {
+          "group": "Performance",
+          "name": "Mono/color",
+          "value": "Mono"
+        },
+        {
+          "group": "Performance",
+          "name": "Pixel format",
+          "value": "Mono 8/10/10Packed/12/12Packed"
+        },
+        {
+          "group": "Performance",
+          "name": "Binning",
+          "value": "Supports 1 × 1, 2 × 2, 4 × 4"
+        },
+        {
+          "group": "Performance",
+          "name": "Decimation",
+          "value": "Supports 1 × 1, 2 × 2, 4 × 4"
+        },
+        {
+          "group": "Performance",
+          "name": "Reverse image",
+          "value": "Supports horizontal and vertical reverse image output"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Data interface",
+          "value": "Gigabit Ethernet (1000 Mbit/s), compatible with Fast Ethernet (100 Mbit/s)"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Data interface type",
+          "value": "RJ45 connector"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Control interface",
+          "value": "Not supported"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Digital I/O",
+          "value": "8-pin M8 A-Code aviation connector provides power and I/O, including opto-isolated input × 1 (Line 0), opto-isolated output × 1 (Line 1), bi-directional non-isolated I/O × 1 (Line 2)."
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Power supply",
+          "value": "9 VDC to 24 VDC, supports PoE"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Power consumption",
+          "value": "Typ. 1.4 W @ 12 VDC"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Lens mount",
+          "value": "C-mount"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Dimension",
+          "value": "29 mm × 29 mm × 42 mm (1.1\" × 1.1\" × 1.7\")"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Weight",
+          "value": "Approx. 116 g (0.3 lb.)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Ingress protection",
+          "value": "IP40 (under proper lens installation and wiring)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Temperature",
+          "value": "Working temperature: –30 °C to 60 °C (–22 °F to 140 °F)\nStorage temperature: –30 °C to 80 °C (–22 °F to 176 °F)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Humidity",
+          "value": "20% RH to 95% RH (no condensation)"
+        },
+        {
+          "group": "General",
+          "name": "Client software",
+          "value": "MVS or third-party software meeting with GigE Vision Protocol"
+        },
+        {
+          "group": "General",
+          "name": "Operating system",
+          "value": "32/64-bit Windows 7/10, 64-bit Windows 11, Linux"
+        },
+        {
+          "group": "General",
+          "name": "Compatibility",
+          "value": "GigE Vision V2.0, GenICam"
+        },
+        {
+          "group": "General",
+          "name": "Certification",
+          "value": "CE, RoHS, KC"
+        }
       ]
     },
     {
@@ -1293,6 +3798,173 @@ window.BITMAP_CATALOG = {
         {
           "label": "Drawing (ZIP)",
           "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:603209785&appId=OR:wt.content.ApplicationData:603210003"
+        }
+      ],
+      "specs": [
+        {
+          "group": "Model",
+          "name": "Type",
+          "value": "2MP Area Scan Camera, 3rd Gen., GigE, Color, BASE"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor type",
+          "value": "CMOS, global shutter"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor model",
+          "value": "Stacked BSI"
+        },
+        {
+          "group": "Performance",
+          "name": "Pixel size",
+          "value": "3.45 μm × 3.45 μm"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor size",
+          "value": "1/2.53\""
+        },
+        {
+          "group": "Performance",
+          "name": "Resolution",
+          "value": "1624 × 1240"
+        },
+        {
+          "group": "Performance",
+          "name": "Max. frame rate",
+          "value": "60.3 fps @ 1624 × 1240 Bayer GB 8"
+        },
+        {
+          "group": "Performance",
+          "name": "Dynamic range",
+          "value": "68.7 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "SNR",
+          "value": "44.1 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "Gain",
+          "value": "0 dB to 24 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "Exposure time",
+          "value": "23 μs to 10 sec"
+        },
+        {
+          "group": "Performance",
+          "name": "Exposure mode",
+          "value": "Off/Once/Continuous exposure mode, supports Trigger Width and Trigger Controlled"
+        },
+        {
+          "group": "Performance",
+          "name": "Mono/color",
+          "value": "Color"
+        },
+        {
+          "group": "Performance",
+          "name": "Pixel format",
+          "value": "Mono 8,\nBayer GB 8/10/10Packed/12/12Packed, YUV422Packed, YUV422_YUYV_Packed,\nRGB 8, BGR 8"
+        },
+        {
+          "group": "Performance",
+          "name": "Binning",
+          "value": "Supports 1 × 1, 2 × 2, 4 × 4"
+        },
+        {
+          "group": "Performance",
+          "name": "Decimation",
+          "value": "Supports 1 × 1, 2 × 2, 4 × 4"
+        },
+        {
+          "group": "Performance",
+          "name": "Reverse image",
+          "value": "Supports horizontal and vertical reverse image output"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Data interface",
+          "value": "Gigabit Ethernet (1000 Mbit/s), compatible with Fast Ethernet (100 Mbit/s)"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Data interface type",
+          "value": "RJ45 connector"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Control interface",
+          "value": "Not supported"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Digital I/O",
+          "value": "8-pin M8 A-Code aviation connector provides power and I/O, including opto-isolated input × 1 (Line 0), opto-isolated output × 1 (Line 1), bi-directional non-isolated I/O × 1 (Line 2)."
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Power supply",
+          "value": "9 VDC to 24 VDC, supports PoE"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Power consumption",
+          "value": "Typ. 1.4 W @ 12 VDC"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Lens mount",
+          "value": "C-mount"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Dimension",
+          "value": "29 mm × 29 mm × 42 mm (1.1\" × 1.1\" × 1.7\")"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Weight",
+          "value": "Approx. 116 g (0.3 lb.)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Ingress protection",
+          "value": "IP40 (under proper lens installation and wiring)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Temperature",
+          "value": "Working temperature: –30 °C to 60 °C (–22 °F to 140 °F)\nStorage temperature: –30 °C to 80 °C (–22 °F to 176 °F)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Humidity",
+          "value": "20% RH to 95% RH (no condensation)"
+        },
+        {
+          "group": "General",
+          "name": "Client software",
+          "value": "MVS or third-party software meeting with GigE Vision Protocol"
+        },
+        {
+          "group": "General",
+          "name": "Operating system",
+          "value": "32/64-bit Windows 7/10, 64-bit Windows 11, Linux"
+        },
+        {
+          "group": "General",
+          "name": "Compatibility",
+          "value": "GigE Vision V2.0, GenICam"
+        },
+        {
+          "group": "General",
+          "name": "Certification",
+          "value": "CE, RoHS, KC"
         }
       ]
     },
@@ -1341,6 +4013,173 @@ window.BITMAP_CATALOG = {
           "label": "User Manual (PDF)",
           "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:704373436&appId=OR:wt.content.ApplicationData:704373450"
         }
+      ],
+      "specs": [
+        {
+          "group": "Model",
+          "name": "Type",
+          "value": "2MP Area Scan Camera, 3rd Gen., USB3.0, Mono, BASE"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor type",
+          "value": "CMOS, global shutter"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor model",
+          "value": "Stacked BSI"
+        },
+        {
+          "group": "Performance",
+          "name": "Pixel size",
+          "value": "3.45 μm × 3.45 μm"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor size",
+          "value": "1/2.53\""
+        },
+        {
+          "group": "Performance",
+          "name": "Resolution",
+          "value": "1624 × 1240"
+        },
+        {
+          "group": "Performance",
+          "name": "Max. frame rate",
+          "value": "180.1 fps @ 1624 × 1240 Mono 8"
+        },
+        {
+          "group": "Performance",
+          "name": "Dynamic range",
+          "value": "68.5 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "SNR",
+          "value": "44 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "Gain",
+          "value": "0 dB to 24 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "Exposure time",
+          "value": "23 μs to 10 sec"
+        },
+        {
+          "group": "Performance",
+          "name": "Exposure mode",
+          "value": "Off/Once/Continuous exposure mode, supports Trigger Width and Trigger Controlled"
+        },
+        {
+          "group": "Performance",
+          "name": "Mono/color",
+          "value": "Mono"
+        },
+        {
+          "group": "Performance",
+          "name": "Pixel format",
+          "value": "Mono 8/10/10Packed/12/12Packed"
+        },
+        {
+          "group": "Performance",
+          "name": "Binning",
+          "value": "Supports 1 × 1, 2 × 2, 4 × 4"
+        },
+        {
+          "group": "Performance",
+          "name": "Decimation",
+          "value": "Supports 1 × 1, 2 × 2, 4 × 4"
+        },
+        {
+          "group": "Performance",
+          "name": "Reverse image",
+          "value": "Supports horizontal and vertical reverse image output"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Data interface",
+          "value": "USB 3.0, compatible with USB 2.0"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Data interface type",
+          "value": "Type-C interface"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Control interface",
+          "value": "Not supported"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Digital I/O",
+          "value": "8-pin M8 A-Code aviation connector provides power and I/O, including opto-isolated input × 1 (Line 0), opto-isolated output × 1 (Line 1), bi-directional non-isolated I/O × 1 (Line 2)."
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Power supply",
+          "value": "9 VDC to 24 VDC, supports USB 3.0 power supply"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Power consumption",
+          "value": "BASE: Typ. 1.5 W @ 5 VDC\n(USB 3.0 provides power supply)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Lens mount",
+          "value": "C-mount"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Dimension",
+          "value": "29 mm × 29 mm × 30 mm (1.1\" × 1.1\" × 1.2\")"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Weight",
+          "value": "Approx. 72 g (0.2 lb.)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Ingress protection",
+          "value": "IP40 (under proper lens installation and wiring)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Temperature",
+          "value": "Working temperature: –30 °C to 60 °C (–22 °F to 140 °F)\nStorage temperature: –30 °C to 80 °C (–22 °F to 176 °F)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Humidity",
+          "value": "20% RH to 95% RH (no condensation)"
+        },
+        {
+          "group": "General",
+          "name": "Client software",
+          "value": "MVS or third-party software meeting with USB3 Vision Protocol"
+        },
+        {
+          "group": "General",
+          "name": "Operating system",
+          "value": "32/64-bit Windows 7/10, 64-bit Windows 11, Linux"
+        },
+        {
+          "group": "General",
+          "name": "Compatibility",
+          "value": "USB3 Vision, GenICam"
+        },
+        {
+          "group": "General",
+          "name": "Certification",
+          "value": "CE, RoHS, KC"
+        }
       ]
     },
     {
@@ -1387,6 +4226,173 @@ window.BITMAP_CATALOG = {
         {
           "label": "User Manual (PDF)",
           "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:704373436&appId=OR:wt.content.ApplicationData:704373450"
+        }
+      ],
+      "specs": [
+        {
+          "group": "Model",
+          "name": "Type",
+          "value": "2MP Area Scan Camera, 3rd Gen., USB3.0, Color, BASE"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor type",
+          "value": "CMOS, global shutter"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor model",
+          "value": "Stacked BSI"
+        },
+        {
+          "group": "Performance",
+          "name": "Pixel size",
+          "value": "3.45 μm × 3.45 μm"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor size",
+          "value": "1/2.53\""
+        },
+        {
+          "group": "Performance",
+          "name": "Resolution",
+          "value": "1624 × 1240"
+        },
+        {
+          "group": "Performance",
+          "name": "Max. frame rate",
+          "value": "180.1 fps @ 1624 × 1240 Bayer GB 8"
+        },
+        {
+          "group": "Performance",
+          "name": "Dynamic range",
+          "value": "68.5 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "SNR",
+          "value": "44 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "Gain",
+          "value": "0 dB to 24 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "Exposure time",
+          "value": "23 μs to 10 sec"
+        },
+        {
+          "group": "Performance",
+          "name": "Exposure mode",
+          "value": "Off/Once/Continuous exposure mode, supports Trigger Width and Trigger Controlled"
+        },
+        {
+          "group": "Performance",
+          "name": "Mono/color",
+          "value": "Color"
+        },
+        {
+          "group": "Performance",
+          "name": "Pixel format",
+          "value": "Mono 8,\nBayer GB 8/10/10Packed/12/12Packed, YUV422Packed, YUV422_YUYV_Packed,\nRGB 8, BGR 8"
+        },
+        {
+          "group": "Performance",
+          "name": "Binning",
+          "value": "Supports 1 × 1, 2 × 2, 4 × 4"
+        },
+        {
+          "group": "Performance",
+          "name": "Decimation",
+          "value": "Supports 1 × 1, 2 × 2, 4 × 4"
+        },
+        {
+          "group": "Performance",
+          "name": "Reverse image",
+          "value": "Supports horizontal and vertical reverse image output"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Data interface",
+          "value": "USB 3.0, compatible with USB 2.0"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Data interface type",
+          "value": "Type-C interface"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Control interface",
+          "value": "Not supported"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Digital I/O",
+          "value": "8-pin M8 A-Code aviation connector provides power and I/O, including opto-isolated input × 1 (Line 0), opto-isolated output × 1 (Line 1), bi-directional non-isolated I/O × 1 (Line 2)."
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Power supply",
+          "value": "9 VDC to 24 VDC, supports USB 3.0 power supply"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Power consumption",
+          "value": "BASE: Typ. 1.6 W @ 5 VDC\n(USB 3.0 provides power supply)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Lens mount",
+          "value": "C-mount"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Dimension",
+          "value": "29 mm × 29 mm × 30 mm (1.1\" × 1.1\" × 1.2\")"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Weight",
+          "value": "Approx. 72 g (0.2 lb.)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Ingress protection",
+          "value": "IP40 (under proper lens installation and wiring)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Temperature",
+          "value": "Working temperature: –30 °C to 60 °C (–22 °F to 140 °F)\nStorage temperature: –30 °C to 80 °C (–22 °F to 176 °F)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Humidity",
+          "value": "20% RH to 95% RH (no condensation)"
+        },
+        {
+          "group": "General",
+          "name": "Client software",
+          "value": "MVS or third-party software meeting with USB3 Vision Protocol"
+        },
+        {
+          "group": "General",
+          "name": "Operating system",
+          "value": "32/64-bit Windows 7/10, 64-bit Windows 11, Linux"
+        },
+        {
+          "group": "General",
+          "name": "Compatibility",
+          "value": "USB3 Vision, GenICam"
+        },
+        {
+          "group": "General",
+          "name": "Certification",
+          "value": "CE, RoHS, KC"
         }
       ]
     },
@@ -1435,6 +4441,173 @@ window.BITMAP_CATALOG = {
           "label": "Drawing (ZIP)",
           "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:603209785&appId=OR:wt.content.ApplicationData:603210003"
         }
+      ],
+      "specs": [
+        {
+          "group": "Model",
+          "name": "Type",
+          "value": "2MP Area Scan Camera, 3rd Gen., GigE, Mono, PRO"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor type",
+          "value": "CMOS, global shutter"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor model",
+          "value": "Stacked BSI"
+        },
+        {
+          "group": "Performance",
+          "name": "Pixel size",
+          "value": "3.45 μm × 3.45 μm"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor size",
+          "value": "1/2.53\""
+        },
+        {
+          "group": "Performance",
+          "name": "Resolution",
+          "value": "1624 × 1240"
+        },
+        {
+          "group": "Performance",
+          "name": "Max. frame rate",
+          "value": "60.3 fps @ 1624 × 1240 Mono 8\n177.3 fps @ 1624 × 1240 Mono 8 (lossless compression mode enabled)"
+        },
+        {
+          "group": "Performance",
+          "name": "Dynamic range",
+          "value": "68.5 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "SNR",
+          "value": "44.1 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "Gain",
+          "value": "0 dB to 24 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "Exposure time",
+          "value": "23 μs to 10 sec"
+        },
+        {
+          "group": "Performance",
+          "name": "Exposure mode",
+          "value": "Off/Once/Continuous exposure mode, supports Trigger Width and Trigger Controlled"
+        },
+        {
+          "group": "Performance",
+          "name": "Mono/color",
+          "value": "Mono"
+        },
+        {
+          "group": "Performance",
+          "name": "Pixel format",
+          "value": "Mono 8/10/10Packed/12/12Packed"
+        },
+        {
+          "group": "Performance",
+          "name": "Binning",
+          "value": "Supports 1 × 1, 2 × 2, 4 × 4"
+        },
+        {
+          "group": "Performance",
+          "name": "Decimation",
+          "value": "Supports 1 × 1, 2 × 2, 4 × 4"
+        },
+        {
+          "group": "Performance",
+          "name": "Reverse image",
+          "value": "Supports horizontal and vertical reverse image output"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Data interface",
+          "value": "Gigabit Ethernet (1000 Mbit/s), compatible with Fast Ethernet (100 Mbit/s)"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Data interface type",
+          "value": "8-pin M12 X-Code waterproof aviation connector"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Control interface",
+          "value": "Not supported"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Digital I/O",
+          "value": "8-pin M8 A-Code aviation connector provides power and I/O, including opto-isolated input × 1 (Line 0), opto-isolated output × 1 (Line 1), bi-directional non-isolated I/O × 1 (Line 2)."
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Power supply",
+          "value": "9 VDC to 24 VDC, supports PoE"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Power consumption",
+          "value": "Typ. 1.5 W @ 12 VDC (fast heat balance not enabled)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Lens mount",
+          "value": "C-mount"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Dimension",
+          "value": "29 mm × 29 mm × 42 mm (1.1\" × 1.1\" × 1.7\")"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Weight",
+          "value": "Approx. 124 g (0.3 lb.)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Ingress protection",
+          "value": "IP67 (under proper lens and lens cap installation and wiring)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Temperature",
+          "value": "Working temperature: –30 °C to 60 °C (–22 °F to 140 °F)\nStorage temperature: –30 °C to 80 °C (–22 °F to 176 °F)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Humidity",
+          "value": "20% RH to 95% RH (no condensation)"
+        },
+        {
+          "group": "General",
+          "name": "Client software",
+          "value": "MVS or third-party software meeting with GigE Vision Protocol"
+        },
+        {
+          "group": "General",
+          "name": "Operating system",
+          "value": "32/64-bit Windows 7/10, 64-bit Windows 11, Linux"
+        },
+        {
+          "group": "General",
+          "name": "Compatibility",
+          "value": "GigE Vision V2.0, GenICam"
+        },
+        {
+          "group": "General",
+          "name": "Certification",
+          "value": "CE, RoHS, KC"
+        }
       ]
     },
     {
@@ -1481,6 +4654,173 @@ window.BITMAP_CATALOG = {
         {
           "label": "Drawing (ZIP)",
           "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:603209785&appId=OR:wt.content.ApplicationData:603210003"
+        }
+      ],
+      "specs": [
+        {
+          "group": "Model",
+          "name": "Type",
+          "value": "2MP Area Scan Camera, 3rd Gen., GigE, Color, PRO"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor type",
+          "value": "CMOS, global shutter"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor model",
+          "value": "Stacked BSI"
+        },
+        {
+          "group": "Performance",
+          "name": "Pixel size",
+          "value": "3.45 μm × 3.45 μm"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor size",
+          "value": "1/2.53\""
+        },
+        {
+          "group": "Performance",
+          "name": "Resolution",
+          "value": "1624 × 1240"
+        },
+        {
+          "group": "Performance",
+          "name": "Max. frame rate",
+          "value": "60.3 fps @ 1624 × 1240 Bayer GB 8\n177.3 fps @ 1624 × 1240 Bayer GB 8 (lossless compression mode enabled)"
+        },
+        {
+          "group": "Performance",
+          "name": "Dynamic range",
+          "value": "68.7 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "SNR",
+          "value": "44.1 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "Gain",
+          "value": "0 dB to 24 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "Exposure time",
+          "value": "23 μs to 10 sec"
+        },
+        {
+          "group": "Performance",
+          "name": "Exposure mode",
+          "value": "Off/Once/Continuous exposure mode, supports Trigger Width and Trigger Controlled"
+        },
+        {
+          "group": "Performance",
+          "name": "Mono/color",
+          "value": "Color"
+        },
+        {
+          "group": "Performance",
+          "name": "Pixel format",
+          "value": "Mono 8,\nBayer GB 8/10/10Packed/12/12Packed, YUV422Packed, YUV422_YUYV_Packed,\nRGB 8, BGR 8"
+        },
+        {
+          "group": "Performance",
+          "name": "Binning",
+          "value": "Supports 1 × 1, 2 × 2, 4 × 4"
+        },
+        {
+          "group": "Performance",
+          "name": "Decimation",
+          "value": "Supports 1 × 1, 2 × 2, 4 × 4"
+        },
+        {
+          "group": "Performance",
+          "name": "Reverse image",
+          "value": "Supports horizontal and vertical reverse image output"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Data interface",
+          "value": "Gigabit Ethernet (1000 Mbit/s), compatible with Fast Ethernet (100 Mbit/s)"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Data interface type",
+          "value": "8-pin M12 X-Code waterproof aviation connector"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Control interface",
+          "value": "Not supported"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Digital I/O",
+          "value": "8-pin M8 A-Code aviation connector provides power and I/O, including opto-isolated input × 1 (Line 0), opto-isolated output × 1 (Line 1), bi-directional non-isolated I/O × 1 (Line 2)."
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Power supply",
+          "value": "9 VDC to 24 VDC, supports PoE"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Power consumption",
+          "value": "Typ. 1.6 W @ 12 VDC (fast heat balance not enabled)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Lens mount",
+          "value": "C-mount"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Dimension",
+          "value": "29 mm × 29 mm × 42 mm (1.1\" × 1.1\" × 1.7\")"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Weight",
+          "value": "Approx. 124 g (0.3 lb.)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Ingress protection",
+          "value": "IP67 (under proper lens and lens cap installation and wiring)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Temperature",
+          "value": "Working temperature: –30 °C to 60 °C (–22 °F to 140 °F)\nStorage temperature: –30 °C to 80 °C (–22 °F to 176 °F)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Humidity",
+          "value": "20% RH to 95% RH (no condensation)"
+        },
+        {
+          "group": "General",
+          "name": "Client software",
+          "value": "MVS or third-party software meeting with GigE Vision Protocol"
+        },
+        {
+          "group": "General",
+          "name": "Operating system",
+          "value": "32/64-bit Windows 7/10, 64-bit Windows 11, Linux"
+        },
+        {
+          "group": "General",
+          "name": "Compatibility",
+          "value": "GigE Vision V2.0, GenICam"
+        },
+        {
+          "group": "General",
+          "name": "Certification",
+          "value": "CE, RoHS, KC"
         }
       ]
     },
@@ -1529,6 +4869,173 @@ window.BITMAP_CATALOG = {
           "label": "Drawing (ZIP)",
           "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:603209785&appId=OR:wt.content.ApplicationData:603210003"
         }
+      ],
+      "specs": [
+        {
+          "group": "Model",
+          "name": "Type",
+          "value": "2MP Area Scan Camera, 3rd Gen., GigE, Mono, MAX"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor type",
+          "value": "CMOS, global shutter"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor model",
+          "value": "Stacked BSI"
+        },
+        {
+          "group": "Performance",
+          "name": "Pixel size",
+          "value": "3.45 μm × 3.45 μm"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor size",
+          "value": "1/2.53\""
+        },
+        {
+          "group": "Performance",
+          "name": "Resolution",
+          "value": "1624 × 1240"
+        },
+        {
+          "group": "Performance",
+          "name": "Max. frame rate",
+          "value": "60.3 fps @ 1624 × 1240 Mono 8\n177.3 fps @ 1624 × 1240 Mono 8 (lossless compression mode enabled)"
+        },
+        {
+          "group": "Performance",
+          "name": "Dynamic range",
+          "value": "68.5 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "SNR",
+          "value": "44.1 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "Gain",
+          "value": "0 dB to 24 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "Exposure time",
+          "value": "23 μs to 10 sec"
+        },
+        {
+          "group": "Performance",
+          "name": "Exposure mode",
+          "value": "Off/Once/Continuous exposure mode, supports Trigger Width and Trigger Controlled"
+        },
+        {
+          "group": "Performance",
+          "name": "Mono/color",
+          "value": "Mono"
+        },
+        {
+          "group": "Performance",
+          "name": "Pixel format",
+          "value": "Mono 8/10/10Packed/12/12Packed"
+        },
+        {
+          "group": "Performance",
+          "name": "Binning",
+          "value": "Supports 1 × 1, 2 × 2, 4 × 4"
+        },
+        {
+          "group": "Performance",
+          "name": "Decimation",
+          "value": "Supports 1 × 1, 2 × 2, 4 × 4"
+        },
+        {
+          "group": "Performance",
+          "name": "Reverse image",
+          "value": "Supports horizontal and vertical reverse image output"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Data interface",
+          "value": "Gigabit Ethernet (1000 Mbit/s), compatible with Fast Ethernet (100 Mbit/s)"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Data interface type",
+          "value": "8-pin M12 X-Code waterproof aviation connector"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Control interface",
+          "value": "8-pin M12 A-Code waterproof aviation connector"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Digital I/O",
+          "value": "8-pin M8 A-Code aviation connector provides power and I/O, including opto-isolated input × 1 (Line 0), opto-isolated output × 1 (Line 1), bi-directional non-isolated I/O × 1 (Line 2)."
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Power supply",
+          "value": "9 VDC to 24 VDC, supports PoE"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Power consumption",
+          "value": "Typ. 1.6 W @ 24 VDC (fast heat balance not enabled and external device not be controlled)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Lens mount",
+          "value": "C-mount"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Dimension",
+          "value": "42 mm × 42 mm × 43 mm (1.7\" × 1.7\" × 1.7\")"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Weight",
+          "value": "Approx. 120 g (0.3 lb.)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Ingress protection",
+          "value": "IP67 (under proper lens and lens cap installation and wiring)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Temperature",
+          "value": "Working temperature: –30 °C to 60 °C (–22 °F to 140 °F)\nStorage temperature: –30 °C to 80 °C (–22 °F to 176 °F)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Humidity",
+          "value": "20% RH to 95% RH (no condensation)"
+        },
+        {
+          "group": "General",
+          "name": "Client software",
+          "value": "MVS or third-party software meeting with GigE Vision Protocol"
+        },
+        {
+          "group": "General",
+          "name": "Operating system",
+          "value": "32/64-bit Windows 7/10, 64-bit Windows 11, Linux"
+        },
+        {
+          "group": "General",
+          "name": "Compatibility",
+          "value": "GigE Vision V2.0, GenICam"
+        },
+        {
+          "group": "General",
+          "name": "Certification",
+          "value": "CE, RoHS, KC"
+        }
       ]
     },
     {
@@ -1575,6 +5082,173 @@ window.BITMAP_CATALOG = {
         {
           "label": "Drawing (ZIP)",
           "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:603209785&appId=OR:wt.content.ApplicationData:603210003"
+        }
+      ],
+      "specs": [
+        {
+          "group": "Model",
+          "name": "Type",
+          "value": "2MP Area Scan Camera, 3rd Gen., GigE, Color, MAX"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor type",
+          "value": "CMOS, global shutter"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor model",
+          "value": "Stacked BSI"
+        },
+        {
+          "group": "Performance",
+          "name": "Pixel size",
+          "value": "3.45 μm × 3.45 μm"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor size",
+          "value": "1/2.53\""
+        },
+        {
+          "group": "Performance",
+          "name": "Resolution",
+          "value": "1624 × 1240"
+        },
+        {
+          "group": "Performance",
+          "name": "Max. frame rate",
+          "value": "60.3 fps @ 1624 × 1240 Bayer GB 8\n177.3 fps @ 1624 × 1240 Bayer GB 8 (lossless compression mode enabled)"
+        },
+        {
+          "group": "Performance",
+          "name": "Dynamic range",
+          "value": "68.7 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "SNR",
+          "value": "44.1 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "Gain",
+          "value": "0 dB to 24 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "Exposure time",
+          "value": "23 μs to 10 sec"
+        },
+        {
+          "group": "Performance",
+          "name": "Exposure mode",
+          "value": "Off/Once/Continuous exposure mode, supports Trigger Width and Trigger Controlled"
+        },
+        {
+          "group": "Performance",
+          "name": "Mono/color",
+          "value": "Color"
+        },
+        {
+          "group": "Performance",
+          "name": "Pixel format",
+          "value": "Mono 8,\nBayer GB 8/10/10Packed/12/12Packed, YUV422Packed, YUV422_YUYV_Packed,\nRGB 8, BGR 8"
+        },
+        {
+          "group": "Performance",
+          "name": "Binning",
+          "value": "Supports 1 × 1, 2 × 2, 4 × 4"
+        },
+        {
+          "group": "Performance",
+          "name": "Decimation",
+          "value": "Supports 1 × 1, 2 × 2, 4 × 4"
+        },
+        {
+          "group": "Performance",
+          "name": "Reverse image",
+          "value": "Supports horizontal and vertical reverse image output"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Data interface",
+          "value": "Gigabit Ethernet (1000 Mbit/s), compatible with Fast Ethernet (100 Mbit/s)"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Data interface type",
+          "value": "8-pin M12 X-Code waterproof aviation connector"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Control interface",
+          "value": "8-pin M12 A-Code waterproof aviation connector"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Digital I/O",
+          "value": "8-pin M8 A-Code aviation connector provides power and I/O, including opto-isolated input × 1 (Line 0), opto-isolated output × 1 (Line 1), bi-directional non-isolated I/O × 1 (Line 2)."
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Power supply",
+          "value": "9 VDC to 24 VDC, supports PoE"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Power consumption",
+          "value": "Typ. 1.6 W @ 24 VDC (fast heat balance not enabled and external device not be controlled)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Lens mount",
+          "value": "C-mount"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Dimension",
+          "value": "42 mm × 42 mm × 43 mm (1.7\" × 1.7\" × 1.7\")"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Weight",
+          "value": "Approx. 120 g (0.3 lb.)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Ingress protection",
+          "value": "IP67 (under proper lens and lens cap installation and wiring)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Temperature",
+          "value": "Working temperature: –30 °C to 60 °C (–22 °F to 140 °F)\nStorage temperature: –30 °C to 80 °C (–22 °F to 176 °F)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Humidity",
+          "value": "20% RH to 95% RH (no condensation)"
+        },
+        {
+          "group": "General",
+          "name": "Client software",
+          "value": "MVS or third-party software meeting with GigE Vision Protocol"
+        },
+        {
+          "group": "General",
+          "name": "Operating system",
+          "value": "32/64-bit Windows 7/10, 64-bit Windows 11, Linux"
+        },
+        {
+          "group": "General",
+          "name": "Compatibility",
+          "value": "GigE Vision V2.0, GenICam"
+        },
+        {
+          "group": "General",
+          "name": "Certification",
+          "value": "CE, RoHS, KC"
         }
       ]
     },
@@ -1631,6 +5305,173 @@ window.BITMAP_CATALOG = {
           "label": "User Manual (PDF)",
           "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:704373125&appId=OR:wt.content.ApplicationData:704373142"
         }
+      ],
+      "specs": [
+        {
+          "group": "Model",
+          "name": "Type",
+          "value": "3.2MP Area Scan Camera, 3rd Gen., GigE, Mono, BASE"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor type",
+          "value": "CMOS, global shutter"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor model",
+          "value": "Stacked BSI"
+        },
+        {
+          "group": "Performance",
+          "name": "Pixel size",
+          "value": "3.45 μm × 3.45 μm"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor size",
+          "value": "1/1.8\""
+        },
+        {
+          "group": "Performance",
+          "name": "Resolution",
+          "value": "2048 × 1536"
+        },
+        {
+          "group": "Performance",
+          "name": "Max. frame rate",
+          "value": "39 fps @ 2048 × 1536 Mono 8"
+        },
+        {
+          "group": "Performance",
+          "name": "Dynamic range",
+          "value": "73.9 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "SNR",
+          "value": "42.4 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "Gain",
+          "value": "High full well capacity: 0 dB to 12.8 dB\nHigh sensitivity: 0 dB to 24 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "Exposure time",
+          "value": "High full well capacity: 30 μs to 10 sec\nHigh sensitivity: 5 μs to 10 sec"
+        },
+        {
+          "group": "Performance",
+          "name": "Exposure mode",
+          "value": "Off/Once/Continuous exposure mode, supports Trigger Width and Trigger Controlled"
+        },
+        {
+          "group": "Performance",
+          "name": "Pixel format",
+          "value": "Mono 8/10/10Packed/12/12Packed"
+        },
+        {
+          "group": "Performance",
+          "name": "Mono/color",
+          "value": "Mono"
+        },
+        {
+          "group": "Performance",
+          "name": "Binning",
+          "value": "Supports 1 × 1, 2 × 2, 4 × 4"
+        },
+        {
+          "group": "Performance",
+          "name": "Decimation",
+          "value": "Supports 1 × 1, 2 × 2, 4 × 4"
+        },
+        {
+          "group": "Performance",
+          "name": "Reverse image",
+          "value": "Supports horizontal and vertical reverse image output"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Data interface",
+          "value": "Gigabit Ethernet (1000 Mbit/s), compatible with Fast Ethernet (100 Mbit/s)"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Data interface type",
+          "value": "RJ45 connector"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Control interface",
+          "value": "Not support"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Digital I/O",
+          "value": "8-pin M8 A-Code aviation connector provides power and I/O, including opto-isolated input × 1 (Line 0), opto-isolated output × 1 (Line 1), bi-directional non-isolated I/O × 1 (Line 2)."
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Power supply",
+          "value": "9 VDC to 24 VDC, supports PoE"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Power consumption",
+          "value": "Typ. 1.5 W @ 12 VDC"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Lens mount",
+          "value": "C-mount"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Dimension",
+          "value": "29 mm × 29 mm × 42 mm (1.1\" × 1.1\" × 1.7\")"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Weight",
+          "value": "Approx. 116 g (0.3 lb.)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Ingress protection",
+          "value": "IP40 (under proper lens installation and wiring)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Temperature",
+          "value": "Working temperature: –30 °C to 60 °C (–22 °F to 140 °F)\nStorage temperature: –30 °C to 80 °C (–22 °F to 176 °F)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Humidity",
+          "value": "20% RH to 95% RH (no condensation)"
+        },
+        {
+          "group": "General",
+          "name": "Client software",
+          "value": "MVS or third-party software meeting with GigE Vision Protocol"
+        },
+        {
+          "group": "General",
+          "name": "Operating system",
+          "value": "32/64-bit Windows 7/10, 64-bit Windows 11, Linux"
+        },
+        {
+          "group": "General",
+          "name": "Compatibility",
+          "value": "GigE Vision V2.0, GenICam"
+        },
+        {
+          "group": "General",
+          "name": "Certification",
+          "value": "CE, RoHS, KC"
+        }
       ]
     },
     {
@@ -1686,6 +5527,173 @@ window.BITMAP_CATALOG = {
           "label": "User Manual (PDF)",
           "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:704373125&appId=OR:wt.content.ApplicationData:704373142"
         }
+      ],
+      "specs": [
+        {
+          "group": "Model",
+          "name": "Type",
+          "value": "3.2MP Area Scan Camera, 3rd Gen., GigE, Color, BASE"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor type",
+          "value": "CMOS, global shutter"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor model",
+          "value": "Stacked BSI"
+        },
+        {
+          "group": "Performance",
+          "name": "Pixel size",
+          "value": "3.45 μm × 3.45 μm"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor size",
+          "value": "1/1.8\""
+        },
+        {
+          "group": "Performance",
+          "name": "Resolution",
+          "value": "2048 × 1536"
+        },
+        {
+          "group": "Performance",
+          "name": "Max. frame rate",
+          "value": "39 fps @ 2048 × 1536 Bayer GR 8"
+        },
+        {
+          "group": "Performance",
+          "name": "Dynamic range",
+          "value": "73.9 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "SNR",
+          "value": "42.4 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "Gain",
+          "value": "High full well capacity: 0 dB to 12.8 dB\nHigh sensitivity: 0 dB to 24 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "Exposure time",
+          "value": "High full well capacity: 30 μs to 10 sec\nHigh sensitivity: 5 μs to 10 sec"
+        },
+        {
+          "group": "Performance",
+          "name": "Exposure mode",
+          "value": "Off/Once/Continuous exposure mode, supports Trigger Width and Trigger Controlled"
+        },
+        {
+          "group": "Performance",
+          "name": "Pixel format",
+          "value": "Mono 8,\nBayer GR 8/10/10Packed/12/12Packed, YUV422Packed, YUV422_YUYV_Packed,\nRGB 8, BGR 8"
+        },
+        {
+          "group": "Performance",
+          "name": "Mono/color",
+          "value": "Color"
+        },
+        {
+          "group": "Performance",
+          "name": "Binning",
+          "value": "Supports 1 × 1, 2 × 2, 4 × 4"
+        },
+        {
+          "group": "Performance",
+          "name": "Decimation",
+          "value": "Supports 1 × 1, 2 × 2, 4 × 4"
+        },
+        {
+          "group": "Performance",
+          "name": "Reverse image",
+          "value": "Supports horizontal and vertical reverse image output"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Data interface",
+          "value": "Gigabit Ethernet (1000 Mbit/s), compatible with Fast Ethernet (100 Mbit/s)"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Data interface type",
+          "value": "RJ45 connector"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Control interface",
+          "value": "Not support"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Digital I/O",
+          "value": "8-pin M8 A-Code aviation connector provides power and I/O, including opto-isolated input × 1 (Line 0), opto-isolated output × 1 (Line 1), bi-directional non-isolated I/O × 1 (Line 2)."
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Power supply",
+          "value": "9 VDC to 24 VDC, supports PoE"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Power consumption",
+          "value": "Typ. 1.5 W @ 12 VDC"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Lens mount",
+          "value": "C-mount"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Dimension",
+          "value": "29 mm × 29 mm × 42 mm (1.1\" × 1.1\" × 1.7\")"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Weight",
+          "value": "Approx. 116 g (0.3 lb.)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Ingress protection",
+          "value": "IP40 (under proper lens installation and wiring)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Temperature",
+          "value": "Working temperature: –30 °C to 60 °C (–22 °F to 140 °F)\nStorage temperature: –30 °C to 80 °C (–22 °F to 176 °F)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Humidity",
+          "value": "20% RH to 95% RH (no condensation)"
+        },
+        {
+          "group": "General",
+          "name": "Client software",
+          "value": "MVS or third-party software meeting with GigE Vision Protocol"
+        },
+        {
+          "group": "General",
+          "name": "Operating system",
+          "value": "32/64-bit Windows 7/10, 64-bit Windows 11, Linux"
+        },
+        {
+          "group": "General",
+          "name": "Compatibility",
+          "value": "GigE Vision V2.0, GenICam"
+        },
+        {
+          "group": "General",
+          "name": "Certification",
+          "value": "CE, RoHS, KC"
+        }
       ]
     },
     {
@@ -1733,6 +5741,173 @@ window.BITMAP_CATALOG = {
           "label": "User Manual (PDF)",
           "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:704373436&appId=OR:wt.content.ApplicationData:704373450"
         }
+      ],
+      "specs": [
+        {
+          "group": "Model",
+          "name": "Type",
+          "value": "3.2MP Area Scan Camera, 3rd Gen., USB3.0, Mono, BASE"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor type",
+          "value": "CMOS, global shutter"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor model",
+          "value": "Stacked BSI"
+        },
+        {
+          "group": "Performance",
+          "name": "Pixel size",
+          "value": "3.45 μm × 3.45 μm"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor size",
+          "value": "1/1.8\""
+        },
+        {
+          "group": "Performance",
+          "name": "Resolution",
+          "value": "2048 × 1536"
+        },
+        {
+          "group": "Performance",
+          "name": "Max. frame rate",
+          "value": "104.8 fps @ 2048 × 1536 Mono 8"
+        },
+        {
+          "group": "Performance",
+          "name": "Dynamic range",
+          "value": "74.4 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "SNR",
+          "value": "42.4 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "Gain",
+          "value": "High full well capacity: 0 dB to 12.8 dB\nHigh sensitivity: 0 dB to 24 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "Exposure time",
+          "value": "High full well capacity: 30 μs to 10 sec\nHigh sensitivity: 5 μs to 10 sec"
+        },
+        {
+          "group": "Performance",
+          "name": "Exposure mode",
+          "value": "Off/Once/Continuous exposure mode, supports Trigger Width and Trigger Controlled"
+        },
+        {
+          "group": "Performance",
+          "name": "Mono/color",
+          "value": "Mono"
+        },
+        {
+          "group": "Performance",
+          "name": "Pixel format",
+          "value": "Mono 8/10/10Packed/12/12Packed"
+        },
+        {
+          "group": "Performance",
+          "name": "Binning",
+          "value": "Supports 1 × 1, 2 × 2, 4 × 4"
+        },
+        {
+          "group": "Performance",
+          "name": "Decimation",
+          "value": "Supports 1 × 1, 2 × 2, 4 × 4"
+        },
+        {
+          "group": "Performance",
+          "name": "Reverse image",
+          "value": "Supports horizontal and vertical reverse image output"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Data interface",
+          "value": "USB 3.0, compatible with USB 2.0"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Data interface type",
+          "value": "Type-C interface"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Control interface",
+          "value": "Not supported"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Digital I/O",
+          "value": "8-pin M8 A-Code aviation connector provides power and I/O, including opto-isolated input × 1 (Line 0), opto-isolated output × 1 (Line 1), bi-directional non-isolated I/O × 1 (Line 2)."
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Power supply",
+          "value": "9 VDC to 24 VDC, supports USB 3.0 power supply"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Power consumption",
+          "value": "Typ. 1.6 W @ 5 VDC (USB 3.0 provides power supply)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Lens mount",
+          "value": "C-mount"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Dimension",
+          "value": "29 mm × 29 mm × 30 mm (1.1\" × 1.1\" × 1.2\")"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Weight",
+          "value": "Approx. 72 g (0.2 lb.)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Ingress protection",
+          "value": "IP40 (under proper lens installation and wiring)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Temperature",
+          "value": "Working temperature: –30 °C to 60 °C (–22 °F to 140 °F)\nStorage temperature: –30 °C to 80 °C (–22 °F to 176 °F)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Humidity",
+          "value": "20% RH to 95% RH (no condensation)"
+        },
+        {
+          "group": "General",
+          "name": "Client software",
+          "value": "MVS or third-party software meeting with USB3 Vision Protocol"
+        },
+        {
+          "group": "General",
+          "name": "Operating system",
+          "value": "32/64-bit Windows 7/10, 64-bit Windows 11, Linux"
+        },
+        {
+          "group": "General",
+          "name": "Compatibility",
+          "value": "USB3 Vision, GenICam"
+        },
+        {
+          "group": "General",
+          "name": "Certification",
+          "value": "CE, RoHS, KC"
+        }
       ]
     },
     {
@@ -1779,6 +5954,173 @@ window.BITMAP_CATALOG = {
         {
           "label": "User Manual (PDF)",
           "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:704373436&appId=OR:wt.content.ApplicationData:704373450"
+        }
+      ],
+      "specs": [
+        {
+          "group": "Model",
+          "name": "Type",
+          "value": "3.2MP Area Scan Camera, 3rd Gen., USB3.0, Color, BASE"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor type",
+          "value": "CMOS, global shutter"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor model",
+          "value": "Stacked BSI"
+        },
+        {
+          "group": "Performance",
+          "name": "Pixel size",
+          "value": "3.45 μm × 3.45 μm"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor size",
+          "value": "1/1.8\""
+        },
+        {
+          "group": "Performance",
+          "name": "Resolution",
+          "value": "2048 × 1536"
+        },
+        {
+          "group": "Performance",
+          "name": "Max. frame rate",
+          "value": "104.8 fps @ 2048 × 1536 Bayer GR 8"
+        },
+        {
+          "group": "Performance",
+          "name": "Dynamic range",
+          "value": "74.4 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "SNR",
+          "value": "42.4 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "Gain",
+          "value": "High full well capacity: 0 dB to 12.8 dB\nHigh sensitivity: 0 dB to 24 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "Exposure time",
+          "value": "High full well capacity: 30 μs to 10 sec\nHigh sensitivity: 5 μs to 10 sec"
+        },
+        {
+          "group": "Performance",
+          "name": "Exposure mode",
+          "value": "Off/Once/Continuous exposure mode, supports Trigger Width and Trigger Controlled"
+        },
+        {
+          "group": "Performance",
+          "name": "Mono/color",
+          "value": "Color"
+        },
+        {
+          "group": "Performance",
+          "name": "Pixel format",
+          "value": "Mono 8,\nBayer GR 8/10/10Packed/12/12Packed, YUV422Packed, YUV422_YUYV_Packed,\nRGB 8, BGR 8"
+        },
+        {
+          "group": "Performance",
+          "name": "Binning",
+          "value": "Supports 1 × 1, 2 × 2, 4 × 4"
+        },
+        {
+          "group": "Performance",
+          "name": "Decimation",
+          "value": "Supports 1 × 1, 2 × 2, 4 × 4"
+        },
+        {
+          "group": "Performance",
+          "name": "Reverse image",
+          "value": "Supports horizontal and vertical reverse image output"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Data interface",
+          "value": "USB 3.0, compatible with USB 2.0"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Data interface type",
+          "value": "Type-C interface"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Control interface",
+          "value": "Not supported"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Digital I/O",
+          "value": "8-pin M8 A-Code aviation connector provides power and I/O, including opto-isolated input × 1 (Line 0), opto-isolated output × 1 (Line 1), bi-directional non-isolated I/O × 1 (Line 2)."
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Power supply",
+          "value": "9 VDC to 24 VDC, supports USB 3.0 power supply"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Power consumption",
+          "value": "Typ. 1.6 W @ 5 VDC (USB 3.0 provides power supply)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Lens mount",
+          "value": "C-mount"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Dimension",
+          "value": "29 mm × 29 mm × 30 mm (1.1\" × 1.1\" × 1.2\")"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Weight",
+          "value": "Approx. 72 g (0.2 lb.)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Ingress protection",
+          "value": "IP40 (under proper lens installation and wiring)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Temperature",
+          "value": "Working temperature: –30 °C to 60 °C (–22 °F to 140 °F)\nStorage temperature: –30 °C to 80 °C (–22 °F to 176 °F)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Humidity",
+          "value": "20% RH to 95% RH (no condensation)"
+        },
+        {
+          "group": "General",
+          "name": "Client software",
+          "value": "MVS or third-party software meeting with USB3 Vision Protocol"
+        },
+        {
+          "group": "General",
+          "name": "Operating system",
+          "value": "32/64-bit Windows 7/10, 64-bit Windows 11, Linux"
+        },
+        {
+          "group": "General",
+          "name": "Compatibility",
+          "value": "USB3 Vision, GenICam"
+        },
+        {
+          "group": "General",
+          "name": "Certification",
+          "value": "CE, RoHS, KC"
         }
       ]
     },
@@ -1835,6 +6177,173 @@ window.BITMAP_CATALOG = {
           "label": "User Manual (PDF)",
           "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:704373125&appId=OR:wt.content.ApplicationData:704373142"
         }
+      ],
+      "specs": [
+        {
+          "group": "Model",
+          "name": "Type",
+          "value": "3.2MP Area Scan Camera, 3rd Gen., GigE, Mono, PRO"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor type",
+          "value": "CMOS, global shutter"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor model",
+          "value": "Stacked BSI"
+        },
+        {
+          "group": "Performance",
+          "name": "Pixel size",
+          "value": "3.45 μm × 3.45 μm"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor size",
+          "value": "1/1.8\""
+        },
+        {
+          "group": "Performance",
+          "name": "Resolution",
+          "value": "2048 × 1536"
+        },
+        {
+          "group": "Performance",
+          "name": "Max. frame rate",
+          "value": "39 fps @ 2048 × 1536 Mono 8\n77.5 fps @ 2048 × 1536 Mono 8 (lossless compression mode enabled)"
+        },
+        {
+          "group": "Performance",
+          "name": "Dynamic range",
+          "value": "73.9 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "SNR",
+          "value": "42.4 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "Gain",
+          "value": "High full well capacity: 0 dB to 12.8 dB\nHigh sensitivity: 0 dB to 24 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "Exposure time",
+          "value": "High full well capacity: 30 μs to 10 sec\nHigh sensitivity: 5 μs to 10 sec"
+        },
+        {
+          "group": "Performance",
+          "name": "Exposure mode",
+          "value": "Off/Once/Continuous exposure mode, supports Trigger Width and Trigger Controlled"
+        },
+        {
+          "group": "Performance",
+          "name": "Pixel format",
+          "value": "Mono 8/10/10Packed/12/12Packed"
+        },
+        {
+          "group": "Performance",
+          "name": "Mono/color",
+          "value": "Mono"
+        },
+        {
+          "group": "Performance",
+          "name": "Binning",
+          "value": "Supports 1 × 1, 2 × 2, 4 × 4"
+        },
+        {
+          "group": "Performance",
+          "name": "Decimation",
+          "value": "Supports 1 × 1, 2 × 2, 4 × 4"
+        },
+        {
+          "group": "Performance",
+          "name": "Reverse image",
+          "value": "Supports horizontal and vertical reverse image output"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Data interface",
+          "value": "Gigabit Ethernet (1000 Mbit/s), compatible with Fast Ethernet (100 Mbit/s)"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Data interface type",
+          "value": "8-pin M12 X-Code waterproof aviation connector"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Control interface",
+          "value": "Not support"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Digital I/O",
+          "value": "8-pin M8 A-Code aviation connector provides power and I/O, including opto-isolated input × 1 (Line 0), opto-isolated output × 1 (Line 1), bi-directional non-isolated I/O × 1 (Line 2)."
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Power supply",
+          "value": "9 VDC to 24 VDC, supports PoE"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Power consumption",
+          "value": "Typ. 1.5 W @ 12 VDC (fast heat balance not enabled)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Lens mount",
+          "value": "C-mount"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Dimension",
+          "value": "29 mm × 29 mm × 42 mm (1.1\" × 1.1\" × 1.7\")"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Weight",
+          "value": "Approx. 124 g (0.3 lb.)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Ingress protection",
+          "value": "IP67 (under proper lens and lens cap installation and wiring)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Temperature",
+          "value": "Working temperature: –30 °C to 60 °C (–22 °F to 140 °F)\nStorage temperature: –30 °C to 80 °C (–22 °F to 176 °F)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Humidity",
+          "value": "20% RH to 95% RH (no condensation)"
+        },
+        {
+          "group": "General",
+          "name": "Client software",
+          "value": "MVS or third-party software meeting with GigE Vision Protocol"
+        },
+        {
+          "group": "General",
+          "name": "Operating system",
+          "value": "32/64-bit Windows 7/10, 64-bit Windows 11, Linux"
+        },
+        {
+          "group": "General",
+          "name": "Compatibility",
+          "value": "GigE Vision V2.0, GenICam"
+        },
+        {
+          "group": "General",
+          "name": "Certification",
+          "value": "CE, RoHS, KC"
+        }
       ]
     },
     {
@@ -1890,6 +6399,173 @@ window.BITMAP_CATALOG = {
           "label": "User Manual (PDF)",
           "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:704373125&appId=OR:wt.content.ApplicationData:704373142"
         }
+      ],
+      "specs": [
+        {
+          "group": "Model",
+          "name": "Type",
+          "value": "3.2MP Area Scan Camera, 3rd Gen., GigE, Color, PRO"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor type",
+          "value": "CMOS, global shutter"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor model",
+          "value": "Stacked BSI"
+        },
+        {
+          "group": "Performance",
+          "name": "Pixel size",
+          "value": "3.45 μm × 3.45 μm"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor size",
+          "value": "1/1.8\""
+        },
+        {
+          "group": "Performance",
+          "name": "Resolution",
+          "value": "2048 × 1536"
+        },
+        {
+          "group": "Performance",
+          "name": "Max. frame rate",
+          "value": "39 fps @ 2048 × 1536 Bayer GR 8\n77.5 fps @ 2048 × 1536 Bayer GR 8 (lossless compression mode enabled)"
+        },
+        {
+          "group": "Performance",
+          "name": "Dynamic range",
+          "value": "73.9 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "SNR",
+          "value": "42.4 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "Gain",
+          "value": "High full well capacity: 0 dB to 12.8 dB\nHigh sensitivity: 0 dB to 24 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "Exposure time",
+          "value": "High full well capacity: 30 μs to 10 sec\nHigh sensitivity: 5 μs to 10 sec"
+        },
+        {
+          "group": "Performance",
+          "name": "Exposure mode",
+          "value": "Off/Once/Continuous exposure mode, supports Trigger Width and Trigger Controlled"
+        },
+        {
+          "group": "Performance",
+          "name": "Pixel format",
+          "value": "Mono 8,\nBayer GR 8/10/10Packed/12/12Packed, YUV422Packed, YUV422_YUYV_Packed,\nRGB 8, BGR 8"
+        },
+        {
+          "group": "Performance",
+          "name": "Mono/color",
+          "value": "Color"
+        },
+        {
+          "group": "Performance",
+          "name": "Binning",
+          "value": "Supports 1 × 1, 2 × 2, 4 × 4"
+        },
+        {
+          "group": "Performance",
+          "name": "Decimation",
+          "value": "Supports 1 × 1, 2 × 2, 4 × 4"
+        },
+        {
+          "group": "Performance",
+          "name": "Reverse image",
+          "value": "Supports horizontal and vertical reverse image output"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Data interface",
+          "value": "Gigabit Ethernet (1000 Mbit/s), compatible with Fast Ethernet (100 Mbit/s)"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Data interface type",
+          "value": "8-pin M12 X-Code waterproof aviation connector"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Control interface",
+          "value": "Not support"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Digital I/O",
+          "value": "8-pin M8 A-Code aviation connector provides power and I/O, including opto-isolated input × 1 (Line 0), opto-isolated output × 1 (Line 1), bi-directional non-isolated I/O × 1 (Line 2)."
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Power supply",
+          "value": "9 VDC to 24 VDC, supports PoE"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Power consumption",
+          "value": "Typ. 1.6 W @ 12 VDC (fast heat balance not enabled)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Lens mount",
+          "value": "C-mount"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Dimension",
+          "value": "29 mm × 29 mm × 42 mm (1.1\" × 1.1\" × 1.7\")"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Weight",
+          "value": "Approx. 124 g (0.3 lb.)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Ingress protection",
+          "value": "IP67 (under proper lens and lens cap installation and wiring)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Temperature",
+          "value": "Working temperature: –30 °C to 60 °C (–22 °F to 140 °F)\nStorage temperature: –30 °C to 80 °C (–22 °F to 176 °F)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Humidity",
+          "value": "20% RH to 95% RH (no condensation)"
+        },
+        {
+          "group": "General",
+          "name": "Client software",
+          "value": "MVS or third-party software meeting with GigE Vision Protocol"
+        },
+        {
+          "group": "General",
+          "name": "Operating system",
+          "value": "32/64-bit Windows 7/10, 64-bit Windows 11, Linux"
+        },
+        {
+          "group": "General",
+          "name": "Compatibility",
+          "value": "GigE Vision V2.0, GenICam"
+        },
+        {
+          "group": "General",
+          "name": "Certification",
+          "value": "CE, RoHS, KC"
+        }
       ]
     },
     {
@@ -1937,6 +6613,173 @@ window.BITMAP_CATALOG = {
           "label": "User Manual (PDF)",
           "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:704373436&appId=OR:wt.content.ApplicationData:704373450"
         }
+      ],
+      "specs": [
+        {
+          "group": "Model",
+          "name": "Type",
+          "value": "3.2MP Area Scan Camera, 3rd Gen., USB3.0, Mono, PRO"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor type",
+          "value": "CMOS, global shutter"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor model",
+          "value": "Stacked BSI"
+        },
+        {
+          "group": "Performance",
+          "name": "Pixel size",
+          "value": "3.45 μm × 3.45 μm"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor size",
+          "value": "1/1.8\""
+        },
+        {
+          "group": "Performance",
+          "name": "Resolution",
+          "value": "2048 × 1536"
+        },
+        {
+          "group": "Performance",
+          "name": "Max. frame rate",
+          "value": "104.8 fps @ 2048 × 1536 Mono 8"
+        },
+        {
+          "group": "Performance",
+          "name": "Dynamic range",
+          "value": "74.4 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "SNR",
+          "value": "42.4 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "Gain",
+          "value": "High full well capacity: 0 dB to 12.8 dB\nHigh sensitivity: 0 dB to 24 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "Exposure time",
+          "value": "High full well capacity: 30 μs to 10 sec\nHigh sensitivity: 5 μs to 10 sec"
+        },
+        {
+          "group": "Performance",
+          "name": "Exposure mode",
+          "value": "Off/Once/Continuous exposure mode, supports Trigger Width and Trigger Controlled"
+        },
+        {
+          "group": "Performance",
+          "name": "Mono/color",
+          "value": "Mono"
+        },
+        {
+          "group": "Performance",
+          "name": "Pixel format",
+          "value": "Mono 8/10/10Packed/12/12Packed"
+        },
+        {
+          "group": "Performance",
+          "name": "Binning",
+          "value": "Supports 1 × 1, 2 × 2, 4 × 4"
+        },
+        {
+          "group": "Performance",
+          "name": "Decimation",
+          "value": "Supports 1 × 1, 2 × 2, 4 × 4"
+        },
+        {
+          "group": "Performance",
+          "name": "Reverse image",
+          "value": "Supports horizontal and vertical reverse image output"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Data interface",
+          "value": "USB 3.0, compatible with USB 2.0"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Data interface type",
+          "value": "Type-C interface"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Control interface",
+          "value": "Not supported"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Digital I/O",
+          "value": "8-pin M8 A-Code aviation connector provides power and I/O, including opto-isolated input × 1 (Line 0), opto-isolated output × 1 (Line 1), bi-directional non-isolated I/O × 1 (Line 2)."
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Power supply",
+          "value": "9 VDC to 24 VDC, supports USB 3.0 power supply"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Power consumption",
+          "value": "Typ. 1.6 W @ 5 VDC (USB 3.0 provides power supply and fast heat balance not enabled)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Lens mount",
+          "value": "C-mount"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Dimension",
+          "value": "29 mm × 29 mm × 30 mm (1.1\" × 1.1\" × 1.2\")"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Weight",
+          "value": "Approx. 70 g (0.2 lb.)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Ingress protection",
+          "value": "IP67 (under proper lens and lens cap installation and wiring)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Temperature",
+          "value": "Working temperature: –30 °C to 60 °C (–22 °F to 140 °F)\nStorage temperature: –30 °C to 80 °C (–22 °F to 176 °F)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Humidity",
+          "value": "20% RH to 95% RH (no condensation)"
+        },
+        {
+          "group": "General",
+          "name": "Client software",
+          "value": "MVS or third-party software meeting with USB3 Vision Protocol"
+        },
+        {
+          "group": "General",
+          "name": "Operating system",
+          "value": "32/64-bit Windows 7/10, 64-bit Windows 11, Linux"
+        },
+        {
+          "group": "General",
+          "name": "Compatibility",
+          "value": "USB3 Vision, GenICam"
+        },
+        {
+          "group": "General",
+          "name": "Certification",
+          "value": "CE, RoHS, KC"
+        }
       ]
     },
     {
@@ -1983,6 +6826,173 @@ window.BITMAP_CATALOG = {
         {
           "label": "User Manual (PDF)",
           "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:704373436&appId=OR:wt.content.ApplicationData:704373450"
+        }
+      ],
+      "specs": [
+        {
+          "group": "Model",
+          "name": "Type",
+          "value": "3.2MP Area Scan Camera, 3rd Gen., USB3.0, Color, PRO"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor type",
+          "value": "CMOS, global shutter"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor model",
+          "value": "Stacked BSI"
+        },
+        {
+          "group": "Performance",
+          "name": "Pixel size",
+          "value": "3.45 μm × 3.45 μm"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor size",
+          "value": "1/1.8\""
+        },
+        {
+          "group": "Performance",
+          "name": "Resolution",
+          "value": "2048 × 1536"
+        },
+        {
+          "group": "Performance",
+          "name": "Max. frame rate",
+          "value": "104.8 fps @ 2048 × 1536 Bayer GR 8"
+        },
+        {
+          "group": "Performance",
+          "name": "Dynamic range",
+          "value": "74.4 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "SNR",
+          "value": "42.4 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "Gain",
+          "value": "High full well capacity: 0 dB to 12.8 dB\nHigh sensitivity: 0 dB to 24 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "Exposure time",
+          "value": "High full well capacity: 30 μs to 10 sec\nHigh sensitivity: 5 μs to 10 sec"
+        },
+        {
+          "group": "Performance",
+          "name": "Exposure mode",
+          "value": "Off/Once/Continuous exposure mode, supports Trigger Width and Trigger Controlled"
+        },
+        {
+          "group": "Performance",
+          "name": "Mono/color",
+          "value": "Color"
+        },
+        {
+          "group": "Performance",
+          "name": "Pixel format",
+          "value": "Mono 8,\nBayer GR 8/10/10Packed/12/12Packed, YUV422Packed, YUV422_YUYV_Packed,\nRGB 8, BGR 8"
+        },
+        {
+          "group": "Performance",
+          "name": "Binning",
+          "value": "Supports 1 × 1, 2 × 2, 4 × 4"
+        },
+        {
+          "group": "Performance",
+          "name": "Decimation",
+          "value": "Supports 1 × 1, 2 × 2, 4 × 4"
+        },
+        {
+          "group": "Performance",
+          "name": "Reverse image",
+          "value": "Supports horizontal and vertical reverse image output"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Data interface",
+          "value": "USB 3.0, compatible with USB 2.0"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Data interface type",
+          "value": "Type-C interface"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Control interface",
+          "value": "Not supported"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Digital I/O",
+          "value": "8-pin M8 A-Code aviation connector provides power and I/O, including opto-isolated input × 1 (Line 0), opto-isolated output × 1 (Line 1), bi-directional non-isolated I/O × 1 (Line 2)."
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Power supply",
+          "value": "9 VDC to 24 VDC, supports USB 3.0 power supply"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Power consumption",
+          "value": "Typ. 1.6 W @ 5 VDC (USB 3.0 provides power supply and fast heat balance not enabled)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Lens mount",
+          "value": "C-mount"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Dimension",
+          "value": "29 mm × 29 mm × 30 mm (1.1\" × 1.1\" × 1.2\")"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Weight",
+          "value": "Approx. 70 g (0.2 lb.)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Ingress protection",
+          "value": "IP67 (under proper lens and lens cap installation and wiring)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Temperature",
+          "value": "Working temperature: –30 °C to 60 °C (–22 °F to 140 °F)\nStorage temperature: –30 °C to 80 °C (–22 °F to 176 °F)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Humidity",
+          "value": "20% RH to 95% RH (no condensation)"
+        },
+        {
+          "group": "General",
+          "name": "Client software",
+          "value": "MVS or third-party software meeting with USB3 Vision Protocol"
+        },
+        {
+          "group": "General",
+          "name": "Operating system",
+          "value": "32/64-bit Windows 7/10, 64-bit Windows 11, Linux"
+        },
+        {
+          "group": "General",
+          "name": "Compatibility",
+          "value": "USB3 Vision, GenICam"
+        },
+        {
+          "group": "General",
+          "name": "Certification",
+          "value": "CE, RoHS, KC"
         }
       ]
     },
@@ -2039,6 +7049,173 @@ window.BITMAP_CATALOG = {
           "label": "User Manual (PDF)",
           "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:704373125&appId=OR:wt.content.ApplicationData:704373142"
         }
+      ],
+      "specs": [
+        {
+          "group": "Model",
+          "name": "Type",
+          "value": "3.2MP Area Scan Camera, 3rd Gen., GigE, Mono, MAX"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor type",
+          "value": "CMOS, global shutter"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor model",
+          "value": "Stacked BSI"
+        },
+        {
+          "group": "Performance",
+          "name": "Pixel size",
+          "value": "3.45 μm × 3.45 μm"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor size",
+          "value": "1/1.8\""
+        },
+        {
+          "group": "Performance",
+          "name": "Resolution",
+          "value": "2048 × 1536"
+        },
+        {
+          "group": "Performance",
+          "name": "Max. frame rate",
+          "value": "39 fps @ 2048 × 1536 Mono 8\n77.5 fps @ 2048 × 1536 Mono 8 (lossless compression mode enabled)"
+        },
+        {
+          "group": "Performance",
+          "name": "Dynamic range",
+          "value": "73.9 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "SNR",
+          "value": "42.4 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "Gain",
+          "value": "High full well capacity: 0 dB to 12.8 dB\nHigh sensitivity: 0 dB to 24 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "Exposure time",
+          "value": "High full well capacity: 30 μs to 10 sec\nHigh sensitivity: 5 μs to 10 sec"
+        },
+        {
+          "group": "Performance",
+          "name": "Exposure mode",
+          "value": "Off/Once/Continuous exposure mode, supports Trigger Width and Trigger Controlled"
+        },
+        {
+          "group": "Performance",
+          "name": "Pixel format",
+          "value": "Mono 8/10/10Packed/12/12Packed"
+        },
+        {
+          "group": "Performance",
+          "name": "Mono/color",
+          "value": "Mono"
+        },
+        {
+          "group": "Performance",
+          "name": "Binning",
+          "value": "Supports 1 × 1, 2 × 2, 4 × 4"
+        },
+        {
+          "group": "Performance",
+          "name": "Decimation",
+          "value": "Supports 1 × 1, 2 × 2, 4 × 4"
+        },
+        {
+          "group": "Performance",
+          "name": "Reverse image",
+          "value": "Supports horizontal and vertical reverse image output"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Data interface",
+          "value": "Gigabit Ethernet (1000 Mbit/s), compatible with Fast Ethernet (100 Mbit/s)"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Data interface type",
+          "value": "8-pin M12 X-Code waterproof aviation connector"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Control interface",
+          "value": "8-pin M12 A-Code waterproof aviation connector"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Digital I/O",
+          "value": "8-pin M8 A-Code aviation connector provides power and I/O, including opto-isolated input × 1 (Line 0), opto-isolated output × 1 (Line 1), bi-directional non-isolated I/O × 1 (Line 2)."
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Power supply",
+          "value": "9 VDC to 24 VDC, supports PoE"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Power consumption",
+          "value": "Typ. 1.6 W @ 24 VDC (fast heat balance not enabled and external device not be controlled)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Lens mount",
+          "value": "C-mount"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Dimension",
+          "value": "42 mm × 42 mm × 43 mm (1.7\" × 1.7\" × 1.7\")"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Weight",
+          "value": "Approx. 120 g (0.3 lb.)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Ingress protection",
+          "value": "IP67 (under proper lens and lens cap installation and wiring)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Temperature",
+          "value": "Working temperature: –30 °C to 60 °C (–22 °F to 140 °F)\nStorage temperature: –30 °C to 80 °C (–22 °F to 176 °F)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Humidity",
+          "value": "20% RH to 95% RH (no condensation)"
+        },
+        {
+          "group": "General",
+          "name": "Client software",
+          "value": "MVS or third-party software meeting with GigE Vision Protocol"
+        },
+        {
+          "group": "General",
+          "name": "Operating system",
+          "value": "32/64-bit Windows 7/10, 64-bit Windows 11, Linux"
+        },
+        {
+          "group": "General",
+          "name": "Compatibility",
+          "value": "GigE Vision V2.0, GenICam"
+        },
+        {
+          "group": "General",
+          "name": "Certification",
+          "value": "CE, RoHS, KC"
+        }
       ]
     },
     {
@@ -2093,6 +7270,173 @@ window.BITMAP_CATALOG = {
         {
           "label": "User Manual (PDF)",
           "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:704373125&appId=OR:wt.content.ApplicationData:704373142"
+        }
+      ],
+      "specs": [
+        {
+          "group": "Model",
+          "name": "Type",
+          "value": "3.2MP Area Scan Camera, 3rd Gen., GigE, Color, MAX"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor type",
+          "value": "CMOS, global shutter"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor model",
+          "value": "Stacked BSI"
+        },
+        {
+          "group": "Performance",
+          "name": "Pixel size",
+          "value": "3.45 μm × 3.45 μm"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor size",
+          "value": "1/1.8\""
+        },
+        {
+          "group": "Performance",
+          "name": "Resolution",
+          "value": "2048 × 1536"
+        },
+        {
+          "group": "Performance",
+          "name": "Max. frame rate",
+          "value": "39 fps @ 2048 × 1536 Bayer GR 8\n77.5 fps @ 2048 × 1536 Bayer GR 8 (lossless compression mode enabled)"
+        },
+        {
+          "group": "Performance",
+          "name": "Dynamic range",
+          "value": "73.9 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "SNR",
+          "value": "42.4 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "Gain",
+          "value": "High full well capacity: 0 dB to 12.8 dB\nHigh sensitivity: 0 dB to 24 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "Exposure time",
+          "value": "High full well capacity: 30 μs to 10 sec\nHigh sensitivity: 5 μs to 10 sec"
+        },
+        {
+          "group": "Performance",
+          "name": "Exposure mode",
+          "value": "Off/Once/Continuous exposure mode, supports Trigger Width and Trigger Controlled"
+        },
+        {
+          "group": "Performance",
+          "name": "Pixel format",
+          "value": "Mono 8,\nBayer GR 8/10/10Packed/12/12Packed, YUV422Packed, YUV422_YUYV_Packed,\nRGB 8, BGR 8"
+        },
+        {
+          "group": "Performance",
+          "name": "Mono/color",
+          "value": "Color"
+        },
+        {
+          "group": "Performance",
+          "name": "Binning",
+          "value": "Supports 1 × 1, 2 × 2, 4 × 4"
+        },
+        {
+          "group": "Performance",
+          "name": "Decimation",
+          "value": "Supports 1 × 1, 2 × 2, 4 × 4"
+        },
+        {
+          "group": "Performance",
+          "name": "Reverse image",
+          "value": "Supports horizontal and vertical reverse image output"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Data interface",
+          "value": "Gigabit Ethernet (1000 Mbit/s), compatible with Fast Ethernet (100 Mbit/s)"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Data interface type",
+          "value": "8-pin M12 X-Code waterproof aviation connector"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Control interface",
+          "value": "8-pin M12 A-Code waterproof aviation connector"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Digital I/O",
+          "value": "8-pin M8 A-Code aviation connector provides power and I/O, including opto-isolated input × 1 (Line 0), opto-isolated output × 1 (Line 1), bi-directional non-isolated I/O × 1 (Line 2)."
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Power supply",
+          "value": "9 VDC to 24 VDC, supports PoE"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Power consumption",
+          "value": "Typ. 1.7 W @ 24 VDC (fast heat balance not enabled and external device not be controlled)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Lens mount",
+          "value": "C-mount"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Dimension",
+          "value": "42 mm × 42 mm × 43 mm (1.7\" × 1.7\" × 1.7\")"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Weight",
+          "value": "Approx. 120 g (0.3 lb.)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Ingress protection",
+          "value": "IP67 (under proper lens and lens cap installation and wiring)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Temperature",
+          "value": "Working temperature: –30 °C to 60 °C (–22 °F to 140 °F)\nStorage temperature: –30 °C to 80 °C (–22 °F to 176 °F)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Humidity",
+          "value": "20% RH to 95% RH (no condensation)"
+        },
+        {
+          "group": "General",
+          "name": "Client software",
+          "value": "MVS or third-party software meeting with GigE Vision Protocol"
+        },
+        {
+          "group": "General",
+          "name": "Operating system",
+          "value": "32/64-bit Windows 7/10, 64-bit Windows 11, Linux"
+        },
+        {
+          "group": "General",
+          "name": "Compatibility",
+          "value": "GigE Vision V2.0, GenICam"
+        },
+        {
+          "group": "General",
+          "name": "Certification",
+          "value": "CE, RoHS, KC"
         }
       ]
     },
@@ -2149,6 +7493,173 @@ window.BITMAP_CATALOG = {
           "label": "Data Sheet (PDF)",
           "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:698588745&appId=OR:wt.content.ApplicationData:698588762"
         }
+      ],
+      "specs": [
+        {
+          "group": "Model",
+          "name": "Type",
+          "value": "3.2MP Area Scan Camera, 3rd Gen., GigE, mono, MAX, 16mm liquid lens, white lighting, with lens cover"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor type",
+          "value": "CMOS, global shutter"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor model",
+          "value": "Stacked BSI"
+        },
+        {
+          "group": "Performance",
+          "name": "Pixel size",
+          "value": "3.45 μm × 3.45 μm"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor size",
+          "value": "1/1.8\""
+        },
+        {
+          "group": "Performance",
+          "name": "Resolution",
+          "value": "2048 × 1536"
+        },
+        {
+          "group": "Performance",
+          "name": "Max. frame rate",
+          "value": "39 fps @ 2048 × 1536 Mono 8\n77.5 fps @ 2048 × 1536 Mono 8 (lossless compression mode enabled)"
+        },
+        {
+          "group": "Performance",
+          "name": "Dynamic range",
+          "value": "73.9 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "SNR",
+          "value": "42.4 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "Gain",
+          "value": "High full well capacity: 0 dB to 12.8 dB\nHigh sensitivity: 0 dB to 24 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "Exposure time",
+          "value": "High full well capacity: 30 μs to 10 sec\nHigh sensitivity: 5 μs to 10 sec"
+        },
+        {
+          "group": "Performance",
+          "name": "Exposure mode",
+          "value": "Off/Once/Continuous exposure mode, supports Trigger Width and Trigger Controlled"
+        },
+        {
+          "group": "Performance",
+          "name": "Pixel format",
+          "value": "Mono 8/10/10Packed/12/12Packed"
+        },
+        {
+          "group": "Performance",
+          "name": "Mono/color",
+          "value": "Mono"
+        },
+        {
+          "group": "Performance",
+          "name": "Binning",
+          "value": "Supports 1 × 1, 2 × 2, 4 × 4"
+        },
+        {
+          "group": "Performance",
+          "name": "Decimation",
+          "value": "Supports 1 × 1, 2 × 2, 4 × 4"
+        },
+        {
+          "group": "Performance",
+          "name": "Reverse image",
+          "value": "Supports horizontal and vertical reverse image output"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Data interface",
+          "value": "Gigabit Ethernet (1000 Mbit/s), compatible with Fast Ethernet (100 Mbit/s)"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Data interface type",
+          "value": "8-pin M12 X-Code waterproof aviation connector"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Control interface",
+          "value": "8-pin M12 A-Code waterproof aviation connector"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Digital I/O",
+          "value": "8-pin M8 A-Code aviation connector provides power and I/O, including opto-isolated input × 1 (Line 0), opto-isolated output × 1 (Line 1), bi-directional non-isolated I/O × 1 (Line 2)."
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Power supply",
+          "value": "9 VDC to 24 VDC, supports PoE"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Power consumption",
+          "value": "Typ. 1.6 W @ 24 VDC (fast heat balance not enabled and external device not be controlled)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Lens mount",
+          "value": "C-mount"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Dimension",
+          "value": "42 mm × 42 mm × 43 mm (1.7\" × 1.7\" × 1.7\")"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Weight",
+          "value": "Approx. 120 g (0.3 lb.)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Ingress protection",
+          "value": "IP67 (under proper lens and lens cap installation and wiring)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Temperature",
+          "value": "Working temperature: –30 °C to 60 °C (–22 °F to 140 °F)\nStorage temperature: –30 °C to 80 °C (–22 °F to 176 °F)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Humidity",
+          "value": "20% RH to 95% RH (no condensation)"
+        },
+        {
+          "group": "General",
+          "name": "Client software",
+          "value": "MVS or third-party software meeting with GigE Vision Protocol"
+        },
+        {
+          "group": "General",
+          "name": "Operating system",
+          "value": "32/64-bit Windows 7/10, 64-bit Windows 11, Linux"
+        },
+        {
+          "group": "General",
+          "name": "Compatibility",
+          "value": "GigE Vision V2.0, GenICam"
+        },
+        {
+          "group": "General",
+          "name": "Certification",
+          "value": "CE, RoHS, KC"
+        }
       ]
     },
     {
@@ -2204,6 +7715,173 @@ window.BITMAP_CATALOG = {
           "label": "User Manual (PDF)",
           "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:704373125&appId=OR:wt.content.ApplicationData:704373142"
         }
+      ],
+      "specs": [
+        {
+          "group": "Model",
+          "name": "Type",
+          "value": "3.2MP Area Scan Camera, 3rd Gen., GigE, color, MAX, 16mm liquid lens, white lighting, with lens cover"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor type",
+          "value": "CMOS, global shutter"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor model",
+          "value": "Stacked BSI"
+        },
+        {
+          "group": "Performance",
+          "name": "Pixel size",
+          "value": "3.45 μm × 3.45 μm"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor size",
+          "value": "1/1.8\""
+        },
+        {
+          "group": "Performance",
+          "name": "Resolution",
+          "value": "2048 × 1536"
+        },
+        {
+          "group": "Performance",
+          "name": "Max. frame rate",
+          "value": "39 fps @ 2048 × 1536 Bayer GR 8\n77.5 fps @ 2048 × 1536 Bayer GR 8 (lossless compression mode enabled)"
+        },
+        {
+          "group": "Performance",
+          "name": "Dynamic range",
+          "value": "73.9 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "SNR",
+          "value": "42.4 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "Gain",
+          "value": "High full well capacity: 0 dB to 12.8 dB\nHigh sensitivity: 0 dB to 24 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "Exposure time",
+          "value": "High full well capacity: 30 μs to 10 sec\nHigh sensitivity: 5 μs to 10 sec"
+        },
+        {
+          "group": "Performance",
+          "name": "Exposure mode",
+          "value": "Off/Once/Continuous exposure mode, supports Trigger Width and Trigger Controlled"
+        },
+        {
+          "group": "Performance",
+          "name": "Pixel format",
+          "value": "Mono 8,\nBayer GR 8/10/10Packed/12/12Packed, YUV422Packed, YUV422_YUYV_Packed,\nRGB 8, BGR 8"
+        },
+        {
+          "group": "Performance",
+          "name": "Mono/color",
+          "value": "Color"
+        },
+        {
+          "group": "Performance",
+          "name": "Binning",
+          "value": "Supports 1 × 1, 2 × 2, 4 × 4"
+        },
+        {
+          "group": "Performance",
+          "name": "Decimation",
+          "value": "Supports 1 × 1, 2 × 2, 4 × 4"
+        },
+        {
+          "group": "Performance",
+          "name": "Reverse image",
+          "value": "Supports horizontal and vertical reverse image output"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Data interface",
+          "value": "Gigabit Ethernet (1000 Mbit/s), compatible with Fast Ethernet (100 Mbit/s)"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Data interface type",
+          "value": "8-pin M12 X-Code waterproof aviation connector"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Control interface",
+          "value": "8-pin M12 A-Code waterproof aviation connector"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Digital I/O",
+          "value": "8-pin M8 A-Code aviation connector provides power and I/O, including opto-isolated input × 1 (Line 0), opto-isolated output × 1 (Line 1), bi-directional non-isolated I/O × 1 (Line 2)."
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Power supply",
+          "value": "9 VDC to 24 VDC, supports PoE"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Power consumption",
+          "value": "Typ. 1.7 W @ 24 VDC (fast heat balance not enabled and external device not be controlled)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Lens mount",
+          "value": "C-mount"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Dimension",
+          "value": "42 mm × 42 mm × 43 mm (1.7\" × 1.7\" × 1.7\")"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Weight",
+          "value": "Approx. 120 g (0.3 lb.)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Ingress protection",
+          "value": "IP67 (under proper lens and lens cap installation and wiring)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Temperature",
+          "value": "Working temperature: –30 °C to 60 °C (–22 °F to 140 °F)\nStorage temperature: –30 °C to 80 °C (–22 °F to 176 °F)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Humidity",
+          "value": "20% RH to 95% RH (no condensation)"
+        },
+        {
+          "group": "General",
+          "name": "Client software",
+          "value": "MVS or third-party software meeting with GigE Vision Protocol"
+        },
+        {
+          "group": "General",
+          "name": "Operating system",
+          "value": "32/64-bit Windows 7/10, 64-bit Windows 11, Linux"
+        },
+        {
+          "group": "General",
+          "name": "Compatibility",
+          "value": "GigE Vision V2.0, GenICam"
+        },
+        {
+          "group": "General",
+          "name": "Certification",
+          "value": "CE, RoHS, KC"
+        }
       ]
     },
     {
@@ -2251,6 +7929,173 @@ window.BITMAP_CATALOG = {
           "label": "User Manual (PDF)",
           "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:704373436&appId=OR:wt.content.ApplicationData:704373450"
         }
+      ],
+      "specs": [
+        {
+          "group": "Model",
+          "name": "Type",
+          "value": "3.2MP Area Scan Camera, 3rd Gen., USB3.0, Mono, MAX"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor type",
+          "value": "CMOS, global shutter"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor model",
+          "value": "Stacked BSI"
+        },
+        {
+          "group": "Performance",
+          "name": "Pixel size",
+          "value": "3.45 μm × 3.45 μm"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor size",
+          "value": "1/1.8\""
+        },
+        {
+          "group": "Performance",
+          "name": "Resolution",
+          "value": "2048 × 1536"
+        },
+        {
+          "group": "Performance",
+          "name": "Max. frame rate",
+          "value": "104.8 fps @ 2048 × 1536 Mono 8"
+        },
+        {
+          "group": "Performance",
+          "name": "Dynamic range",
+          "value": "74.4 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "SNR",
+          "value": "42.4 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "Gain",
+          "value": "High full well capacity: 0 dB to 12.8 dB\nHigh sensitivity: 0 dB to 24 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "Exposure time",
+          "value": "High full well capacity: 30 μs to 10 sec\nHigh sensitivity: 5 μs to 10 sec"
+        },
+        {
+          "group": "Performance",
+          "name": "Exposure mode",
+          "value": "Off/Once/Continuous exposure mode, supports Trigger Width and Trigger Controlled"
+        },
+        {
+          "group": "Performance",
+          "name": "Mono/color",
+          "value": "Mono"
+        },
+        {
+          "group": "Performance",
+          "name": "Pixel format",
+          "value": "Mono 8/10/10Packed/12/12Packed"
+        },
+        {
+          "group": "Performance",
+          "name": "Binning",
+          "value": "Supports 1 × 1, 2 × 2, 4 × 4"
+        },
+        {
+          "group": "Performance",
+          "name": "Decimation",
+          "value": "Supports 1 × 1, 2 × 2, 4 × 4"
+        },
+        {
+          "group": "Performance",
+          "name": "Reverse image",
+          "value": "Supports horizontal and vertical reverse image output"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Data interface",
+          "value": "USB 3.0, compatible with USB 2.0"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Data interface type",
+          "value": "Type-C interface"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Control interface",
+          "value": "8-pin M12 A-Code waterproof aviation connector"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Digital I/O",
+          "value": "8-pin M8 A-Code aviation connector provides power and I/O, including opto-isolated input × 1 (Line 0), opto-isolated output × 1 (Line 1), bi-directional non-isolated I/O × 1 (Line 2)."
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Power supply",
+          "value": "9 VDC to 24 VDC, supports USB 3.0 power supply"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Power consumption",
+          "value": "Typ. 1.6 W @ 5 VDC (USB 3.0 provides power supply, fast heat balance not enabled, and external device not be controlled)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Lens mount",
+          "value": "C-mount"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Dimension",
+          "value": "42 mm × 42 mm × 43 mm (1.7\" × 1.7\" × 1.7\")"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Weight",
+          "value": "Approx. 109 g (0.2 lb.)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Ingress protection",
+          "value": "IP67 (under proper lens and lens cap installation and wiring)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Temperature",
+          "value": "Working temperature: –30 °C to 60 °C (–22 °F to 140 °F)\nStorage temperature: –30 °C to 80 °C (–22 °F to 176 °F)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Humidity",
+          "value": "20% RH to 95% RH (no condensation)"
+        },
+        {
+          "group": "General",
+          "name": "Client software",
+          "value": "MVS or third-party software meeting with USB3 Vision Protocol"
+        },
+        {
+          "group": "General",
+          "name": "Operating system",
+          "value": "32/64-bit Windows 7/10, 64-bit Windows 11, Linux"
+        },
+        {
+          "group": "General",
+          "name": "Compatibility",
+          "value": "USB3 Vision, GenICam"
+        },
+        {
+          "group": "General",
+          "name": "Certification",
+          "value": "CE, RoHS, KC"
+        }
       ]
     },
     {
@@ -2297,6 +8142,173 @@ window.BITMAP_CATALOG = {
         {
           "label": "User Manual (PDF)",
           "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:704373436&appId=OR:wt.content.ApplicationData:704373450"
+        }
+      ],
+      "specs": [
+        {
+          "group": "Model",
+          "name": "Type",
+          "value": "3.2MP Area Scan Camera, 3rd Gen., USB3.0, Color, MAX"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor type",
+          "value": "CMOS, global shutter"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor model",
+          "value": "Stacked BSI"
+        },
+        {
+          "group": "Performance",
+          "name": "Pixel size",
+          "value": "3.45 μm × 3.45 μm"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor size",
+          "value": "1/1.8\""
+        },
+        {
+          "group": "Performance",
+          "name": "Resolution",
+          "value": "2048 × 1536"
+        },
+        {
+          "group": "Performance",
+          "name": "Max. frame rate",
+          "value": "104.8 fps @ 2048 × 1536 Bayer GR 8"
+        },
+        {
+          "group": "Performance",
+          "name": "Dynamic range",
+          "value": "74.4 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "SNR",
+          "value": "42.4 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "Gain",
+          "value": "High full well capacity: 0 dB to 12.8 dB\nHigh sensitivity: 0 dB to 24 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "Exposure time",
+          "value": "High full well capacity: 30 μs to 10 sec\nHigh sensitivity: 5 μs to 10 sec"
+        },
+        {
+          "group": "Performance",
+          "name": "Exposure mode",
+          "value": "Off/Once/Continuous exposure mode, supports Trigger Width and Trigger Controlled"
+        },
+        {
+          "group": "Performance",
+          "name": "Mono/color",
+          "value": "Color"
+        },
+        {
+          "group": "Performance",
+          "name": "Pixel format",
+          "value": "Mono 8,\nBayer GR 8/10/10Packed/12/12Packed, YUV422Packed, YUV422_YUYV_Packed,\nRGB 8, BGR 8"
+        },
+        {
+          "group": "Performance",
+          "name": "Binning",
+          "value": "Supports 1 × 1, 2 × 2, 4 × 4"
+        },
+        {
+          "group": "Performance",
+          "name": "Decimation",
+          "value": "Supports 1 × 1, 2 × 2, 4 × 4"
+        },
+        {
+          "group": "Performance",
+          "name": "Reverse image",
+          "value": "Supports horizontal and vertical reverse image output"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Data interface",
+          "value": "USB 3.0, compatible with USB 2.0"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Data interface type",
+          "value": "Type-C interface"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Control interface",
+          "value": "8-pin M12 A-Code waterproof aviation connector"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Digital I/O",
+          "value": "8-pin M8 A-Code aviation connector provides power and I/O, including opto-isolated input × 1 (Line 0), opto-isolated output × 1 (Line 1), bi-directional non-isolated I/O × 1 (Line 2)."
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Power supply",
+          "value": "9 VDC to 24 VDC, supports USB 3.0 power supply"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Power consumption",
+          "value": "Typ. 1.6 W @ 5 VDC (USB 3.0 provides power supply, fast heat balance not enabled, and external device not be controlled)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Lens mount",
+          "value": "C-mount"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Dimension",
+          "value": "42 mm × 42 mm × 43 mm (1.7\" × 1.7\" × 1.7\")"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Weight",
+          "value": "Approx. 109 g (0.2 lb.)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Ingress protection",
+          "value": "IP67 (under proper lens and lens cap installation and wiring)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Temperature",
+          "value": "Working temperature: –30 °C to 60 °C (–22 °F to 140 °F)\nStorage temperature: –30 °C to 80 °C (–22 °F to 176 °F)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Humidity",
+          "value": "20% RH to 95% RH (no condensation)"
+        },
+        {
+          "group": "General",
+          "name": "Client software",
+          "value": "MVS or third-party software meeting with USB3 Vision Protocol"
+        },
+        {
+          "group": "General",
+          "name": "Operating system",
+          "value": "32/64-bit Windows 7/10, 64-bit Windows 11, Linux"
+        },
+        {
+          "group": "General",
+          "name": "Compatibility",
+          "value": "USB3 Vision, GenICam"
+        },
+        {
+          "group": "General",
+          "name": "Certification",
+          "value": "CE, RoHS, KC"
         }
       ]
     },
@@ -2353,6 +8365,173 @@ window.BITMAP_CATALOG = {
           "label": "Drawing (ZIP)",
           "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:606414821&appId=OR:wt.content.ApplicationData:606414834"
         }
+      ],
+      "specs": [
+        {
+          "group": "Model",
+          "name": "Type",
+          "value": "5MP Area Scan Camera, 3rd Gen., GigE, Mono, BASE"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor type",
+          "value": "CMOS, global shutter"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor model",
+          "value": "Stacked BSI"
+        },
+        {
+          "group": "Performance",
+          "name": "Pixel size",
+          "value": "3.45 μm × 3.45 μm"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor size",
+          "value": "2/3\""
+        },
+        {
+          "group": "Performance",
+          "name": "Resolution",
+          "value": "2448 × 2048"
+        },
+        {
+          "group": "Performance",
+          "name": "Max. frame rate",
+          "value": "24.5 fps @ 2448 × 2048 Mono 8"
+        },
+        {
+          "group": "Performance",
+          "name": "Dynamic range",
+          "value": "73.9 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "SNR",
+          "value": "42.4 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "Gain",
+          "value": "High full well capacity: 0 dB to 12.8 dB\nHigh sensitivity: 0 dB to 24 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "Exposure time",
+          "value": "High full well capacity: 30 μs to 10 sec\nHigh sensitivity: 5 μs to 10 sec"
+        },
+        {
+          "group": "Performance",
+          "name": "Exposure mode",
+          "value": "Off/Once/Continuous exposure mode, supports Trigger Width and Trigger Controlled"
+        },
+        {
+          "group": "Performance",
+          "name": "Pixel format",
+          "value": "Mono 8/10/10Packed/12/12Packed"
+        },
+        {
+          "group": "Performance",
+          "name": "Mono/color",
+          "value": "Mono"
+        },
+        {
+          "group": "Performance",
+          "name": "Binning",
+          "value": "Supports 1 × 1, 2 × 2, 4 × 4"
+        },
+        {
+          "group": "Performance",
+          "name": "Decimation",
+          "value": "Supports 1 × 1, 2 × 2, 4 × 4"
+        },
+        {
+          "group": "Performance",
+          "name": "Reverse image",
+          "value": "Supports horizontal and vertical reverse image output"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Data interface",
+          "value": "Gigabit Ethernet (1000 Mbit/s), compatible with Fast Ethernet (100 Mbit/s)"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Data interface type",
+          "value": "RJ45 connector"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Control interface",
+          "value": "Not support"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Digital I/O",
+          "value": "8-pin M8 A-Code aviation connector provides power and I/O, including opto-isolated input × 1 (Line 0), opto-isolated output × 1 (Line 1), bi-directional non-isolated I/O × 1 (Line 2)."
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Power supply",
+          "value": "9 VDC to 24 VDC, supports PoE"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Power consumption",
+          "value": "Typ. 1.5 W @ 12 VDC"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Lens mount",
+          "value": "C-mount"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Dimension",
+          "value": "29 mm × 29 mm × 42 mm (1.1\" × 1.1\" × 1.7\")"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Weight",
+          "value": "Approx. 116 g (0.3 lb.)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Ingress protection",
+          "value": "IP40 (under proper lens installation and wiring)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Temperature",
+          "value": "Working temperature: –30 °C to 60 °C (–22 °F to 140 °F)\nStorage temperature: –30 °C to 80 °C (–22 °F to 176 °F)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Humidity",
+          "value": "20% RH to 95% RH (no condensation)"
+        },
+        {
+          "group": "General",
+          "name": "Client software",
+          "value": "MVS or third-party software meeting with GigE Vision Protocol"
+        },
+        {
+          "group": "General",
+          "name": "Operating system",
+          "value": "32/64-bit Windows 7/10, 64-bit Windows 11, Linux"
+        },
+        {
+          "group": "General",
+          "name": "Compatibility",
+          "value": "GigE Vision V2.0, GenICam"
+        },
+        {
+          "group": "General",
+          "name": "Certification",
+          "value": "CE, RoHS, KC"
+        }
       ]
     },
     {
@@ -2407,6 +8586,173 @@ window.BITMAP_CATALOG = {
         {
           "label": "Drawing (ZIP)",
           "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:606414821&appId=OR:wt.content.ApplicationData:606414834"
+        }
+      ],
+      "specs": [
+        {
+          "group": "Model",
+          "name": "Type",
+          "value": "5MP Area Scan Camera, 3rd Gen., GigE, Color, BASE"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor type",
+          "value": "CMOS, global shutter"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor model",
+          "value": "Stacked BSI"
+        },
+        {
+          "group": "Performance",
+          "name": "Pixel size",
+          "value": "3.45 μm × 3.45 μm"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor size",
+          "value": "2/3\""
+        },
+        {
+          "group": "Performance",
+          "name": "Resolution",
+          "value": "2448 × 2048"
+        },
+        {
+          "group": "Performance",
+          "name": "Max. frame rate",
+          "value": "24.5 fps @ 2448 × 2048 Bayer GR 8"
+        },
+        {
+          "group": "Performance",
+          "name": "Dynamic range",
+          "value": "73.9 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "SNR",
+          "value": "42.4 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "Gain",
+          "value": "High full well capacity: 0 dB to 12.8 dB\nHigh sensitivity: 0 dB to 24 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "Exposure time",
+          "value": "High full well capacity: 30 μs to 10 sec\nHigh sensitivity: 5 μs to 10 sec"
+        },
+        {
+          "group": "Performance",
+          "name": "Exposure mode",
+          "value": "Off/Once/Continuous exposure mode, supports Trigger Width and Trigger Controlled"
+        },
+        {
+          "group": "Performance",
+          "name": "Pixel format",
+          "value": "Mono 8,\nBayer GR 8/10/10Packed/12/12Packed, YUV422Packed, YUV422_YUYV_Packed,\nRGB 8, BGR 8"
+        },
+        {
+          "group": "Performance",
+          "name": "Mono/color",
+          "value": "Color"
+        },
+        {
+          "group": "Performance",
+          "name": "Binning",
+          "value": "Supports 1 × 1, 2 × 2, 4 × 4"
+        },
+        {
+          "group": "Performance",
+          "name": "Decimation",
+          "value": "Supports 1 × 1, 2 × 2, 4 × 4"
+        },
+        {
+          "group": "Performance",
+          "name": "Reverse image",
+          "value": "Supports horizontal and vertical reverse image output"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Data interface",
+          "value": "Gigabit Ethernet (1000 Mbit/s), compatible with Fast Ethernet (100 Mbit/s)"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Data interface type",
+          "value": "RJ45 connector"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Control interface",
+          "value": "Not support"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Digital I/O",
+          "value": "8-pin M8 A-Code aviation connector provides power and I/O, including opto-isolated input × 1 (Line 0), opto-isolated output × 1 (Line 1), bi-directional non-isolated I/O × 1 (Line 2)."
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Power supply",
+          "value": "9 VDC to 24 VDC, supports PoE"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Power consumption",
+          "value": "Typ. 1.5 W @ 12 VDC"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Lens mount",
+          "value": "C-mount"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Dimension",
+          "value": "29 mm × 29 mm × 42 mm (1.1\" × 1.1\" × 1.7\")"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Weight",
+          "value": "Approx. 116 g (0.3 lb.)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Ingress protection",
+          "value": "IP40 (under proper lens installation and wiring)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Temperature",
+          "value": "Working temperature: –30 °C to 60 °C (–22 °F to 140 °F)\nStorage temperature: –30 °C to 80 °C (–22 °F to 176 °F)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Humidity",
+          "value": "20% RH to 95% RH (no condensation)"
+        },
+        {
+          "group": "General",
+          "name": "Client software",
+          "value": "MVS or third-party software meeting with GigE Vision Protocol"
+        },
+        {
+          "group": "General",
+          "name": "Operating system",
+          "value": "32/64-bit Windows 7/10, 64-bit Windows 11, Linux"
+        },
+        {
+          "group": "General",
+          "name": "Compatibility",
+          "value": "GigE Vision V2.0, GenICam"
+        },
+        {
+          "group": "General",
+          "name": "Certification",
+          "value": "CE, RoHS, KC"
         }
       ]
     },
@@ -2463,6 +8809,173 @@ window.BITMAP_CATALOG = {
           "label": "Data Sheet (PDF)",
           "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:698587316&appId=OR:wt.content.ApplicationData:698587333"
         }
+      ],
+      "specs": [
+        {
+          "group": "Model",
+          "name": "Type",
+          "value": "5MP Area Scan Camera, 3rd Gen., USB3.0, Mono, BASE"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor type",
+          "value": "CMOS, global shutter"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor model",
+          "value": "Stacked BSI"
+        },
+        {
+          "group": "Performance",
+          "name": "Pixel size",
+          "value": "3.45 μm × 3.45 μm"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor size",
+          "value": "2/3\""
+        },
+        {
+          "group": "Performance",
+          "name": "Resolution",
+          "value": "2448 × 2048"
+        },
+        {
+          "group": "Performance",
+          "name": "Max. frame rate",
+          "value": "80 fps @ 2448 × 2048 Mono 8"
+        },
+        {
+          "group": "Performance",
+          "name": "Dynamic range",
+          "value": "74.4 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "SNR",
+          "value": "42.4 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "Gain",
+          "value": "High full well capacity: 0 dB to 12.8 dB\nHigh sensitivity: 0 dB to 24 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "Exposure time",
+          "value": "High full well capacity: 30 μs to 10 sec\nHigh sensitivity: 5 μs to 10 sec"
+        },
+        {
+          "group": "Performance",
+          "name": "Exposure mode",
+          "value": "Off/Once/Continuous exposure mode, supports Trigger Width and Trigger Controlled"
+        },
+        {
+          "group": "Performance",
+          "name": "Mono/color",
+          "value": "Mono"
+        },
+        {
+          "group": "Performance",
+          "name": "Pixel format",
+          "value": "Mono 8/10/10Packed/12/12Packed"
+        },
+        {
+          "group": "Performance",
+          "name": "Binning",
+          "value": "Supports 1 × 1, 2 × 2, 4 × 4"
+        },
+        {
+          "group": "Performance",
+          "name": "Decimation",
+          "value": "Supports 1 × 1, 2 × 2, 4 × 4"
+        },
+        {
+          "group": "Performance",
+          "name": "Reverse image",
+          "value": "Supports horizontal and vertical reverse image output"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Data interface",
+          "value": "USB 3.0, compatible with USB 2.0"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Data interface type",
+          "value": "Type-C interface"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Control interface",
+          "value": "Not supported"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Digital I/O",
+          "value": "8-pin M8 A-Code aviation connector provides power and I/O, including opto-isolated input × 1 (Line 0), opto-isolated output × 1 (Line 1), bi-directional non-isolated I/O × 1 (Line 2)."
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Power supply",
+          "value": "9 VDC to 24 VDC, supports USB 3.0 power supply"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Power consumption",
+          "value": "Typ. 1.6 W @ 5 VDC\n(USB 3.0 provides power supply)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Lens mount",
+          "value": "C-mount"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Dimension",
+          "value": "29 mm × 29 mm × 30 mm (1.1\" × 1.1\" × 1.2\")"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Weight",
+          "value": "Approx. 72 g (0.2 lb.)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Ingress protection",
+          "value": "IP40 (under proper lens installation and wiring)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Temperature",
+          "value": "Working temperature: –30 °C to 60 °C (–22 °F to 140 °F)\nStorage temperature: –30 °C to 80 °C (–22 °F to 176 °F)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Humidity",
+          "value": "20% RH to 95% RH (no condensation)"
+        },
+        {
+          "group": "General",
+          "name": "Client software",
+          "value": "MVS or third-party software meeting with USB3 Vision Protocol"
+        },
+        {
+          "group": "General",
+          "name": "Operating system",
+          "value": "32/64-bit Windows 7/10, 64-bit Windows 11, Linux"
+        },
+        {
+          "group": "General",
+          "name": "Compatibility",
+          "value": "USB3 Vision, GenICam"
+        },
+        {
+          "group": "General",
+          "name": "Certification",
+          "value": "CE, RoHS, KC"
+        }
       ]
     },
     {
@@ -2517,6 +9030,173 @@ window.BITMAP_CATALOG = {
         {
           "label": "User Manual (PDF)",
           "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:704373436&appId=OR:wt.content.ApplicationData:704373450"
+        }
+      ],
+      "specs": [
+        {
+          "group": "Model",
+          "name": "Type",
+          "value": "5MP Area Scan Camera, 3rd Gen., USB3.0, Color, BASE"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor type",
+          "value": "CMOS, global shutter"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor model",
+          "value": "Stacked BSI"
+        },
+        {
+          "group": "Performance",
+          "name": "Pixel size",
+          "value": "3.45 μm × 3.45 μm"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor size",
+          "value": "2/3\""
+        },
+        {
+          "group": "Performance",
+          "name": "Resolution",
+          "value": "2448 × 2048"
+        },
+        {
+          "group": "Performance",
+          "name": "Max. frame rate",
+          "value": "80 fps @ 2448 × 2048 Bayer GR 8"
+        },
+        {
+          "group": "Performance",
+          "name": "Dynamic range",
+          "value": "74.4 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "SNR",
+          "value": "42.4 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "Gain",
+          "value": "High full well capacity: 0 dB to 12.8 dB\nHigh sensitivity: 0 dB to 24 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "Exposure time",
+          "value": "High full well capacity: 30 μs to 10 sec\nHigh sensitivity: 5 μs to 10 sec"
+        },
+        {
+          "group": "Performance",
+          "name": "Exposure mode",
+          "value": "Off/Once/Continuous exposure mode, supports Trigger Width and Trigger Controlled"
+        },
+        {
+          "group": "Performance",
+          "name": "Mono/color",
+          "value": "Color"
+        },
+        {
+          "group": "Performance",
+          "name": "Pixel format",
+          "value": "Mono 8,\nBayer GR 8/10/10Packed/12/12Packed, YUV422Packed, YUV422_YUYV_Packed,\nRGB 8, BGR 8"
+        },
+        {
+          "group": "Performance",
+          "name": "Binning",
+          "value": "Supports 1 × 1, 2 × 2, 4 × 4"
+        },
+        {
+          "group": "Performance",
+          "name": "Decimation",
+          "value": "Supports 1 × 1, 2 × 2, 4 × 4"
+        },
+        {
+          "group": "Performance",
+          "name": "Reverse image",
+          "value": "Supports horizontal and vertical reverse image output"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Data interface",
+          "value": "USB 3.0, compatible with USB 2.0"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Data interface type",
+          "value": "Type-C interface"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Control interface",
+          "value": "Not supported"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Digital I/O",
+          "value": "8-pin M8 A-Code aviation connector provides power and I/O, including opto-isolated input × 1 (Line 0), opto-isolated output × 1 (Line 1), bi-directional non-isolated I/O × 1 (Line 2)."
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Power supply",
+          "value": "9 VDC to 24 VDC, supports USB 3.0 power supply"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Power consumption",
+          "value": "Typ. 1.7 W @ 5 VDC\n(USB 3.0 provides power supply)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Lens mount",
+          "value": "C-mount"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Dimension",
+          "value": "29 mm × 29 mm × 30 mm (1.1\" × 1.1\" × 1.2\")"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Weight",
+          "value": "Approx. 72 g (0.2 lb.)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Ingress protection",
+          "value": "IP40 (under proper lens installation and wiring)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Temperature",
+          "value": "Working temperature: –30 °C to 60 °C (–22 °F to 140 °F)\nStorage temperature: –30 °C to 80 °C (–22 °F to 176 °F)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Humidity",
+          "value": "20% RH to 95% RH (no condensation)"
+        },
+        {
+          "group": "General",
+          "name": "Client software",
+          "value": "MVS or third-party software meeting with USB3 Vision Protocol"
+        },
+        {
+          "group": "General",
+          "name": "Operating system",
+          "value": "32/64-bit Windows 7/10, 64-bit Windows 11, Linux"
+        },
+        {
+          "group": "General",
+          "name": "Compatibility",
+          "value": "USB3 Vision, GenICam"
+        },
+        {
+          "group": "General",
+          "name": "Certification",
+          "value": "CE, RoHS, KC"
         }
       ]
     },
@@ -2573,6 +9253,173 @@ window.BITMAP_CATALOG = {
           "label": "Drawing (ZIP)",
           "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:606414821&appId=OR:wt.content.ApplicationData:606414834"
         }
+      ],
+      "specs": [
+        {
+          "group": "Model",
+          "name": "Type",
+          "value": "5MP Area Scan Camera, 3rd Gen., GigE, Mono, PRO"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor type",
+          "value": "CMOS, global shutter"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor model",
+          "value": "Stacked BSI"
+        },
+        {
+          "group": "Performance",
+          "name": "Pixel size",
+          "value": "3.45 μm × 3.45 μm"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor size",
+          "value": "2/3\""
+        },
+        {
+          "group": "Performance",
+          "name": "Resolution",
+          "value": "2448 × 2048"
+        },
+        {
+          "group": "Performance",
+          "name": "Max. frame rate",
+          "value": "24.5 fps @ 2448 × 2048 Mono 8\n59.2 fps @ 2448 × 2048 Mono 8\n(lossless compression mode enabled)"
+        },
+        {
+          "group": "Performance",
+          "name": "Dynamic range",
+          "value": "73.9 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "SNR",
+          "value": "42.4 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "Gain",
+          "value": "High full well capacity: 0 dB to 12.8 dB\nHigh sensitivity: 0 dB to 24 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "Exposure time",
+          "value": "High full well capacity: 30 μs to 10 sec\nHigh sensitivity: 5 μs to 10 sec"
+        },
+        {
+          "group": "Performance",
+          "name": "Exposure mode",
+          "value": "Off/Once/Continuous exposure mode, supports Trigger Width and Trigger Controlled"
+        },
+        {
+          "group": "Performance",
+          "name": "Pixel format",
+          "value": "Mono 8/10/10Packed/12/12Packed"
+        },
+        {
+          "group": "Performance",
+          "name": "Mono/color",
+          "value": "Mono"
+        },
+        {
+          "group": "Performance",
+          "name": "Binning",
+          "value": "Supports 1 × 1, 2 × 2, 4 × 4"
+        },
+        {
+          "group": "Performance",
+          "name": "Decimation",
+          "value": "Supports 1 × 1, 2 × 2, 4 × 4"
+        },
+        {
+          "group": "Performance",
+          "name": "Reverse image",
+          "value": "Supports horizontal and vertical reverse image output"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Data interface",
+          "value": "Gigabit Ethernet (1000 Mbit/s), compatible with Fast Ethernet (100 Mbit/s)"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Data interface type",
+          "value": "8-pin M12 X-Code waterproof aviation connector"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Control interface",
+          "value": "Not support"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Digital I/O",
+          "value": "8-pin M8 A-Code aviation connector provides power and I/O, including opto-isolated input × 1 (Line 0), opto-isolated output × 1 (Line 1), bi-directional non-isolated I/O × 1 (Line 2)."
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Power supply",
+          "value": "9 VDC to 24 VDC, supports PoE"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Power consumption",
+          "value": "Typ. 1.5 W @ 12 VDC (fast heat balance not enabled)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Lens mount",
+          "value": "C-mount"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Dimension",
+          "value": "29 mm × 29 mm × 42 mm (1.1\" × 1.1\" × 1.7\")"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Weight",
+          "value": "Approx. 124 g (0.3 lb.)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Ingress protection",
+          "value": "IP67 (under proper lens and lens cap installation and wiring)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Temperature",
+          "value": "Working temperature: –30 °C to 60 °C (–22 °F to 140 °F)\nStorage temperature: –30 °C to 80 °C (–22 °F to 176 °F)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Humidity",
+          "value": "20% RH to 95% RH (no condensation)"
+        },
+        {
+          "group": "General",
+          "name": "Client software",
+          "value": "MVS or third-party software meeting with GigE Vision Protocol"
+        },
+        {
+          "group": "General",
+          "name": "Operating system",
+          "value": "32/64-bit Windows 7/10, 64-bit Windows 11, Linux"
+        },
+        {
+          "group": "General",
+          "name": "Compatibility",
+          "value": "GigE Vision V2.0, GenICam"
+        },
+        {
+          "group": "General",
+          "name": "Certification",
+          "value": "CE, RoHS, KC"
+        }
       ]
     },
     {
@@ -2627,6 +9474,173 @@ window.BITMAP_CATALOG = {
         {
           "label": "Drawing (ZIP)",
           "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:606414821&appId=OR:wt.content.ApplicationData:606414834"
+        }
+      ],
+      "specs": [
+        {
+          "group": "Model",
+          "name": "Type",
+          "value": "5MP Area Scan Camera, 3rd Gen., GigE, Color, PRO"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor type",
+          "value": "CMOS, global shutter"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor model",
+          "value": "Stacked BSI"
+        },
+        {
+          "group": "Performance",
+          "name": "Pixel size",
+          "value": "3.45 μm × 3.45 μm"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor size",
+          "value": "2/3\""
+        },
+        {
+          "group": "Performance",
+          "name": "Resolution",
+          "value": "2448 × 2048"
+        },
+        {
+          "group": "Performance",
+          "name": "Max. frame rate",
+          "value": "24.5 fps @ 2448 × 2048 Bayer GR 8\n59.2 fps @ 2448 × 2048 Bayer GR 8\n(lossless compression mode enabled)"
+        },
+        {
+          "group": "Performance",
+          "name": "Dynamic range",
+          "value": "73.9 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "SNR",
+          "value": "42.4 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "Gain",
+          "value": "High full well capacity: 0 dB to 12.8 dB\nHigh sensitivity: 0 dB to 24 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "Exposure time",
+          "value": "High full well capacity: 30 μs to 10 sec\nHigh sensitivity: 5 μs to 10 sec"
+        },
+        {
+          "group": "Performance",
+          "name": "Exposure mode",
+          "value": "Off/Once/Continuous exposure mode, supports Trigger Width and Trigger Controlled"
+        },
+        {
+          "group": "Performance",
+          "name": "Pixel format",
+          "value": "Mono 8,\nBayer GR 8/10/10Packed/12/12Packed, YUV422Packed, YUV422_YUYV_Packed,\nRGB 8, BGR 8"
+        },
+        {
+          "group": "Performance",
+          "name": "Mono/color",
+          "value": "Color"
+        },
+        {
+          "group": "Performance",
+          "name": "Binning",
+          "value": "Supports 1 × 1, 2 × 2, 4 × 4"
+        },
+        {
+          "group": "Performance",
+          "name": "Decimation",
+          "value": "Supports 1 × 1, 2 × 2, 4 × 4"
+        },
+        {
+          "group": "Performance",
+          "name": "Reverse image",
+          "value": "Supports horizontal and vertical reverse image output"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Data interface",
+          "value": "Gigabit Ethernet (1000 Mbit/s), compatible with Fast Ethernet (100 Mbit/s)"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Data interface type",
+          "value": "8-pin M12 X-Code waterproof aviation connector"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Control interface",
+          "value": "Not support"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Digital I/O",
+          "value": "8-pin M8 A-Code aviation connector provides power and I/O, including opto-isolated input × 1 (Line 0), opto-isolated output × 1 (Line 1), bi-directional non-isolated I/O × 1 (Line 2)."
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Power supply",
+          "value": "9 VDC to 24 VDC, supports PoE"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Power consumption",
+          "value": "Typ. 1.5 W @ 12 VDC (fast heat balance not enabled)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Lens mount",
+          "value": "C-mount"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Dimension",
+          "value": "29 mm × 29 mm × 42 mm (1.1\" × 1.1\" × 1.7\")"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Weight",
+          "value": "Approx. 124 g (0.3 lb.)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Ingress protection",
+          "value": "IP67 (under proper lens and lens cap installation and wiring)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Temperature",
+          "value": "Working temperature: –30 °C to 60 °C (–22 °F to 140 °F)\nStorage temperature: –30 °C to 80 °C (–22 °F to 176 °F)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Humidity",
+          "value": "20% RH to 95% RH (no condensation)"
+        },
+        {
+          "group": "General",
+          "name": "Client software",
+          "value": "MVS or third-party software meeting with GigE Vision Protocol"
+        },
+        {
+          "group": "General",
+          "name": "Operating system",
+          "value": "32/64-bit Windows 7/10, 64-bit Windows 11, Linux"
+        },
+        {
+          "group": "General",
+          "name": "Compatibility",
+          "value": "GigE Vision V2.0, GenICam"
+        },
+        {
+          "group": "General",
+          "name": "Certification",
+          "value": "CE, RoHS, KC"
         }
       ]
     },
@@ -2683,6 +9697,173 @@ window.BITMAP_CATALOG = {
           "label": "User Manual (PDF)",
           "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:704373436&appId=OR:wt.content.ApplicationData:704373450"
         }
+      ],
+      "specs": [
+        {
+          "group": "Model",
+          "name": "Type",
+          "value": "5MP Area Scan Camera, 3rd Gen., USB3.0, Color, PRO"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor type",
+          "value": "CMOS, global shutter"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor model",
+          "value": "Stacked BSI"
+        },
+        {
+          "group": "Performance",
+          "name": "Pixel size",
+          "value": "3.45 μm × 3.45 μm"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor size",
+          "value": "2/3\""
+        },
+        {
+          "group": "Performance",
+          "name": "Resolution",
+          "value": "2448 × 2048"
+        },
+        {
+          "group": "Performance",
+          "name": "Max. frame rate",
+          "value": "80 fps @ 2448 × 2048 Bayer GR 8"
+        },
+        {
+          "group": "Performance",
+          "name": "Dynamic range",
+          "value": "74.4 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "SNR",
+          "value": "42.4 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "Gain",
+          "value": "High full well capacity: 0 dB to 12.8 dB\nHigh sensitivity: 0 dB to 24 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "Exposure time",
+          "value": "High full well capacity: 30 μs to 10 sec\nHigh sensitivity: 5 μs to 10 sec"
+        },
+        {
+          "group": "Performance",
+          "name": "Exposure mode",
+          "value": "Off/Once/Continuous exposure mode, supports Trigger Width and Trigger Controlled"
+        },
+        {
+          "group": "Performance",
+          "name": "Mono/color",
+          "value": "Color"
+        },
+        {
+          "group": "Performance",
+          "name": "Pixel format",
+          "value": "Mono 8,\nBayer GR 8/10/10Packed/12/12Packed, YUV422Packed, YUV422_YUYV_Packed,\nRGB 8, BGR 8"
+        },
+        {
+          "group": "Performance",
+          "name": "Binning",
+          "value": "Supports 1 × 1, 2 × 2, 4 × 4"
+        },
+        {
+          "group": "Performance",
+          "name": "Decimation",
+          "value": "Supports 1 × 1, 2 × 2, 4 × 4"
+        },
+        {
+          "group": "Performance",
+          "name": "Reverse image",
+          "value": "Supports horizontal and vertical reverse image output"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Data interface",
+          "value": "USB 3.0, compatible with USB 2.0"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Data interface type",
+          "value": "Type-C interface"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Control interface",
+          "value": "Not supported"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Digital I/O",
+          "value": "8-pin M8 A-Code aviation connector provides power and I/O, including opto-isolated input × 1 (Line 0), opto-isolated output × 1 (Line 1), bi-directional non-isolated I/O × 1 (Line 2)."
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Power supply",
+          "value": "9 VDC to 24 VDC, supports USB 3.0 power supply"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Power consumption",
+          "value": "Typ. 1.7 W @ 5 VDC (USB 3.0 provides power supply and fast heat balance not enabled)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Lens mount",
+          "value": "C-mount"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Dimension",
+          "value": "29 mm × 29 mm × 30 mm (1.1\" × 1.1\" × 1.2\")"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Weight",
+          "value": "Approx. 70 g (0.2 lb.)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Ingress protection",
+          "value": "IP67 (under proper lens and lens cap installation and wiring)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Temperature",
+          "value": "Working temperature: –30 °C to 60 °C (–22 °F to 140 °F)\nStorage temperature: –30 °C to 80 °C (–22 °F to 176 °F)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Humidity",
+          "value": "20% RH to 95% RH (no condensation)"
+        },
+        {
+          "group": "General",
+          "name": "Client software",
+          "value": "MVS or third-party software meeting with USB3 Vision Protocol"
+        },
+        {
+          "group": "General",
+          "name": "Operating system",
+          "value": "32/64-bit Windows 7/10, 64-bit Windows 11, Linux"
+        },
+        {
+          "group": "General",
+          "name": "Compatibility",
+          "value": "USB3 Vision, GenICam"
+        },
+        {
+          "group": "General",
+          "name": "Certification",
+          "value": "CE, RoHS, KC"
+        }
       ]
     },
     {
@@ -2737,6 +9918,173 @@ window.BITMAP_CATALOG = {
         {
           "label": "User Manual (PDF)",
           "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:704373436&appId=OR:wt.content.ApplicationData:704373450"
+        }
+      ],
+      "specs": [
+        {
+          "group": "Model",
+          "name": "Type",
+          "value": "5MP Area Scan Camera, 3rd Gen., USB3.0, Mono, PRO"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor type",
+          "value": "CMOS, global shutter"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor model",
+          "value": "Stacked BSI"
+        },
+        {
+          "group": "Performance",
+          "name": "Pixel size",
+          "value": "3.45 μm × 3.45 μm"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor size",
+          "value": "2/3\""
+        },
+        {
+          "group": "Performance",
+          "name": "Resolution",
+          "value": "2448 × 2048"
+        },
+        {
+          "group": "Performance",
+          "name": "Max. frame rate",
+          "value": "80 fps @ 2448 × 2048 Mono 8"
+        },
+        {
+          "group": "Performance",
+          "name": "Dynamic range",
+          "value": "74.4 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "SNR",
+          "value": "42.4 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "Gain",
+          "value": "High full well capacity: 0 dB to 12.8 dB\nHigh sensitivity: 0 dB to 24 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "Exposure time",
+          "value": "High full well capacity: 30 μs to 10 sec\nHigh sensitivity: 5 μs to 10 sec"
+        },
+        {
+          "group": "Performance",
+          "name": "Exposure mode",
+          "value": "Off/Once/Continuous exposure mode, supports Trigger Width and Trigger Controlled"
+        },
+        {
+          "group": "Performance",
+          "name": "Mono/color",
+          "value": "Mono"
+        },
+        {
+          "group": "Performance",
+          "name": "Pixel format",
+          "value": "Mono 8/10/10Packed/12/12Packed"
+        },
+        {
+          "group": "Performance",
+          "name": "Binning",
+          "value": "Supports 1 × 1, 2 × 2, 4 × 4"
+        },
+        {
+          "group": "Performance",
+          "name": "Decimation",
+          "value": "Supports 1 × 1, 2 × 2, 4 × 4"
+        },
+        {
+          "group": "Performance",
+          "name": "Reverse image",
+          "value": "Supports horizontal and vertical reverse image output"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Data interface",
+          "value": "USB 3.0, compatible with USB 2.0"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Data interface type",
+          "value": "Type-C interface"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Control interface",
+          "value": "Not supported"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Digital I/O",
+          "value": "8-pin M8 A-Code aviation connector provides power and I/O, including opto-isolated input × 1 (Line 0), opto-isolated output × 1 (Line 1), bi-directional non-isolated I/O × 1 (Line 2)."
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Power supply",
+          "value": "9 VDC to 24 VDC, supports USB 3.0 power supply"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Power consumption",
+          "value": "Typ. 1.6 W @ 5 VDC (USB 3.0 provides power supply and fast heat balance not enabled)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Lens mount",
+          "value": "C-mount"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Dimension",
+          "value": "29 mm × 29 mm × 30 mm (1.1\" × 1.1\" × 1.2\")"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Weight",
+          "value": "Approx. 70 g (0.2 lb.)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Ingress protection",
+          "value": "IP67 (under proper lens and lens cap installation and wiring)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Temperature",
+          "value": "Working temperature: –30 °C to 60 °C (–22 °F to 140 °F)\nStorage temperature: –30 °C to 80 °C (–22 °F to 176 °F)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Humidity",
+          "value": "20% RH to 95% RH (no condensation)"
+        },
+        {
+          "group": "General",
+          "name": "Client software",
+          "value": "MVS or third-party software meeting with USB3 Vision Protocol"
+        },
+        {
+          "group": "General",
+          "name": "Operating system",
+          "value": "32/64-bit Windows 7/10, 64-bit Windows 11, Linux"
+        },
+        {
+          "group": "General",
+          "name": "Compatibility",
+          "value": "USB3 Vision, GenICam"
+        },
+        {
+          "group": "General",
+          "name": "Certification",
+          "value": "CE, RoHS, KC"
         }
       ]
     },
@@ -2793,6 +10141,173 @@ window.BITMAP_CATALOG = {
           "label": "Drawing (ZIP)",
           "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:606414821&appId=OR:wt.content.ApplicationData:606414834"
         }
+      ],
+      "specs": [
+        {
+          "group": "Model",
+          "name": "Type",
+          "value": "5MP Area Scan Camera, 3rd Gen., GigE, Mono, MAX"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor type",
+          "value": "CMOS, global shutter"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor model",
+          "value": "Stacked BSI"
+        },
+        {
+          "group": "Performance",
+          "name": "Pixel size",
+          "value": "3.45 μm × 3.45 μm"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor size",
+          "value": "2/3\""
+        },
+        {
+          "group": "Performance",
+          "name": "Resolution",
+          "value": "2448 × 2048"
+        },
+        {
+          "group": "Performance",
+          "name": "Max. frame rate",
+          "value": "24.5 fps @ 2448 × 2048 Mono 8\n59.2 fps @ 2448 × 2048 Mono 8 (lossless compression mode enabled)"
+        },
+        {
+          "group": "Performance",
+          "name": "Dynamic range",
+          "value": "73.9 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "SNR",
+          "value": "42.4 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "Gain",
+          "value": "High full well capacity: 0 dB to 12.8 dB\nHigh sensitivity: 0 dB to 24 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "Exposure time",
+          "value": "High full well capacity: 30 μs to 10 sec\nHigh sensitivity: 5 μs to 10 sec"
+        },
+        {
+          "group": "Performance",
+          "name": "Exposure mode",
+          "value": "Off/Once/Continuous exposure mode, supports Trigger Width and Trigger Controlled"
+        },
+        {
+          "group": "Performance",
+          "name": "Pixel format",
+          "value": "Mono 8/10/10Packed/12/12Packed"
+        },
+        {
+          "group": "Performance",
+          "name": "Mono/color",
+          "value": "Mono"
+        },
+        {
+          "group": "Performance",
+          "name": "Binning",
+          "value": "Supports 1 × 1, 2 × 2, 4 × 4"
+        },
+        {
+          "group": "Performance",
+          "name": "Decimation",
+          "value": "Supports 1 × 1, 2 × 2, 4 × 4"
+        },
+        {
+          "group": "Performance",
+          "name": "Reverse image",
+          "value": "Supports horizontal and vertical reverse image output"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Data interface",
+          "value": "Gigabit Ethernet (1000 Mbit/s), compatible with Fast Ethernet (100 Mbit/s)"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Data interface type",
+          "value": "8-pin M12 X-Code waterproof aviation connector"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Control interface",
+          "value": "8-pin M12 A-Code waterproof aviation connector"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Digital I/O",
+          "value": "8-pin M8 A-Code aviation connector provides power and I/O, including opto-isolated input × 1 (Line 0), opto-isolated output × 1 (Line 1), bi-directional non-isolated I/O × 1 (Line 2)."
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Power supply",
+          "value": "9 VDC to 24 VDC, supports PoE"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Power consumption",
+          "value": "Typ. 1.6 W @ 24 VDC (fast heat balance not enabled and external device not be controlled)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Lens mount",
+          "value": "C-mount"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Dimension",
+          "value": "42 mm × 42 mm × 43 mm (1.7\" × 1.7\" × 1.7\")"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Weight",
+          "value": "Approx. 120 g (0.3 lb.)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Ingress protection",
+          "value": "IP67 (under proper lens and lens cap installation and wiring)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Temperature",
+          "value": "Working temperature: –30 °C to 60 °C (–22 °F to 140 °F)\nStorage temperature: –30 °C to 80 °C (–22 °F to 176 °F)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Humidity",
+          "value": "20% RH to 95% RH (no condensation)"
+        },
+        {
+          "group": "General",
+          "name": "Client software",
+          "value": "MVS or third-party software meeting with GigE Vision Protocol"
+        },
+        {
+          "group": "General",
+          "name": "Operating system",
+          "value": "32/64-bit Windows 7/10, 64-bit Windows 11, Linux"
+        },
+        {
+          "group": "General",
+          "name": "Compatibility",
+          "value": "GigE Vision V2.0, GenICam"
+        },
+        {
+          "group": "General",
+          "name": "Certification",
+          "value": "CE, RoHS, KC"
+        }
       ]
     },
     {
@@ -2847,6 +10362,173 @@ window.BITMAP_CATALOG = {
         {
           "label": "Drawing (ZIP)",
           "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:606414821&appId=OR:wt.content.ApplicationData:606414834"
+        }
+      ],
+      "specs": [
+        {
+          "group": "Model",
+          "name": "Type",
+          "value": "5MP Area Scan Camera, 3rd Gen., GigE, Color, MAX"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor type",
+          "value": "CMOS, global shutter"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor model",
+          "value": "Stacked BSI"
+        },
+        {
+          "group": "Performance",
+          "name": "Pixel size",
+          "value": "3.45 μm × 3.45 μm"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor size",
+          "value": "2/3\""
+        },
+        {
+          "group": "Performance",
+          "name": "Resolution",
+          "value": "2448 × 2048"
+        },
+        {
+          "group": "Performance",
+          "name": "Max. frame rate",
+          "value": "24.5 fps @ 2448 × 2048 Bayer GR 8\n59.2 fps @ 2448 × 2048 Bayer GR 8 (lossless compression mode enabled)"
+        },
+        {
+          "group": "Performance",
+          "name": "Dynamic range",
+          "value": "73.9 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "SNR",
+          "value": "42.4 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "Gain",
+          "value": "High full well capacity: 0 dB to 12.8 dB\nHigh sensitivity: 0 dB to 24 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "Exposure time",
+          "value": "High full well capacity: 30 μs to 10 sec\nHigh sensitivity: 5 μs to 10 sec"
+        },
+        {
+          "group": "Performance",
+          "name": "Exposure mode",
+          "value": "Off/Once/Continuous exposure mode, supports Trigger Width and Trigger Controlled"
+        },
+        {
+          "group": "Performance",
+          "name": "Pixel format",
+          "value": "Mono 8,\nBayer GR 8/10/10Packed/12/12Packed, YUV422Packed, YUV422_YUYV_Packed,\nRGB 8, BGR 8"
+        },
+        {
+          "group": "Performance",
+          "name": "Mono/color",
+          "value": "Color"
+        },
+        {
+          "group": "Performance",
+          "name": "Binning",
+          "value": "Supports 1 × 1, 2 × 2, 4 × 4"
+        },
+        {
+          "group": "Performance",
+          "name": "Decimation",
+          "value": "Supports 1 × 1, 2 × 2, 4 × 4"
+        },
+        {
+          "group": "Performance",
+          "name": "Reverse image",
+          "value": "Supports horizontal and vertical reverse image output"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Data interface",
+          "value": "Gigabit Ethernet (1000 Mbit/s), compatible with Fast Ethernet (100 Mbit/s)"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Data interface type",
+          "value": "8-pin M12 X-Code waterproof aviation connector"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Control interface",
+          "value": "8-pin M12 A-Code waterproof aviation connector"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Digital I/O",
+          "value": "8-pin M8 A-Code aviation connector provides power and I/O, including opto-isolated input × 1 (Line 0), opto-isolated output × 1 (Line 1), bi-directional non-isolated I/O × 1 (Line 2)."
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Power supply",
+          "value": "9 VDC to 24 VDC, supports PoE"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Power consumption",
+          "value": "Typ. 1.6 W @ 24 VDC (fast heat balance not enabled and external device not be controlled)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Lens mount",
+          "value": "C-mount"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Dimension",
+          "value": "42 mm × 42 mm × 43 mm (1.7\" × 1.7\" × 1.7\")"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Weight",
+          "value": "Approx. 120 g (0.3 lb.)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Ingress protection",
+          "value": "IP67 (under proper lens and lens cap installation and wiring)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Temperature",
+          "value": "Working temperature: –30 °C to 60 °C (–22 °F to 140 °F)\nStorage temperature: –30 °C to 80 °C (–22 °F to 176 °F)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Humidity",
+          "value": "20% RH to 95% RH (no condensation)"
+        },
+        {
+          "group": "General",
+          "name": "Client software",
+          "value": "MVS or third-party software meeting with GigE Vision Protocol"
+        },
+        {
+          "group": "General",
+          "name": "Operating system",
+          "value": "32/64-bit Windows 7/10, 64-bit Windows 11, Linux"
+        },
+        {
+          "group": "General",
+          "name": "Compatibility",
+          "value": "GigE Vision V2.0, GenICam"
+        },
+        {
+          "group": "General",
+          "name": "Certification",
+          "value": "CE, RoHS, KC"
         }
       ]
     },
@@ -2903,6 +10585,173 @@ window.BITMAP_CATALOG = {
           "label": "Drawing (ZIP)",
           "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:606414821&appId=OR:wt.content.ApplicationData:606414834"
         }
+      ],
+      "specs": [
+        {
+          "group": "Model",
+          "name": "Type",
+          "value": "5MP Area Scan Camera, 3rd Gen., GigE, mono, MAX, 16mm liquid lens, white lighting, with lens cover"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor type",
+          "value": "CMOS, global shutter"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor model",
+          "value": "Stacked BSI"
+        },
+        {
+          "group": "Performance",
+          "name": "Pixel size",
+          "value": "3.45 μm × 3.45 μm"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor size",
+          "value": "2/3\""
+        },
+        {
+          "group": "Performance",
+          "name": "Resolution",
+          "value": "2448 × 2048"
+        },
+        {
+          "group": "Performance",
+          "name": "Max. frame rate",
+          "value": "24.5 fps @ 2448 × 2048 Mono 8\n59.2 fps @ 2448 × 2048 Mono 8 (lossless compression mode enabled)"
+        },
+        {
+          "group": "Performance",
+          "name": "Dynamic range",
+          "value": "73.9 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "SNR",
+          "value": "42.4 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "Gain",
+          "value": "High full well capacity: 0 dB to 12.8 dB\nHigh sensitivity: 0 dB to 24 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "Exposure time",
+          "value": "High full well capacity: 30 μs to 10 sec\nHigh sensitivity: 5 μs to 10 sec"
+        },
+        {
+          "group": "Performance",
+          "name": "Exposure mode",
+          "value": "Off/Once/Continuous exposure mode, supports Trigger Width and Trigger Controlled"
+        },
+        {
+          "group": "Performance",
+          "name": "Pixel format",
+          "value": "Mono 8/10/10Packed/12/12Packed"
+        },
+        {
+          "group": "Performance",
+          "name": "Mono/color",
+          "value": "Mono"
+        },
+        {
+          "group": "Performance",
+          "name": "Binning",
+          "value": "Supports 1 × 1, 2 × 2, 4 × 4"
+        },
+        {
+          "group": "Performance",
+          "name": "Decimation",
+          "value": "Supports 1 × 1, 2 × 2, 4 × 4"
+        },
+        {
+          "group": "Performance",
+          "name": "Reverse image",
+          "value": "Supports horizontal and vertical reverse image output"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Data interface",
+          "value": "Gigabit Ethernet (1000 Mbit/s), compatible with Fast Ethernet (100 Mbit/s)"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Data interface type",
+          "value": "8-pin M12 X-Code waterproof aviation connector"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Control interface",
+          "value": "8-pin M12 A-Code waterproof aviation connector"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Digital I/O",
+          "value": "8-pin M8 A-Code aviation connector provides power and I/O, including opto-isolated input × 1 (Line 0), opto-isolated output × 1 (Line 1), bi-directional non-isolated I/O × 1 (Line 2)."
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Power supply",
+          "value": "9 VDC to 24 VDC, supports PoE"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Power consumption",
+          "value": "Typ. 1.6 W @ 24 VDC (fast heat balance not enabled and external device not be controlled)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Lens mount",
+          "value": "C-mount"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Dimension",
+          "value": "42 mm × 42 mm × 43 mm (1.7\" × 1.7\" × 1.7\")"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Weight",
+          "value": "Approx. 120 g (0.3 lb.)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Ingress protection",
+          "value": "IP67 (under proper lens and lens cap installation and wiring)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Temperature",
+          "value": "Working temperature: –30 °C to 60 °C (–22 °F to 140 °F)\nStorage temperature: –30 °C to 80 °C (–22 °F to 176 °F)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Humidity",
+          "value": "20% RH to 95% RH (no condensation)"
+        },
+        {
+          "group": "General",
+          "name": "Client software",
+          "value": "MVS or third-party software meeting with GigE Vision Protocol"
+        },
+        {
+          "group": "General",
+          "name": "Operating system",
+          "value": "32/64-bit Windows 7/10, 64-bit Windows 11, Linux"
+        },
+        {
+          "group": "General",
+          "name": "Compatibility",
+          "value": "GigE Vision V2.0, GenICam"
+        },
+        {
+          "group": "General",
+          "name": "Certification",
+          "value": "CE, RoHS, KC"
+        }
       ]
     },
     {
@@ -2957,6 +10806,173 @@ window.BITMAP_CATALOG = {
         {
           "label": "Drawing (ZIP)",
           "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:606414821&appId=OR:wt.content.ApplicationData:606414834"
+        }
+      ],
+      "specs": [
+        {
+          "group": "Model",
+          "name": "Type",
+          "value": "5MP Area Scan Camera, 3rd Gen., GigE, color, MAX, 16mm liquid lens, white lighting, with lens cover"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor type",
+          "value": "CMOS, global shutter"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor model",
+          "value": "Stacked BSI"
+        },
+        {
+          "group": "Performance",
+          "name": "Pixel size",
+          "value": "3.45 μm × 3.45 μm"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor size",
+          "value": "2/3\""
+        },
+        {
+          "group": "Performance",
+          "name": "Resolution",
+          "value": "2448 × 2048"
+        },
+        {
+          "group": "Performance",
+          "name": "Max. frame rate",
+          "value": "24.5 fps @ 2448 × 2048 Bayer GR 8\n59.2 fps @ 2448 × 2048 Bayer GR 8 (lossless compression mode enabled)"
+        },
+        {
+          "group": "Performance",
+          "name": "Dynamic range",
+          "value": "73.9 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "SNR",
+          "value": "42.4 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "Gain",
+          "value": "High full well capacity: 0 dB to 12.8 dB\nHigh sensitivity: 0 dB to 24 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "Exposure time",
+          "value": "High full well capacity: 30 μs to 10 sec\nHigh sensitivity: 5 μs to 10 sec"
+        },
+        {
+          "group": "Performance",
+          "name": "Exposure mode",
+          "value": "Off/Once/Continuous exposure mode, supports Trigger Width and Trigger Controlled"
+        },
+        {
+          "group": "Performance",
+          "name": "Pixel format",
+          "value": "Mono 8,\nBayer GR 8/10/10Packed/12/12Packed, YUV422Packed, YUV422_YUYV_Packed,\nRGB 8, BGR 8"
+        },
+        {
+          "group": "Performance",
+          "name": "Mono/color",
+          "value": "Color"
+        },
+        {
+          "group": "Performance",
+          "name": "Binning",
+          "value": "Supports 1 × 1, 2 × 2, 4 × 4"
+        },
+        {
+          "group": "Performance",
+          "name": "Decimation",
+          "value": "Supports 1 × 1, 2 × 2, 4 × 4"
+        },
+        {
+          "group": "Performance",
+          "name": "Reverse image",
+          "value": "Supports horizontal and vertical reverse image output"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Data interface",
+          "value": "Gigabit Ethernet (1000 Mbit/s), compatible with Fast Ethernet (100 Mbit/s)"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Data interface type",
+          "value": "8-pin M12 X-Code waterproof aviation connector"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Control interface",
+          "value": "8-pin M12 A-Code waterproof aviation connector"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Digital I/O",
+          "value": "8-pin M8 A-Code aviation connector provides power and I/O, including opto-isolated input × 1 (Line 0), opto-isolated output × 1 (Line 1), bi-directional non-isolated I/O × 1 (Line 2)."
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Power supply",
+          "value": "9 VDC to 24 VDC, supports PoE"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Power consumption",
+          "value": "Typ. 1.6 W @ 24 VDC (fast heat balance not enabled and external device not be controlled)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Lens mount",
+          "value": "C-mount"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Dimension",
+          "value": "42 mm × 42 mm × 43 mm (1.7\" × 1.7\" × 1.7\")"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Weight",
+          "value": "Approx. 120 g (0.3 lb.)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Ingress protection",
+          "value": "IP67 (under proper lens and lens cap installation and wiring)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Temperature",
+          "value": "Working temperature: –30 °C to 60 °C (–22 °F to 140 °F)\nStorage temperature: –30 °C to 80 °C (–22 °F to 176 °F)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Humidity",
+          "value": "20% RH to 95% RH (no condensation)"
+        },
+        {
+          "group": "General",
+          "name": "Client software",
+          "value": "MVS or third-party software meeting with GigE Vision Protocol"
+        },
+        {
+          "group": "General",
+          "name": "Operating system",
+          "value": "32/64-bit Windows 7/10, 64-bit Windows 11, Linux"
+        },
+        {
+          "group": "General",
+          "name": "Compatibility",
+          "value": "GigE Vision V2.0, GenICam"
+        },
+        {
+          "group": "General",
+          "name": "Certification",
+          "value": "CE, RoHS, KC"
         }
       ]
     },
@@ -3013,6 +11029,173 @@ window.BITMAP_CATALOG = {
           "label": "User Manual (PDF)",
           "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:704373436&appId=OR:wt.content.ApplicationData:704373450"
         }
+      ],
+      "specs": [
+        {
+          "group": "Model",
+          "name": "Type",
+          "value": "5MP Area Scan Camera, 3rd Gen., USB3.0, Mono, MAX"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor type",
+          "value": "CMOS, global shutter"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor model",
+          "value": "Stacked BSI"
+        },
+        {
+          "group": "Performance",
+          "name": "Pixel size",
+          "value": "3.45 μm × 3.45 μm"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor size",
+          "value": "2/3\""
+        },
+        {
+          "group": "Performance",
+          "name": "Resolution",
+          "value": "2448 × 2048"
+        },
+        {
+          "group": "Performance",
+          "name": "Max. frame rate",
+          "value": "80 fps @ 2448 × 2048 Mono 8"
+        },
+        {
+          "group": "Performance",
+          "name": "Dynamic range",
+          "value": "74.4 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "SNR",
+          "value": "42.4 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "Gain",
+          "value": "High full well capacity: 0 dB to 12.8 dB\nHigh sensitivity: 0 dB to 24 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "Exposure time",
+          "value": "High full well capacity: 30 μs to 10 sec\nHigh sensitivity: 5 μs to 10 sec"
+        },
+        {
+          "group": "Performance",
+          "name": "Exposure mode",
+          "value": "Off/Once/Continuous exposure mode, supports Trigger Width and Trigger Controlled"
+        },
+        {
+          "group": "Performance",
+          "name": "Mono/color",
+          "value": "Mono"
+        },
+        {
+          "group": "Performance",
+          "name": "Pixel format",
+          "value": "Mono 8/10/10Packed/12/12Packed"
+        },
+        {
+          "group": "Performance",
+          "name": "Binning",
+          "value": "Supports 1 × 1, 2 × 2, 4 × 4"
+        },
+        {
+          "group": "Performance",
+          "name": "Decimation",
+          "value": "Supports 1 × 1, 2 × 2, 4 × 4"
+        },
+        {
+          "group": "Performance",
+          "name": "Reverse image",
+          "value": "Supports horizontal and vertical reverse image output"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Data interface",
+          "value": "USB 3.0, compatible with USB 2.0"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Data interface type",
+          "value": "Type-C interface"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Control interface",
+          "value": "8-pin M12 A-Code waterproof aviation connector"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Digital I/O",
+          "value": "8-pin M8 A-Code aviation connector provides power and I/O, including opto-isolated input × 1 (Line 0), opto-isolated output × 1 (Line 1), bi-directional non-isolated I/O × 1 (Line 2)."
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Power supply",
+          "value": "9 VDC to 24 VDC, supports USB 3.0 power supply"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Power consumption",
+          "value": "Typ. 1.6 W @ 5 VDC (USB 3.0 provides power supply, fast heat balance not enabled, and external device not be controlled)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Lens mount",
+          "value": "C-mount"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Dimension",
+          "value": "42 mm × 42 mm × 43 mm (1.7\" × 1.7\" × 1.7\")"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Weight",
+          "value": "Approx. 109 g (0.2 lb.)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Ingress protection",
+          "value": "IP67 (under proper lens and lens cap installation and wiring)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Temperature",
+          "value": "Working temperature: –30 °C to 60 °C (–22 °F to 140 °F)\nStorage temperature: –30 °C to 80 °C (–22 °F to 176 °F)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Humidity",
+          "value": "20% RH to 95% RH (no condensation)"
+        },
+        {
+          "group": "General",
+          "name": "Client software",
+          "value": "MVS or third-party software meeting with USB3 Vision Protocol"
+        },
+        {
+          "group": "General",
+          "name": "Operating system",
+          "value": "32/64-bit Windows 7/10, 64-bit Windows 11, Linux"
+        },
+        {
+          "group": "General",
+          "name": "Compatibility",
+          "value": "USB3 Vision, GenICam"
+        },
+        {
+          "group": "General",
+          "name": "Certification",
+          "value": "CE, RoHS, KC"
+        }
       ]
     },
     {
@@ -3067,6 +11250,173 @@ window.BITMAP_CATALOG = {
         {
           "label": "User Manual (PDF)",
           "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:704373436&appId=OR:wt.content.ApplicationData:704373450"
+        }
+      ],
+      "specs": [
+        {
+          "group": "Model",
+          "name": "Type",
+          "value": "5MP Area Scan Camera, 3rd Gen., USB3.0, Color, MAX"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor type",
+          "value": "CMOS, global shutter"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor model",
+          "value": "Stacked BSI"
+        },
+        {
+          "group": "Performance",
+          "name": "Pixel size",
+          "value": "3.45 μm × 3.45 μm"
+        },
+        {
+          "group": "Performance",
+          "name": "Sensor size",
+          "value": "2/3\""
+        },
+        {
+          "group": "Performance",
+          "name": "Resolution",
+          "value": "2448 × 2048"
+        },
+        {
+          "group": "Performance",
+          "name": "Max. frame rate",
+          "value": "80 fps @ 2448 × 2048 Bayer GR 8"
+        },
+        {
+          "group": "Performance",
+          "name": "Dynamic range",
+          "value": "74.4 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "SNR",
+          "value": "42.4 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "Gain",
+          "value": "High full well capacity: 0 dB to 12.8 dB\nHigh sensitivity: 0 dB to 24 dB"
+        },
+        {
+          "group": "Performance",
+          "name": "Exposure time",
+          "value": "High full well capacity: 30 μs to 10 sec\nHigh sensitivity: 5 μs to 10 sec"
+        },
+        {
+          "group": "Performance",
+          "name": "Exposure mode",
+          "value": "Off/Once/Continuous exposure mode, supports Trigger Width and Trigger Controlled"
+        },
+        {
+          "group": "Performance",
+          "name": "Mono/color",
+          "value": "Color"
+        },
+        {
+          "group": "Performance",
+          "name": "Pixel format",
+          "value": "Mono 8,\nBayer GR 8/10/10Packed/12/12Packed, YUV422Packed, YUV422_YUYV_Packed,\nRGB 8, BGR 8"
+        },
+        {
+          "group": "Performance",
+          "name": "Binning",
+          "value": "Supports 1 × 1, 2 × 2, 4 × 4"
+        },
+        {
+          "group": "Performance",
+          "name": "Decimation",
+          "value": "Supports 1 × 1, 2 × 2, 4 × 4"
+        },
+        {
+          "group": "Performance",
+          "name": "Reverse image",
+          "value": "Supports horizontal and vertical reverse image output"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Data interface",
+          "value": "USB 3.0, compatible with USB 2.0"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Data interface type",
+          "value": "Type-C interface"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Control interface",
+          "value": "8-pin M12 A-Code waterproof aviation connector"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Digital I/O",
+          "value": "8-pin M8 A-Code aviation connector provides power and I/O, including opto-isolated input × 1 (Line 0), opto-isolated output × 1 (Line 1), bi-directional non-isolated I/O × 1 (Line 2)."
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Power supply",
+          "value": "9 VDC to 24 VDC, supports USB 3.0 power supply"
+        },
+        {
+          "group": "Electrical feature",
+          "name": "Power consumption",
+          "value": "Typ. 1.7 W @ 5 VDC (USB 3.0 provides power supply, fast heat balance not enabled, and external device not be controlled)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Lens mount",
+          "value": "C-mount"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Dimension",
+          "value": "42 mm × 42 mm × 43 mm (1.7\" × 1.7\" × 1.7\")"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Weight",
+          "value": "Approx. 109 g (0.2 lb.)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Ingress protection",
+          "value": "IP67 (under proper lens and lens cap installation and wiring)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Temperature",
+          "value": "Working temperature: –30 °C to 60 °C (–22 °F to 140 °F)\nStorage temperature: –30 °C to 80 °C (–22 °F to 176 °F)"
+        },
+        {
+          "group": "Mechanical",
+          "name": "Humidity",
+          "value": "20% RH to 95% RH (no condensation)"
+        },
+        {
+          "group": "General",
+          "name": "Client software",
+          "value": "MVS or third-party software meeting with USB3 Vision Protocol"
+        },
+        {
+          "group": "General",
+          "name": "Operating system",
+          "value": "32/64-bit Windows 7/10, 64-bit Windows 11, Linux"
+        },
+        {
+          "group": "General",
+          "name": "Compatibility",
+          "value": "USB3 Vision, GenICam"
+        },
+        {
+          "group": "General",
+          "name": "Certification",
+          "value": "CE, RoHS, KC"
         }
       ]
     }

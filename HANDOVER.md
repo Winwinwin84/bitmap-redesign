@@ -65,6 +65,12 @@ specs/prices before launch.
   replace a harvested link with a local file (e.g. `Datasheet (PDF) |
   assets/docs/x.pdf`) any time. Note: itapi links could not be click-verified
   from our build environment — spot-check one; if blocked, host the PDF locally.
+- `specs` field: the full vendor spec sheet, harvested per model from
+  `VisionProductConfig?id=<ref id>` — array of `{group, name, value}` (groups:
+  Model, Performance, Electrical feature, Mechanical, General). The Specifications
+  tab renders it grouped with section headers; products without `specs` (Basler,
+  manual entries) fall back to the curated `attributes` table. `attributes`
+  remain the source for shop filters/cards. Re-run: temp script `harvest-specs.js`.
 - `features` field: the 50 Hikrobot area-scan models carry their real "Key
   Feature" bullets harvested from the Hikrobot product API (`productIntroduction`
   of the VisionProductContent list API), rendered in the Features tab with a

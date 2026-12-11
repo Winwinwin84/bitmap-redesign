@@ -30,9 +30,28 @@
     ? '<p class="pdp__price">' + esc(p.price) + "</p>"
     : '<p class="pdp__price pdp__price--quote">Price on application</p>';
 
-  var specRows = Object.keys(p.attributes || {}).map(function (k) {
-    return "<tr><th>" + esc(k) + "</th><td>" + esc(p.attributes[k]) + "</td></tr>";
-  }).join("");
+  /* Full harvested spec sheet (grouped) when available, curated attributes otherwise */
+  var specTableHTML;
+  if (p.specs && p.specs.length) {
+    var groups = [];
+    p.specs.forEach(function (s) {
+      var g = s.group || "General";
+      if (!groups.length || groups[groups.length - 1][0] !== g) groups.push([g, []]);
+      groups[groups.length - 1][1].push(s);
+    });
+    specTableHTML = groups.map(function (g) {
+      return '<h3 class="spec-group-title">' + esc(g[0]) + "</h3>" +
+        '<table class="spec-table"><caption class="visually-hidden">' + esc(g[0]) + " specifications</caption><tbody>" +
+        g[1].map(function (s) {
+          return '<tr><th scope="row">' + esc(s.name) + "</th><td>" + esc(s.value) + "</td></tr>";
+        }).join("") +
+        "</tbody></table>";
+    }).join("");
+  } else {
+    specTableHTML = '<table class="spec-table"><caption class="visually-hidden">Specifications</caption><tbody>' + Object.keys(p.attributes || {}).map(function (k) {
+      return '<tr><th scope="row">' + esc(k) + "</th><td>" + esc(p.attributes[k]) + "</td></tr>";
+    }).join("") + "</tbody></table>";
+  }
 
   function list(items, cls, label) {
     if (!items || !items.length) return "";
@@ -104,7 +123,7 @@
     "</div>" +
     '<div class="pdp-panel" id="pdp-panel-specs" role="tabpanel" aria-labelledby="pdp-tab-specs">' +
     '<h2 class="visually-hidden">Specifications</h2>' +
-    '<table class="spec-table"><tbody>' + specRows + "</tbody></table></div>" +
+    specTableHTML + "</div>" +
     (hasFeatures
       ? '<div class="pdp-panel" id="pdp-panel-features" role="tabpanel" aria-labelledby="pdp-tab-features" hidden>' +
         '<h2 class="visually-hidden">Features</h2>' + featHTML + "</div>"
