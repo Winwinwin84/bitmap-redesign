@@ -1158,6 +1158,30 @@ body.nav-open .nav-toggle .icon-close { display: block; }
   flex: none;
 }
 .fcheck em { font-style: normal; color: var(--on-light-dim); }
+/* Resolution (MP) numeric range filter */
+.frange { display: flex; align-items: flex-end; gap: 0.5rem; padding-top: 0.25rem; }
+.frange__field { display: flex; flex-direction: column; gap: 0.25rem; flex: 1; }
+.frange__field span {
+  font-family: var(--f-mono);
+  font-size: 0.62rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--on-light-dim);
+}
+.frange__in {
+  width: 100%;
+  min-height: 32px;
+  padding: 0.35rem 0.5rem;
+  border: 1px solid var(--c-mist-300);
+  border-radius: var(--r-sm);
+  font: inherit;
+  font-size: var(--t-sm);
+  color: var(--on-light);
+  background: var(--c-white);
+}
+.frange__in:focus { outline: 2px solid var(--c-scan-600); outline-offset: 1px; }
+.frange__to { font-size: var(--t-sm); color: var(--on-light-dim); padding-bottom: 0.45rem; }
+.frange__hint { margin: 0.5rem 0 0; font-size: 0.72rem; color: var(--on-light-dim); }
 .fgroup__more {
   margin-top: 0.35rem;
   font-size: var(--t-sm);

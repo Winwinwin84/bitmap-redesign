@@ -79,6 +79,17 @@ together; it resets when you switch category tabs.
 > content task, not a code change. Hikrobot images are defensible under the
 > distributor relationship, but confirm with Hikrobot's channel marketing terms.
 
+### Shop: Resolution range filter (added 2026-12-11)
+
+- Categories whose products carry a `Resolution` attribute (Area Scan Cameras,
+  Lenses — anything that gets one later) automatically get a **Resolution (MP)**
+  filter group: From/To number inputs + an "Available in this category" hint.
+  Filtering parses the leading number of the attribute ("0.4 MP" → 0.4);
+  products without a resolution are excluded while a range is set.
+- Implemented entirely in `shop.js` (`state.range` + `.frange` CSS) — no catalog
+  data change, so it also works for browsers holding an older localStorage
+  catalogue. Range resets on tab switch and via "Clear all filters".
+
 ### Applications page (added 2026-12-11)
 
 - `applications.html` — nav item **after Products** on every page. Eight industry

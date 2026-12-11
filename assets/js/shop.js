@@ -9,7 +9,8 @@
     groupSearch: {},      // groupKey -> search string
     expanded: {},         // groupKey -> bool (show more)
     sort: "featured",
-    q: ""                 // free-text search within the tab
+    q: "",                // free-text search within the tab
+    range: { min: "", max: "" }   // numeric range on the Resolution attribute (MP)
   };
 
   var tabsEl = document.getElementById("cat-tabs");
@@ -35,6 +36,11 @@
     return key === "Brand" ? p.brand : (p.attributes || {})[key];
   }
 
+  /* Numeric MP value of a product's Resolution attribute ("0.4 MP" -> 0.4), NaN if absent */
+  function mpVal(p) {
+    return parseFloat(String(attrVal(p, "Resolution") || ""));
+  }
+
   /* Products matching filters + free-text search, optionally ignoring one group (for counts) */
   function matches(products, ignoreGroup) {
     return products.filter(function (p) {
@@ -44,6 +50,12 @@
         if (!sel || !sel.size) continue;
         var val = attrVal(p, key);
         if (!val || !sel.has(val)) return false;
+      }
+      if (state.range.min !== "" || state.range.max !== "") {
+        var mv = mpVal(p);
+        if (isNaN(mv)) return false;
+        if (state.range.min !== "" && mv < parseFloat(state.range.min)) return false;
+        if (state.range.max !== "" && mv > parseFloat(state.range.max)) return false;
       }
       if (state.q) {
         var attrs = p.attributes || {};
@@ -126,8 +138,27 @@
       html += "</div></div>";
     });
 
+    /* Numeric Resolution (MP) range filter — shown on tabs whose products carry a resolution */
+    var mps = pool.map(mpVal).filter(function (v) { return !isNaN(v); });
+    if (mps.length) {
+      var lo = Math.min.apply(null, mps), hi = Math.max.apply(null, mps);
+      if (state.range.min !== "" || state.range.max !== "") anyActive = true;
+      html += '<div class="fgroup">' +
+        '<button class="fgroup__head" aria-expanded="true" data-group="Resolution">' +
+        "<span>Resolution (MP)</span><span class=\"fgroup__chev\">⌃</span></button>" +
+        '<div class="fgroup__body">' +
+        '<div class="frange">' +
+        '<label class="frange__field"><span>From</span><input type="number" class="frange__in" inputmode="decimal" min="0" step="0.1" placeholder="' + lo + '" data-range="min" value="' + esc(state.range.min) + '"></label>' +
+        '<span class="frange__to">to</span>' +
+        '<label class="frange__field"><span>To</span><input type="number" class="frange__in" inputmode="decimal" min="0" step="0.1" placeholder="' + hi + '" data-range="max" value="' + esc(state.range.max) + '"></label>' +
+        "</div>" +
+        '<p class="frange__hint">Available in this category: ' + lo + " – " + hi + " MP</p>" +
+        "</div></div>";
+    }
+
     var activeCount = 0;
     for (var k in state.filters) activeCount += state.filters[k].size;
+    if (state.range.min !== "" || state.range.max !== "") activeCount++;
     if (activeCount) html = '<button class="filters__clear" id="clear-filters">Clear all filters (' + activeCount + ")</button>" + html;
 
     filtersEl.innerHTML = html || '<p class="text-dim" style="font-size:var(--t-sm)">No filters available for this category yet.</p>';
@@ -176,6 +207,7 @@
     if (!b) return;
     state.tab = b.dataset.tab;
     state.filters = {};
+    state.range = { min: "", max: "" };
     state.q = "";
     if (searchEl) searchEl.value = "";
     history.replaceState(null, "", "#" + state.tab);
@@ -202,8 +234,24 @@
     }
     if (e.target.id === "clear-filters") {
       for (var k in state.filters) state.filters[k].clear();
+      state.range = { min: "", max: "" };
       renderFilters(); renderGrid();
     }
+  });
+
+  /* Resolution range: filter live while typing (grid only, so the inputs keep focus),
+     re-render the sidebar on commit (change) to refresh counts + clear button */
+  filtersEl.addEventListener("input", function (e) {
+    var r = e.target.closest("[data-range]");
+    if (!r) return;
+    state.range[r.dataset.range] = r.value.trim();
+    renderGrid();
+  });
+  filtersEl.addEventListener("change", function (e) {
+    var r = e.target.closest("[data-range]");
+    if (!r) return;
+    state.range[r.dataset.range] = r.value.trim();
+    renderFilters(); renderGrid();
   });
 
   filtersEl.addEventListener("change", function (e) {
@@ -231,7 +279,7 @@
     var h = decodeURIComponent(location.hash.replace("#", ""));
     state.tab = db.tabs.some(function (t) { return t.id === h; }) ? h : (db.tabs.length ? db.tabs[0].id : null);
   }
-  window.addEventListener("hashchange", function () { applyHash(); state.filters = {}; renderAll(); });
+  window.addEventListener("hashchange", function () { applyHash(); state.filters = {}; state.range = { min: "", max: "" }; renderAll(); });
 
   applyHash();
   renderAll();
