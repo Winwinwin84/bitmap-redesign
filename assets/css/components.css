@@ -450,9 +450,9 @@ body.nav-open .nav-toggle .icon-close { display: block; }
   max-width: 15ch;
   text-transform: capitalize; /* each word's first letter uppercase */
 }
-.hero h1 .accent { color: var(--c-scan-700); }
+.hero h1 .accent, .hero .accent { color: var(--c-scan-700); }
 .hero .kicker { margin-bottom: var(--s-5); display: flex; }
-.hero__lead { margin-top: var(--s-5); max-width: 52ch; }
+.hero__lead { margin-top: var(--s-5); max-width: none; } /* full column width, no hanging indent */
 .hero__actions {
   display: flex;
   flex-wrap: wrap;
