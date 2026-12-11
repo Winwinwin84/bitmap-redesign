@@ -23,6 +23,15 @@
       return data;
     },
     reset: function () { localStorage.removeItem(KEY); },
-    hasLocal: function () { return !!localStorage.getItem(KEY); }
+    hasLocal: function () { return !!localStorage.getItem(KEY); },
+    /* A product may have one `image` or several in an `images` array. */
+    firstImage: function (p) {
+      if (Array.isArray(p.images) && p.images.length) return p.images[0];
+      return p.image || "";
+    },
+    imagesOf: function (p) {
+      if (Array.isArray(p.images) && p.images.length) return p.images.filter(Boolean);
+      return p.image ? [p.image] : [];
+    }
   };
 })();

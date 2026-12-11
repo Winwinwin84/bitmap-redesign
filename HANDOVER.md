@@ -50,9 +50,13 @@ specs/prices before launch.
   (hotlinking is blocked by their CDN with 403/404). Each product page also links
   to the official Hikrobot page (`ref` field). Image usage is per your distributor
   permission — keep that on file.
-- New optional product fields: `image` (local path or URL; falls back to the SVG
-  illustration if missing/broken) and `ref` (official vendor page link). Both are
-  editable in admin.html.
+- New optional product fields: `image` (local path or URL) and `ref` (official
+  vendor page link, kept in data but not rendered — product pages keep customers
+  on Bitmap's site). For multiple photos per model, add an `images` array
+  (or comma-several URLs in the admin "Image URL(s)" field): the product page
+  then auto-rotates the photos (pauses on hover / reduced-motion) and clicking
+  any photo opens a full-screen viewer (arrows/Esc supported). Cards and related
+  tiles always show the first image.
 - New filter groups on Cameras: Colour, Shutter, Ingress Rating.
 - Re-run pipeline (if you want newer models later): the harvest script pattern is
   list API `VisionProductContent?firstModuleId=78&secondaryModuleId=145&page=1&size=50`

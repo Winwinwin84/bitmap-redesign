@@ -162,7 +162,7 @@
     }).join("") || '<option value="">— no sub-categories yet —</option>';
     form.elements.badge.value = p.badge || "";
     form.elements.price.value = p.price || "";
-    form.elements.image.value = p.image || "";
+    form.elements.image.value = (Array.isArray(p.images) && p.images.length ? p.images : (p.image ? [p.image] : [])).join(", ");
     form.elements.ref.value = p.ref || "";
     form.elements.description.value = p.description || "";
     form.elements.pros.value = (p.pros || []).join("\n");
@@ -189,16 +189,18 @@
       var v = row.querySelector("[data-av]").value.trim();
       if (k && v) attrs[k] = v;
     });
+    var imgList = f.image.value.split(",").map(function (s) { return s.trim(); }).filter(Boolean);
     var data = {
       name: f.name.value.trim(), brand: f.brand.value.trim() || "Bitmap Select",
       tab: f.tab.value, sub: f.sub.value, badge: f.badge.value.trim(),
-      price: f.price.value.trim(), art: p.art || "",
-      image: f.image.value.trim(), ref: f.ref.value.trim(),
+      price: f.price.value.trim(),
+      image: imgList[0] || "", ref: f.ref.value.trim(),
       description: f.description.value.trim(),
       attributes: attrs,
       pros: f.pros.value.split("\n").map(function (s) { return s.trim(); }).filter(Boolean),
       cons: f.cons.value.split("\n").map(function (s) { return s.trim(); }).filter(Boolean)
     };
+    if (imgList.length > 1) data.images = imgList;
     if (editingId === "new") {
       data.id = uniqueSlug(slugify(data.brand + " " + data.name));
       db.products.push(data);
