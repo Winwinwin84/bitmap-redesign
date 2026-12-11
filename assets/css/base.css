@@ -115,13 +115,6 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   text-transform: uppercase;
   color: var(--c-scan-700);
 }
-.kicker::before {
-  content: "";
-  width: 1.75rem;
-  height: 1px;
-  background: currentColor;
-  opacity: 0.7;
-}
 
 .display-xl { font-size: var(--t-display-xl); line-height: var(--lh-tight); font-weight: 700; letter-spacing: -0.025em; }
 .display-l  { font-size: var(--t-display-l); line-height: 1.06; font-weight: 700; }
