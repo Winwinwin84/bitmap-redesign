@@ -410,6 +410,8 @@ body.nav-open .nav-toggle .icon-close { display: block; }
   border-block: 1px solid var(--c-mist-200);
   background: var(--c-white);
 }
+/* When the bar is the first element on the page, clear the fixed nav */
+.family-bar--start { margin-top: var(--nav-h); }
 .family-bar__inner {
   display: flex;
   align-items: center;
