@@ -88,10 +88,10 @@
   --nav-h: 4.25rem;
 
   /* ---- Radii (Apple likes generous rounds) ---- */
-  --r-sm: 6px;
-  --r-md: 10px;
-  --r-lg: 18px;
-  --r-xl: 26px;
+  --r-sm: 3px;
+  --r-md: 5px;
+  --r-lg: 9px;
+  --r-xl: 13px;
   --r-full: 999px;
 
   /* ---- Shadows: soft, low, grey ---- */

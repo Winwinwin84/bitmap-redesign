@@ -208,7 +208,7 @@
   position: absolute;
   left: 0; right: 0; bottom: -4px;
   height: 2px;
-  border-radius: 2px;
+  border-radius: 1px;
   background: var(--c-scan-600);
 }
 .nav-cta { margin-left: var(--s-3); }
@@ -512,7 +512,7 @@ body.nav-open .nav-toggle .icon-close { display: block; }
 }
 .viewport__part {
   position: absolute;
-  border-radius: 6px;
+  border-radius: 3px;
   background: linear-gradient(145deg, #22303f, #16202c);
   border: 1px solid var(--c-ink-600);
 }
@@ -713,7 +713,7 @@ body.nav-open .nav-toggle .icon-close { display: block; }
   left: 0; top: 0.85em;
   width: 8px; height: 8px;
   border: 1.5px solid var(--c-scan-600);
-  border-radius: 2px;
+  border-radius: 1px;
 }
 
 /* --------------------------------------------------------------------------
@@ -1007,7 +1007,7 @@ body.nav-open .nav-toggle .icon-close { display: block; }
   width: 10px;
   height: 10px;
   border: 1.5px solid var(--c-scan-600);
-  border-radius: 2px;
+  border-radius: 1px;
 }
 
 /* ==========================================================================
