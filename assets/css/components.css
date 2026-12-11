@@ -377,7 +377,7 @@ body.nav-open .nav-toggle .icon-close { display: block; }
 
 /* Simple catalogue grid: Products menu lists only the product categories */
 .mega__cats {
-  grid-template-columns: repeat(5, minmax(0, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 0 var(--s-6);
   padding-block: var(--s-6);
 }
