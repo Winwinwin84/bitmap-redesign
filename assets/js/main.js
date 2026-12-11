@@ -132,3 +132,16 @@
     });
   }
 })();
+
+/* ------------------------------------------------------------------
+   WhatsApp team bubbles (KL / Penang / Singapore): shipped defaults from
+   assets/data/whatsapp.js, overridden by admin edits in localStorage.
+   ------------------------------------------------------------------ */
+(function () {
+  var nums = Object.assign({}, window.BITMAP_WHATSAPP || {});
+  try { Object.assign(nums, JSON.parse(localStorage.getItem("bitmap-whatsapp") || "{}")); } catch (e) { /* ignore */ }
+  document.querySelectorAll(".nav-wa[data-wa]").forEach(function (a) {
+    var n = String(nums[a.getAttribute("data-wa")] || "").replace(/[^\d]/g, "");
+    if (n) a.href = "https://wa.me/" + n;
+  });
+})();

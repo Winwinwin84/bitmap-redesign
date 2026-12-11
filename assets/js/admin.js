@@ -40,7 +40,7 @@
   }
 
   /* ---------------- Section switching ---------------- */
-  var sections = { categories: null, products: null, attrs: null, publish: null };
+  var sections = { categories: null, products: null, attrs: null, site: null, publish: null };
   document.querySelectorAll(".adm-nav button").forEach(function (b) {
     b.addEventListener("click", function () {
       document.querySelectorAll(".adm-nav button").forEach(function (x) { x.classList.remove("is-active"); x.setAttribute("aria-selected", "false"); });
@@ -50,6 +50,32 @@
       });
     });
   });
+
+  /* ================= SITE: WhatsApp team numbers ================= */
+  var WA_KEY = "bitmap-whatsapp";
+  (function initWa() {
+    var nums = Object.assign({}, window.BITMAP_WHATSAPP || {});
+    try { Object.assign(nums, JSON.parse(localStorage.getItem(WA_KEY) || "{}")); } catch (e) { /* ignore */ }
+    ["kl", "pg", "sg"].forEach(function (k) { document.getElementById("wa-" + k).value = nums[k] || ""; });
+    document.getElementById("wa-save").addEventListener("click", function () {
+      var nums = {}, bad = [];
+      ["kl", "pg", "sg"].forEach(function (k) {
+        var raw = document.getElementById("wa-" + k).value;
+        var digits = raw.replace(/[^\d]/g, "");
+        nums[k] = digits;
+        if (raw.trim() && digits.length < 8) bad.push(k.toUpperCase());
+      });
+      var hint = document.getElementById("wa-hint");
+      if (bad.length) {
+        hint.style.color = "var(--c-scan-700)";
+        hint.textContent = "These look too short: " + bad.join(", ") + " — nothing was saved.";
+        return;
+      }
+      localStorage.setItem(WA_KEY, JSON.stringify(nums));
+      hint.style.color = "";
+      hint.textContent = "Saved — the bubbles now use these numbers in this browser. To publish site-wide, send them to your developer for assets/data/whatsapp.js.";
+    });
+  })();
 
   /* ================= CATEGORIES ================= */
   function renderCategories() {

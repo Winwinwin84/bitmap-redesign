@@ -51,6 +51,7 @@
       <button class="is-active" data-section="categories" role="tab" aria-selected="true">Categories</button>
       <button data-section="products" role="tab" aria-selected="false">Products</button>
       <button data-section="attrs" role="tab" aria-selected="false">Attributes &amp; filters</button>
+      <button data-section="site" role="tab" aria-selected="false">Site</button>
       <button data-section="publish" role="tab" aria-selected="false">Publish</button>
     </nav>
 
@@ -122,6 +123,23 @@
     </section>
 
     <!-- ============ PUBLISH ============ -->
+    <section class="adm-sec" id="adm-site" role="tabpanel" hidden>
+      <h2>Site settings</h2>
+      <p class="adm-note" style="margin-top:0">WhatsApp numbers for the chat bubbles in the top bar — digits only,
+        with country code (e.g. <code>60173319898</code>, Singapore <code>65…</code>). Saved in this browser;
+        to publish for everyone, send the saved numbers to your developer for
+        <code>assets/data/whatsapp.js</code>.</p>
+      <div style="max-width:420px;margin-top:var(--s-5)">
+        <div class="field"><label for="wa-kl">Kuala Lumpur team</label><input class="field__in" id="wa-kl" type="text" inputmode="tel" placeholder="60173319898"></div>
+        <div class="field"><label for="wa-pg">Penang team</label><input class="field__in" id="wa-pg" type="text" inputmode="tel" placeholder="60173319898"></div>
+        <div class="field"><label for="wa-sg">Singapore team</label><input class="field__in" id="wa-sg" type="text" inputmode="tel" placeholder="6591234567"></div>
+        <div class="adm-actions" style="margin-top:var(--s-5)">
+          <button class="btn btn--primary" id="wa-save" type="button">Save numbers</button>
+        </div>
+        <p class="adm-hint" id="wa-hint"></p>
+      </div>
+    </section>
+
     <section class="adm-sec" id="adm-publish" role="tabpanel" hidden>
       <h2>Publish your changes</h2>
       <p class="adm-note" style="margin-top:0">This admin saves to your browser only. Export produces the exact
@@ -140,6 +158,7 @@
 
 <script src="assets/data/catalog.js"></script>
 <script src="assets/js/catalog-store.js"></script>
+<script src="assets/data/whatsapp.js"></script>
 <script src="assets/js/admin.js"></script>
 </body>
 </html>
