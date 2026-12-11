@@ -207,6 +207,18 @@
   display: flex;
   align-items: center;
   gap: clamp(1rem, 2.4vw, 2.25rem);
+  position: relative;
+}
+/* faint vertical separator between the wordmark and the nav links */
+.nav-links::before {
+  content: "";
+  position: absolute;
+  left: calc(-1 * var(--s-5) / 2 - 0.5px);
+  top: 50%;
+  transform: translateY(-50%);
+  width: 1px;
+  height: 22px;
+  background: var(--c-mist-200);
 }
 .nav-links a {
   position: relative;
@@ -267,6 +279,7 @@ body.nav-open .nav-toggle .icon-close { display: block; }
 
 @media (max-width: 1020px) {
   .nav-toggle { display: inline-flex; }
+  .nav-links::before { display: none; }
   .nav-links {
     position: fixed;
     top: var(--nav-h);
