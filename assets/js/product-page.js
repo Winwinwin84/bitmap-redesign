@@ -28,7 +28,7 @@
 
   var price = p.price
     ? '<p class="pdp__price">' + esc(p.price) + "</p>"
-    : '<p class="pdp__price pdp__price--quote">Request a quote</p>';
+    : '<p class="pdp__price pdp__price--quote">Price on application</p>';
 
   var specRows = Object.keys(p.attributes || {}).map(function (k) {
     return "<tr><th>" + esc(k) + "</th><td>" + esc(p.attributes[k]) + "</td></tr>";
@@ -77,7 +77,6 @@
     price +
     '<div class="pdp__actions">' +
     '<a class="btn btn--primary btn--lg" href="contact.html?product=' + encodeURIComponent(p.name) + '">Request a quote <span class="arrow">→</span></a>' +
-    '<a class="btn btn--ghost-light btn--lg" href="mailto:sales@bitmap.com.my?subject=' + encodeURIComponent("Enquiry: " + p.name) + '">Email sales</a>' +
     "</div></div></div>" +
     '<div class="pdp-tabs" role="tablist" aria-label="Product information">' +
     '<button class="pdp-tab is-active" role="tab" id="pdp-tab-specs" aria-selected="true" aria-controls="pdp-panel-specs">Specifications</button>' +
