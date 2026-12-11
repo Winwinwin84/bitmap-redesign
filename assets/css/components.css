@@ -1144,7 +1144,8 @@ body.nav-open .nav-toggle .icon-close { display: block; }
   font-size: var(--t-sm);
   color: var(--on-light-dim);
 }
-.shop__toolbar select {
+.shop__toolbar select,
+.shop__toolbar input[type="search"] {
   padding: 0.45em 0.7em;
   border: 1px solid var(--c-mist-300);
   border-radius: var(--r-md);
@@ -1152,6 +1153,9 @@ body.nav-open .nav-toggle .icon-close { display: block; }
   font-size: var(--t-sm);
   color: var(--c-mist-900);
 }
+.shop__toolbar input[type="search"] { width: 190px; }
+.shop__toolbar input[type="search"]::placeholder { color: var(--c-mist-500); }
+.shop__tools { display: flex; align-items: center; gap: var(--s-5); flex-wrap: wrap; }
 .shop__grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(255px, 1fr));

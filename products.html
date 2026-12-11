@@ -94,13 +94,18 @@
   <div class="shop__main">
     <div class="shop__toolbar">
       <p id="result-count" aria-live="polite">&nbsp;</p>
-      <label>Sort
-        <select id="sort-select">
-          <option value="featured">Featured</option>
-          <option value="az">Name A–Z</option>
-          <option value="brand">Brand</option>
-        </select>
-      </label>
+      <div class="shop__tools">
+        <label>Search
+          <input type="search" id="product-search" placeholder="Model, brand…" autocomplete="off">
+        </label>
+        <label>Sort
+          <select id="sort-select">
+            <option value="featured">Featured</option>
+            <option value="az">Name A–Z</option>
+            <option value="brand">Brand</option>
+          </select>
+        </label>
+      </div>
     </div>
     <div class="shop__grid" id="product-grid"></div>
     <div class="shop-empty" id="empty-state" hidden>

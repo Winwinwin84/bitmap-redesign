@@ -8,7 +8,8 @@
     filters: {},          // groupKey -> Set of values
     groupSearch: {},      // groupKey -> search string
     expanded: {},         // groupKey -> bool (show more)
-    sort: "featured"
+    sort: "featured",
+    q: ""                 // free-text search within the tab
   };
 
   var tabsEl = document.getElementById("cat-tabs");
@@ -18,6 +19,7 @@
   var emptyEl = document.getElementById("empty-state");
   var blurbEl = document.getElementById("tab-blurb");
   var sortEl = document.getElementById("sort-select");
+  var searchEl = document.getElementById("product-search");
 
   function esc(s) {
     return String(s == null ? "" : s).replace(/[&<>"]/g, function (c) {
@@ -33,7 +35,7 @@
     return key === "Brand" ? p.brand : (p.attributes || {})[key];
   }
 
-  /* Products matching filters, optionally ignoring one group (for counts) */
+  /* Products matching filters + free-text search, optionally ignoring one group (for counts) */
   function matches(products, ignoreGroup) {
     return products.filter(function (p) {
       for (var key in state.filters) {
@@ -42,6 +44,16 @@
         if (!sel || !sel.size) continue;
         var val = attrVal(p, key);
         if (!val || !sel.has(val)) return false;
+      }
+      if (state.q) {
+        var attrs = p.attributes || {};
+        var parts = [p.name, p.brand, p.sub, p.description];
+        for (var k in attrs) parts.push(attrs[k]);
+        var hay = parts.join(" ").toLowerCase();
+        var words = state.q.split(/\s+/);
+        for (var w = 0; w < words.length; w++) {
+          if (hay.indexOf(words[w]) === -1) return false;
+        }
       }
       return true;
     });
@@ -166,8 +178,16 @@
     if (!b) return;
     state.tab = b.dataset.tab;
     state.filters = {};
+    state.q = "";
+    if (searchEl) searchEl.value = "";
     history.replaceState(null, "", "#" + state.tab);
     renderAll();
+  });
+
+  if (searchEl) searchEl.addEventListener("input", function () {
+    state.q = searchEl.value.trim().toLowerCase();
+    renderFilters();
+    renderGrid();
   });
 
   filtersEl.addEventListener("click", function (e) {

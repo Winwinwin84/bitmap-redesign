@@ -40,6 +40,11 @@ if that tab's products carry the attribute (Cameras → Interface; Lighting → 
 Type/Colour; Lenses → Mount). Sample products are realistic placeholders — verify
 specs/prices before launch.
 
+**Search box (beside Sort)**: free-text AND-search within the current tab — every
+space-separated word must appear in the product's name, brand, series, attributes
+or description. It narrows the grid, the result count and the filter counts
+together; it resets when you switch category tabs.
+
 ### Shop categories = Hikrobot taxonomy (restructured 2026-12-11)
 
 - The shop now has **15 category tabs** mirroring Hikrobot's product taxonomy plus
