@@ -459,6 +459,8 @@ body.nav-open .nav-toggle .icon-close { display: block; }
   gap: var(--s-4);
   margin-top: var(--s-7);
 }
+/* stretch the two buttons to fill the full column width (up to the right edge of the h1) */
+.hero__actions .btn { flex: 1 1 auto; }
 .hero__meta {
   display: flex;
   flex-wrap: wrap;
