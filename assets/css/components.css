@@ -1107,7 +1107,7 @@ body.nav-open .nav-toggle .icon-close { display: block; }
 .shop-head {
   background: var(--c-mist-50);
   border-bottom: 1px solid var(--c-mist-200);
-  padding-top: calc(var(--nav-h) + clamp(2rem, 4vw, 3rem));
+  padding-top: calc(var(--nav-h) + clamp(0.6rem, 1.2vw, 0.9rem));
   padding-bottom: var(--s-5);
 }
 .shop-head h1 { font-size: var(--t-display-m); }
