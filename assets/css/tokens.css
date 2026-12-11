@@ -1,40 +1,39 @@
 /* ==========================================================================
-   Bitmap Engineering — Design Tokens
-   A precise, technical design language: deep instrument-black surfaces,
-   one electric "scan" accent, grotesk display type, generous rhythm.
+   Bitmap Engineering — Design Tokens (v3, light-first)
+   Apple-inspired light aesthetic: white / #f5f5f7 surfaces, near-black ink,
+   one deep teal accent, generous whitespace. Dark is reserved for the hero
+   "device screen" and the single deep-teal closing band.
    ========================================================================== */
 
 :root {
-  /* ---- Color: neutrals (cool, slightly blue-shifted) ---- */
-  --c-ink-950: #05080d;   /* page base (darkest) */
-  --c-ink-900: #0a0f16;   /* primary dark surface */
-  --c-ink-850: #0e141d;
-  --c-ink-800: #131b26;   /* raised dark panel */
-  --c-ink-700: #1c2634;   /* borders on dark */
-  --c-ink-600: #2a3648;   /* stronger borders */
-
-  --c-mist-50:  #f7f9fb;  /* light page base */
-  --c-mist-100: #eef2f6;
-  --c-mist-200: #e2e8f0;
-  --c-mist-300: #cbd5e1;
-  --c-mist-500: #64748b;  /* secondary text on light */
-  --c-mist-700: #334155;  /* body text on light */
-  --c-mist-900: #0f172a;  /* headings on light */
-
+  /* ---- Color: Apple-style light neutrals ---- */
   --c-white: #ffffff;
+  --c-mist-50:  #f5f5f7;  /* Apple's signature section grey */
+  --c-mist-100: #ececf0;
+  --c-mist-200: #e8e8ed;  /* card borders */
+  --c-mist-300: #d2d2d7;  /* stronger borders / inputs */
+  --c-mist-400: #a1a1a6;
+  --c-mist-500: #6e6e73;  /* secondary text */
+  --c-mist-700: #404045;  /* body text */
+  --c-mist-900: #1d1d1f;  /* headings / primary text */
 
-  /* ---- Color: accent — "scan cyan" (machine-vision reticle glow) ---- */
+  /* Ink (kept for the hero viewport "device screen" + deep band) */
+  --c-ink-950: #05080d;
+  --c-ink-900: #0a0f16;
+  --c-ink-850: #0e141d;
+  --c-ink-800: #131b26;
+  --c-ink-700: #1c2634;
+  --c-ink-600: #2a3648;
+
+  /* ---- Color: accent — deep teal (AA on white) + bright scan cyan for dark surfaces ---- */
   --c-scan-300: #7dfff2;
   --c-scan-400: #3dfce8;
-  --c-scan-500: #14e3cf;   /* primary accent */
-  --c-scan-600: #0bbfae;
-  --c-scan-700: #0f766e;   /* AA-safe teal for small text on light */
+  --c-scan-500: #14e3cf;
+  --c-scan-600: #0d9488;   /* graphic accent on light (icons, frames) */
+  --c-scan-700: #0f766e;   /* text/CTA accent on light — AA safe */
+  --c-scan-800: #0b5f58;   /* hover */
+  --c-teal-950: #134e4a;   /* deep band gradient end */
 
-  /* Secondary signal — amber, used sparingly (badges, highlights) */
-  --c-amber-400: #fbbf24;
-
-  /* Semantic */
-  --c-link-on-dark: var(--c-scan-400);
   --c-link-on-light: #0f766e;
 
   /* ---- Typography ---- */
@@ -42,24 +41,24 @@
   --f-body: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
   --f-mono: "IBM Plex Mono", "SFMono-Regular", ui-monospace, "Consolas", monospace;
 
-  /* Fluid type scale (clamp: min, preferred, max) */
-  --t-display-xl: clamp(3rem, 8.2vw, 6.5rem);     /* ~48→104 hero */
-  --t-display-l:  clamp(2.4rem, 5.6vw, 4.5rem);   /* ~38→72 section heroes */
-  --t-display-m:  clamp(2rem, 4vw, 3rem);         /* ~32→48 */
-  --t-h2:         clamp(1.6rem, 2.6vw, 2.25rem);  /* ~26→36 */
-  --t-h3:         clamp(1.25rem, 1.8vw, 1.5rem);  /* ~20→24 */
-  --t-h4:         1.125rem;                        /* 18 */
-  --t-lead:       clamp(1.0625rem, 1.4vw, 1.25rem);/* ~17→20 */
-  --t-body:       1rem;                            /* 16 */
-  --t-sm:         0.875rem;                        /* 14 */
-  --t-xs:         0.75rem;                         /* 12 */
-  --t-kicker:     0.75rem;                         /* 12, mono, tracked */
+  /* Fluid type scale */
+  --t-display-xl: clamp(3rem, 8.2vw, 6.5rem);     /* hero */
+  --t-display-l:  clamp(2.4rem, 5.6vw, 4.5rem);   /* section heroes */
+  --t-display-m:  clamp(2rem, 4vw, 3rem);
+  --t-h2:         clamp(1.75rem, 2.8vw, 2.4rem);
+  --t-h3:         clamp(1.25rem, 1.8vw, 1.5rem);
+  --t-h4:         1.125rem;
+  --t-lead:       clamp(1.0625rem, 1.4vw, 1.3125rem); /* 17→21, Apple body size */
+  --t-body:       1.0625rem;                          /* 17px like Apple */
+  --t-sm:         0.9375rem;                          /* 15 */
+  --t-xs:         0.8125rem;                          /* 13 */
+  --t-kicker:     0.75rem;
 
-  --lh-tight: 1.04;
-  --lh-snug: 1.2;
-  --lh-body: 1.65;
+  --lh-tight: 1.06;
+  --lh-snug: 1.14;
+  --lh-body: 1.6;
 
-  --tracking-display: -0.03em;
+  --tracking-display: -0.018em;  /* Apple uses a restrained −0.009…−0.015em */
   --tracking-kicker: 0.22em;
 
   /* ---- Spacing scale (4px base) ---- */
@@ -74,28 +73,27 @@
   --s-9: 6rem;
   --s-10: 8rem;
 
-  /* Section rhythm */
-  --section-y: clamp(4.5rem, 9vw, 8rem);
-  --section-y-sm: clamp(3rem, 6vw, 5rem);
+  --section-y: clamp(5rem, 10vw, 8.5rem);      /* airier, Apple-like */
+  --section-y-sm: clamp(3.25rem, 6vw, 5.5rem);
 
   /* ---- Layout ---- */
-  --container: 76rem;          /* 1216px */
-  --container-narrow: 56rem;   /* 896px */
+  --container: 76rem;
+  --container-narrow: 56rem;
   --gutter: clamp(1.25rem, 4vw, 2.5rem);
   --nav-h: 4.25rem;
 
-  /* ---- Radii ---- */
-  --r-sm: 4px;
-  --r-md: 8px;
-  --r-lg: 14px;
-  --r-xl: 22px;
+  /* ---- Radii (Apple likes generous rounds) ---- */
+  --r-sm: 6px;
+  --r-md: 10px;
+  --r-lg: 18px;
+  --r-xl: 26px;
   --r-full: 999px;
 
-  /* ---- Shadows / glows ---- */
-  --shadow-card: 0 1px 2px rgba(15, 23, 42, 0.06), 0 8px 24px rgba(15, 23, 42, 0.07);
-  --shadow-card-hover: 0 2px 4px rgba(15, 23, 42, 0.08), 0 16px 40px rgba(15, 23, 42, 0.12);
-  --shadow-pop: 0 24px 64px rgba(2, 6, 12, 0.55);
-  --glow-scan: 0 0 0 1px rgba(20, 227, 207, 0.35), 0 0 32px rgba(20, 227, 207, 0.14);
+  /* ---- Shadows: soft, low, grey ---- */
+  --shadow-card: 0 1px 2px rgba(29, 29, 31, 0.04), 0 6px 20px rgba(29, 29, 31, 0.06);
+  --shadow-card-hover: 0 2px 6px rgba(29, 29, 31, 0.06), 0 18px 44px rgba(29, 29, 31, 0.12);
+  --shadow-pop: 0 30px 70px rgba(29, 29, 31, 0.22);
+  --glow-scan: 0 0 0 1px rgba(15, 118, 110, 0.3), 0 8px 24px rgba(15, 118, 110, 0.18);
 
   /* ---- Motion ---- */
   --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
@@ -105,14 +103,11 @@
   --dur-slow: 640ms;
 
   /* ---- Borders ---- */
-  --border-dark: 1px solid var(--c-ink-700);
   --border-light: 1px solid var(--c-mist-200);
-}
 
-/* Dark-context element defaults used across both themes */
-:root {
-  --on-dark: #e6edf5;
-  --on-dark-dim: #93a4b8;
+  /* ---- Semantic text ---- */
   --on-light: var(--c-mist-700);
   --on-light-dim: var(--c-mist-500);
+  --on-dark: #e6edf5;
+  --on-dark-dim: #93a4b8;
 }

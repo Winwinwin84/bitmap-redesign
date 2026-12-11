@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Bitmap Engineering — Base: reset, typography, layout, motion primitives
+   Bitmap Engineering — Base (v3 light): reset, typography, layout, motion
    ========================================================================== */
 
 *, *::before, *::after { box-sizing: border-box; }
@@ -25,8 +25,8 @@ body {
   font-family: var(--f-body);
   font-size: var(--t-body);
   line-height: var(--lh-body);
-  color: var(--on-light);
-  background: var(--c-mist-50);
+  color: var(--c-mist-900);
+  background: var(--c-white);
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
 }
@@ -42,15 +42,16 @@ h1, h2, h3, h4, h5 {
   font-weight: 600;
   letter-spacing: var(--tracking-display);
   line-height: var(--lh-snug);
+  color: var(--c-mist-900);
   text-wrap: balance;
 }
 p { margin: 0; text-wrap: pretty; }
 ul, ol { margin: 0; padding: 0; list-style: none; }
 
-::selection { background: var(--c-scan-500); color: var(--c-ink-950); }
+::selection { background: var(--c-scan-600); color: #fff; }
 
 :focus-visible {
-  outline: 2px solid var(--c-scan-500);
+  outline: 2px solid var(--c-scan-700);
   outline-offset: 3px;
   border-radius: 2px;
 }
@@ -61,7 +62,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   top: -100px;
   z-index: 200;
   padding: var(--s-3) var(--s-5);
-  background: var(--c-ink-950);
+  background: var(--c-mist-900);
   color: var(--c-white);
   border-radius: var(--r-md);
   text-decoration: none;
@@ -84,22 +85,9 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .section { padding-block: var(--section-y); }
 .section--sm { padding-block: var(--section-y-sm); }
 
-.theme-dark {
-  background: var(--c-ink-900);
-  color: var(--on-dark);
-}
-.theme-dark h1, .theme-dark h2, .theme-dark h3, .theme-dark h4 { color: var(--c-white); }
-
-.theme-darker {
-  background: var(--c-ink-950);
-  color: var(--on-dark);
-}
-.theme-darker h1, .theme-darker h2, .theme-darker h3, .theme-darker h4 { color: var(--c-white); }
-
-.theme-light { background: var(--c-mist-50); color: var(--on-light); }
-.theme-light h1, .theme-light h2, .theme-light h3, .theme-light h4 { color: var(--c-mist-900); }
+/* Light-first themes: white ↔ Apple grey */
 .theme-white { background: var(--c-white); color: var(--on-light); }
-.theme-white h1, .theme-white h2, .theme-white h3, .theme-white h4 { color: var(--c-mist-900); }
+.theme-light { background: var(--c-mist-50); color: var(--on-light); }
 
 /* --------------------------------------------------------------------------
    Type helpers
@@ -123,9 +111,8 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   background: currentColor;
   opacity: 0.7;
 }
-.theme-dark .kicker, .theme-darker .kicker { color: var(--c-scan-400); }
 
-.display-xl { font-size: var(--t-display-xl); line-height: var(--lh-tight); font-weight: 700; letter-spacing: -0.035em; }
+.display-xl { font-size: var(--t-display-xl); line-height: var(--lh-tight); font-weight: 700; letter-spacing: -0.025em; }
 .display-l  { font-size: var(--t-display-l); line-height: 1.06; font-weight: 700; }
 .display-m  { font-size: var(--t-display-m); }
 .h2 { font-size: var(--t-h2); }
@@ -136,17 +123,23 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   font-size: var(--t-lead);
   line-height: 1.6;
   color: var(--on-light);
-  max-width: 42ch;
+  max-width: 46ch;
 }
-.theme-dark .lead, .theme-darker .lead { color: var(--on-dark-dim); }
 
 .text-dim { color: var(--on-light-dim); }
-.theme-dark .text-dim, .theme-darker .text-dim { color: var(--on-dark-dim); }
 
 .mono { font-family: var(--f-mono); }
 
-.accent { color: var(--c-scan-500); }
-.theme-dark .accent, .theme-darker .accent { color: var(--c-scan-400); }
+.accent { color: var(--c-scan-700); }
+
+/* Centered section header (Apple pattern) */
+.section-head--center {
+  margin-inline: auto;
+  text-align: center;
+  max-width: 66ch;
+}
+.section-head--center .kicker { justify-content: center; }
+.section-head--center .lead { margin-inline: auto; }
 
 /* --------------------------------------------------------------------------
    Grid primitives
@@ -166,7 +159,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 }
 
 /* --------------------------------------------------------------------------
-   Scroll reveal (progressive enhancement; .no-js shows everything)
+   Scroll reveal (progressive enhancement; no-JS shows everything)
    -------------------------------------------------------------------------- */
 
 html.js [data-reveal] {
@@ -187,36 +180,32 @@ html.js [data-reveal].is-visible {
 }
 
 /* --------------------------------------------------------------------------
-   Decorative: technical grid + scanline backgrounds
+   Decorative: technical grid + soft glow (light tints)
    -------------------------------------------------------------------------- */
 
-.bg-grid {
-  position: relative;
-}
+.bg-grid { position: relative; }
 .bg-grid::before {
   content: "";
   position: absolute;
   inset: 0;
   pointer-events: none;
   background-image:
-    linear-gradient(rgba(148, 163, 184, 0.07) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(148, 163, 184, 0.07) 1px, transparent 1px);
+    linear-gradient(rgba(29, 29, 31, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(29, 29, 31, 0.05) 1px, transparent 1px);
   background-size: 56px 56px;
   mask-image: radial-gradient(ellipse 90% 80% at 50% 0%, black 30%, transparent 75%);
   -webkit-mask-image: radial-gradient(ellipse 90% 80% at 50% 0%, black 30%, transparent 75%);
 }
 
-.bg-glow {
-  position: relative;
-}
+.bg-glow { position: relative; }
 .bg-glow::after {
   content: "";
   position: absolute;
   inset: 0;
   pointer-events: none;
   background:
-    radial-gradient(600px 340px at 78% 12%, rgba(20, 227, 207, 0.10), transparent 65%),
-    radial-gradient(720px 420px at 12% 88%, rgba(56, 130, 246, 0.07), transparent 65%);
+    radial-gradient(640px 360px at 80% 8%, rgba(13, 148, 136, 0.07), transparent 65%),
+    radial-gradient(720px 420px at 8% 92%, rgba(13, 148, 136, 0.05), transparent 65%);
 }
 
 /* Reticle corner-brackets — the core Bitmap motif (camera focus frame) */
@@ -227,8 +216,9 @@ html.js [data-reveal].is-visible {
   position: absolute;
   width: 18px;
   height: 18px;
-  border: 2px solid var(--c-scan-500);
+  border: 2px solid var(--c-scan-600);
   pointer-events: none;
+  z-index: 1;
 }
 .reticle::before { top: -1px; left: -1px; border-right: 0; border-bottom: 0; }
 .reticle::after  { bottom: -1px; right: -1px; border-left: 0; border-top: 0; }

@@ -20,15 +20,22 @@ HTML/CSS/JS with a token-based design system:
 
 ## Key design decisions
 
-1. **"Instrument panel" concept.** Deep ink surfaces + one scan-cyan accent + monospace
-   HUD micro-labels + camera-reticle corner brackets (the brand motif, used in the logo,
-   hero viewport, card hover frames and section kickers). Chosen to sit next to
-   Basler/Hikrobotics without copying their light-corporate look.
+0. **v3 light pivot (per client feedback).** The original dark "instrument panel"
+   direction was judged "too dark"; the client asked for a light, Apple-like feel.
+   I measured apple.com/my subpages live and re-skinned the site: white + `#f5f5f7`
+   section tiles, `#1d1d1f` ink, 17px body, deep-teal accent (`#0f766e` text /
+   `#0d9488` graphics, AA-safe), light translucent nav, light grey footer. Dark
+   survives only as the hero "device screen" and one deep-teal closing band per page.
+   Full token table in `research/benchmark-analysis.md`; rationale in `DESIGN-NOTES.md`.
+1. **"Instrument panel" concept (structure retained).** Monospace HUD micro-labels +
+   camera-reticle corner brackets remain the brand motif (logo, hero viewport, card
+   hover frames, section kickers); the hero "inspection viewport" is now a dark
+   monitor sitting on a light page — the product itself is the dark object.
 2. **Hybrid positioning is the spine.** Hero says "components *and* systems"; a dedicated
    "hybrid advantage" split section on the homepage states it in one sentence; the footer
    repeats it. Success criterion #2 is addressed head-on.
-3. **Apple-style rhythm, Basler structure.** Alternating dark/light full-bleed sections,
-   one idea each; product-family bar under the hero (Basler pattern); rigid card anatomy
+3. **Apple-style rhythm, Basler structure.** Alternating white/`#f5f5f7` full-bleed
+   sections, one idea each; product-family bar under the hero (Basler pattern); rigid card anatomy
    (Xiaomi discipline); trust built from verifiable facts only (SSM no., dates, offices).
 4. **All visuals are generated** (CSS/SVG): hero "inspection viewport" with scanline +
    target-lock animation, 10 hand-drawn category line-art icons, schematic map
@@ -39,9 +46,10 @@ HTML/CSS/JS with a token-based design system:
 
 ## QA performed (and results)
 
-- **Lighthouse on all 5 pages: 100 / 100 / 100** (a11y / best-practices / SEO). Two
-  contrast failures and a heading-order issue found in pass 1 were fixed (AA-safe teal
-  `#0f766e` for small text on light; footer h4→h3; button specificity vs nav links).
+- **Lighthouse on all 5 pages: 100 / 100 / 100** (a11y / best-practices / SEO), re-verified
+  after the v3 light pivot (two light-theme contrast regressions found and fixed:
+  footer `#86868b`→`#5f5f64`, badge `#0f766e`→`#0b5f58`). Earlier fixes: AA-safe teal
+  `#0f766e` for small text on light; footer h4→h3; button specificity vs nav links.
 - **Responsive:** verified programmatically at 375/768/1024/1440 — zero horizontal
   overflow on every page; grids collapse 4→2→1; nav switches to hamburger ≤900px.
 - **Interactions verified in-browser:** mobile menu open/close + aria state, contact

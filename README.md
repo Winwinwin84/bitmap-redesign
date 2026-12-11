@@ -31,10 +31,14 @@ HANDOVER.md                 state of the site, open questions, next steps
 
 ## Design language
 
-Dark "instrument panel" aesthetic (Basler/Hikrobotics territory) with Apple-style
-whitespace rhythm and alternating light/dark section tiles. Accent: scan-cyan
-`#14e3cf`. Type: Space Grotesk / Inter / IBM Plex Mono (Google Fonts, graceful
-system fallback offline). Motif: camera-focus reticle brackets, HUD micro-labels.
+Light, Apple-inspired aesthetic: white and `#f5f5f7` alternating section tiles,
+near-black ink (`#1d1d1f`), generous whitespace, one restrained deep-teal accent
+(`#0f766e` text/CTA, `#0d9488` graphics — both AA-safe on white). The dark hero
+"inspection viewport" reads as a device screen on a light page; a single deep-teal
+gradient band closes each page. Type: Space Grotesk / Inter / IBM Plex Mono
+(Google Fonts, graceful system fallback offline). Motif: camera-focus reticle
+brackets, HUD micro-labels. (An earlier dark "instrument panel" direction was
+pivoted per client feedback — see DESIGN-NOTES.md.)
 
 All product visuals are hand-drawn inline SVG — no third-party imagery.
 

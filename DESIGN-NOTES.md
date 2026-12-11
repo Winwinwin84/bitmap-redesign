@@ -5,10 +5,39 @@ Running log of decisions and assumptions made during the autonomous redesign ses
 
 ## Design direction (derived from research/benchmark-analysis.md)
 
-- **Concept: "the instrument panel".** Bitmap sells precision. The site behaves like a
-  well-made instrument: dark near-black surfaces, one electric "scan cyan" accent
-  (`#14e3cf`), monospace micro-labels (IBM Plex Mono) that echo camera HUD readouts,
-  and a reticle/corner-bracket motif borrowed from focus frames.
+### v3 pivot (same session): light-first, Apple-style
+
+Client feedback on the dark v2: *"too dark — wanted light and lite, impressive and
+professional, like Apple's website and subpages."* I measured apple.com/my and its
+/mac/ + /iphone/ subpages (computed styles, logged in benchmark-analysis.md addendum)
+and re-skinned the entire site:
+
+- **Surfaces:** white base with alternating `#f5f5f7` section tiles (Apple's exact
+  pairing). Borders `#d2d2d7`/`#e8e8ed`.
+- **Ink:** headings/body `#1d1d1f`, secondary `#6e6e73`, body 17px — Apple's measured
+  values. Headings weight 600, restrained −0.018em tracking.
+- **Accent:** scan-cyan replaced by deep teal — `#0f766e` for text/CTAs (AA on white),
+  `#0d9488` for icon/graphic strokes, `#134e4a` gradient end. Cyan survives only inside
+  the dark hero viewport, where it reads as a device screen.
+- **Dark is now an accent, not the theme:** the hero "inspection viewport" (dark
+  monitor on a light page — Apple does the same with product screens) and one
+  deep-teal gradient closing band per page (`cta-band--teal`).
+- **Footer:** Apple-style light grey (`#f5f5f7`, 12–13px `#5f5f64` text).
+- Cards became white tiles on grey sections; one deep-teal `card--accent` tile is used
+  sparingly (max one per grid).
+- QA after pivot: Lighthouse back to 100/100/100 on all 5 pages (two contrast
+  regressions found and fixed: footer text `#86868b`→`#5f5f64`, badge text
+  `#0f766e`→`#0b5f58`).
+
+Everything below describes the original dark concept (v1/v2), most of which survives
+structurally — the reticle motif, HUD micro-labels, card anatomy, section rhythm.
+
+### v1/v2 concept: "the instrument panel"
+
+Bitmap sells precision. The site behaves like a well-made instrument: dark near-black
+surfaces, one electric "scan cyan" accent (`#14e3cf`), monospace micro-labels
+(IBM Plex Mono) that echo camera HUD readouts, and a reticle/corner-bracket motif
+borrowed from focus frames.
 - **Type pairing:** Space Grotesk (display — technical but warm) + Inter (body) +
   IBM Plex Mono (labels/chips). Fluid `clamp()` scale in `tokens.css`, display tracking
   tightened to −0.03em like Apple's SF display usage.
@@ -53,7 +82,8 @@ Running log of decisions and assumptions made during the autonomous redesign ses
 - All tokens in `assets/css/tokens.css`; nothing hard-coded in components except SVG art.
 - Nav is fixed + blurred; `.is-scrolled` adds a border. Mobile menu is a body-class
   toggle (no framework).
-- Cards: one anatomy, two themes (`.card`, `.card--dark`). Category art is hand-drawn
+- Cards: one anatomy; v3 uses white `.card` tiles on grey sections plus one deep-teal
+  `.card--accent` per grid (was `.card--dark` in v2). Category art is hand-drawn
   inline SVG line-art (no external images → works offline, no copyright issues).
 - The hero "viewport" animation is pure CSS keyframes (scan line + target lock + HUD text).
 - Contact form is a stub: intercepts submit, shows an inline status message.

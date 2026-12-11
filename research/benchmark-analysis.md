@@ -77,6 +77,30 @@ All four sites were fetched and read in full (text + structure) before designing
 
 ---
 
+## Addendum (v2 pivot): Apple light-mode deep-dive (measured live, 2026-12-11)
+
+User feedback: the dark v2 direction was "too dark — wanted light and lite, impressive and professional, like Apple". Pulled computed styles from apple.com/my and /mac/ + /iphone/ subpages:
+
+| Token | Apple measured value | Adopted for Bitmap v3 |
+|---|---|---|
+| Page background | `#ffffff`, alternating `#f5f5f7` tiles | same |
+| Body text | `#1d1d1f` (near-black), 17px/25px | `#1d1d1f`, 17px base |
+| Secondary text | `#6e6e73` | `#6e6e73` |
+| Headings | 64px / weight 600 / letter-spacing −0.009em / lh 1.06 | same scale, weight 600–700 |
+| Borders/dividers | `#d2d2d7`–`#e8e8ed` | same |
+| Accent | blue `#0066cc` links, `#0071e3` pills | deep teal `#0f766e` (AA on white) keeps our brand |
+| Nav | 44px translucent, light blur | light translucent nav |
+| Footer | `#f5f5f7`, 12px gray text, column links | light footer |
+| Cards | white, radius ~18px, on `#f5f5f7` sections | same |
+| Section rhythm | huge vertical padding, centered heads, one idea per tile | same |
+
+Structural borrowings applied in v3: white product tiles on grey sections, centered
+section headers, one dramatic deep-color band (we use deep teal, not black) as the
+closer, everything else airy and light. The hero "inspection viewport" stays dark —
+it now reads as a device screen on a light page (Apple does this with product screens).
+
+---
+
 ## Synthesis → design language for Bitmap
 
 1. **Positioning first.** The "hybrid vision company — components + integration" idea is our version of Basler's "single source" line. It must appear in the hero, not buried.
