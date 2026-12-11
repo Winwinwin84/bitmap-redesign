@@ -442,22 +442,31 @@ body.nav-open .nav-toggle .icon-close { display: block; }
   overflow: hidden;
   background: linear-gradient(180deg, #ffffff 0%, var(--c-mist-50) 100%);
   color: var(--on-light);
-  padding-top: calc(var(--nav-h) + clamp(1.75rem, 4vw, 3.25rem)); /* gap under nav halved */
-  padding-bottom: clamp(4rem, 9vw, 7.5rem);
+  /* spacing scales with the monitor height so the hero fits one screen */
+  padding-top: calc(var(--nav-h) + clamp(1.25rem, 2.5vh, 3.25rem));
+  padding-bottom: clamp(2.25rem, 5vh, 5rem);
+  /* the hero fills exactly one screen on any monitor, content vertically centred */
+  min-height: 100vh;
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
 }
 .hero h1 {
   color: var(--c-mist-900);
   max-width: 15ch;
   text-transform: capitalize; /* each word's first letter uppercase */
+  /* shrink the display size on short monitors so the hero never overflows the screen */
+  font-size: clamp(2.5rem, min(8.2vw, 8vh), 6rem);
 }
 .hero h1 .accent, .hero .accent { color: var(--c-scan-700); }
-.hero .kicker { margin-bottom: var(--s-5); display: flex; }
-.hero__lead { margin-top: var(--s-5); max-width: none; text-align: justify; } /* full column width, justified */
+.hero .kicker { margin-bottom: clamp(1rem, 2.5vh, 2rem); display: flex; }
+.hero__lead { margin-top: clamp(1rem, 2.5vh, 2rem); max-width: none; text-align: justify; } /* full column width, justified */
 .hero__actions {
   display: flex;
   flex-wrap: wrap;
   gap: var(--s-4);
-  margin-top: var(--s-7);
+  margin-top: clamp(1.5rem, 4vh, 3rem);
 }
 /* stretch the two buttons to fill the full column width (up to the right edge of the h1) */
 .hero__actions .btn { flex: 1 1 auto; }
@@ -465,7 +474,7 @@ body.nav-open .nav-toggle .icon-close { display: block; }
   display: flex;
   flex-wrap: wrap;
   gap: var(--s-3) var(--s-6);
-  margin-top: var(--s-7);
+  margin-top: clamp(1.5rem, 4vh, 3rem);
   padding-top: var(--s-5);
   border-top: 1px solid var(--c-mist-200);
   font-family: var(--f-mono);
@@ -481,12 +490,13 @@ body.nav-open .nav-toggle .icon-close { display: block; }
   gap: clamp(1.5rem, 2.5vw, 2.25rem);
   align-items: center;
 }
-/* image column stretches to the full text column height: top edge level with the kicker */
-.hero__visual { align-self: stretch; }
+/* image column: centred against the text column; the frame keeps a real
+   picture ratio so nothing is half-cropped on any monitor */
+.hero__visual { align-self: center; width: 100%; }
 @media (max-width: 980px) {
   .hero__grid { grid-template-columns: 1fr; }
-  .hero__visual { max-width: 560px; }
-  .showcase { aspect-ratio: 4 / 3.4; height: auto; }
+  .hero__visual { max-width: 640px; margin-inline: auto; }
+  .showcase { aspect-ratio: 16 / 10; height: auto; }
 }
 @media (max-width: 640px) {
   .hero__visual { display: none; }
@@ -496,8 +506,8 @@ body.nav-open .nav-toggle .icon-close { display: block; }
 .showcase {
   position: relative;
   margin: 0;
-  aspect-ratio: auto; /* height comes from the stretched column; image is cover-cropped */
-  height: 100%;
+  aspect-ratio: 16 / 9; /* whole slide always visible; frame no longer stretched by text height */
+  height: auto;
   border: 1px solid var(--c-ink-700);
   border-radius: var(--r-lg);
   background: linear-gradient(180deg, var(--c-ink-850), var(--c-ink-900));
@@ -515,14 +525,14 @@ body.nav-open .nav-toggle .icon-close { display: block; }
 .showcase__slide img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain; /* show the complete image — never a cropped halfway view */
   display: block;
 }
-/* Ken Burns drift on the active slide */
+/* gentle pull-back drift on the active slide (shrinks inside the frame, so no crop) */
 .showcase__slide.is-active img { animation: showcase-kb 7.2s var(--ease-out) both; }
 @keyframes showcase-kb {
-  from { transform: scale(1.02) translate(0, 0); }
-  to   { transform: scale(1.1) translate(-1.5%, -1.5%); }
+  from { transform: scale(1); }
+  to   { transform: scale(0.965); }
 }
 /* caption chip — transparent box, text stands out with a soft blurred glow */
 .showcase__caption {
