@@ -18,10 +18,14 @@ HTML/CSS/JS with a token-based design system, **plus a data-driven product shop*
   (shipped data + localStorage overlay, crossfade/Ken Burns, dots, pause)
 - `image-manager.html` + `assets/js/image-manager.js` — add/remove/reorder hero images
 - `assets/data/catalog.js` — **the catalogue database** (tabs, sub-categories, filter groups,
-  card attributes, products with attributes/pros/cons/optional price). Single source of truth.
+  card attributes, products with attributes/optional price). Single source of truth for the
+  *list* fields. Heavy per-product data (specs/features/docs) lives in
+  `assets/data/details/<product-id>.js` and is loaded on demand by product.html
+  (keeps catalog.js ~500 KB instead of ~4.3 MB; works on `file://`)
 - `assets/js/catalog-store.js` — loads catalog + localStorage overlay; shared SVG art library
 - `assets/js/shop.js` — products.html: category tabs, filter sidebar
-  (per-category groups, live counts, group search, show-more), sort, card grid
+  (per-category groups, live counts, group search, show-more), sort, card grid,
+  **pagination (90 products per page)**
 - `assets/js/product-page.js` — product.html?id=…: detail page with spec table, pros/cons,
   related products
 - `assets/js/admin.js` + `admin.html` — **catalogue admin studio**: CRUD categories,
@@ -135,15 +139,15 @@ the blue gradient.
   `harvest-cats.js` — iterates each category's series via
   `VisionProductContent?firstModuleId=<top>&secondaryModuleId=<series>`, pulls
   specs/features/docs per model, downloads images to `assets/img/hikrobot/`).
-  **Full harvest awaits client management approval** — re-run the script with a
-  larger `size`/page loop when approved.
+  **Area Scan has since been fully harvested (580 models)** — see next section;
+  the other categories still hold the 5-model pilot set.
 - AI Training & Inference System has only **2 entries** (VAC3000 / VAC5000
   Series): Hikrobot's API exposes no model-level records for that category —
   the series pages carry the info. Their PDPs show description only (no spec table).
 - Existing products were remapped: old cameras → Area Scan Camera, lenses → Lens,
   lighting → Light Source, acquisition cards → Vision Components.
 
-### Hikrobot area-scan catalogue (added 2026-12-11)
+### Hikrobot area-scan catalogue (added 2026-12-11 — initial 50-model pilot)
 
 - 50 real Hikrobot 3rd-gen area-scan models (MV-CT… series) harvested from
   hikrobotics.com's public JSON APIs: full spec tables (sensor, resolution, frame
@@ -186,6 +190,61 @@ the blue gradient.
   list API `VisionProductContent?firstModuleId=78&secondaryModuleId=145&page=1&size=50`
   + per-id `VisionProductConfig?id=`; images must be captured from rendered
   product pages (canvas export), not fetched directly.
+
+### Hikrobot area-scan FULL harvest (2026-12-11 overnight)
+
+- Client approved the full harvest. **All 580 Hikrobot area-scan models** are now
+  in the catalogue (was 50). Harvested via the list API with `size=100` (6 pages),
+  then per-model `VisionProductConfig` (specs), `VisionProductDocument` (docs),
+  `productIntroduction` (feature bullets) and product image download to
+  `assets/img/hikrobot/<id>.png`. Descriptions are generated from real spec
+  values (generation, MP, colour, sensor, interface, BASE/PRO/MAX tier) — no
+  invented copy. Resumable script pattern: `harvest-hik-all.js` + `hik-state.json`.
+- The Area Scan tab now holds **580 products** → the shop paginates them (below).
+- Brand filter picks up Hikrobot/Daheng automatically via the "Brand" filter group.
+
+### Daheng area-scan catalogue (2026-12-11 overnight)
+
+- **Daheng Imaging is a close partner** (like Hikrobot). All area-scan series from
+  en.daheng-imaging.com are harvested into the Area Scan tab: MERCURY3 (MER3-X2,
+  MER3-G3-P), MERCURY2 (MER2-G, MER2-G-P, MER2-U3, MER2-U3-L), MERCURY2 Super
+  (ME2S-U3, ME2S-G-P), MERCURY2 Plus (ME2P-G-P, ME2P-U3), MARS (G-P, U3, G5-P,
+  GT, X2), VENUS (U3 board, G board) and legacy MERCURY (U3, U3-L, G-P) — 20 series.
+- Three-phase resumable pipeline (site 504s constantly — every phase retries and
+  caches to disk, re-run to resume):
+  1. `daheng-p1-series.js` → `daheng-models.json`: each series' model table
+     (model, resolution, fps, sensor, pixel size, interface, spectrum, datasheet PDF).
+  2. `daheng-p2-details.js` → `daheng-details-state.json`: per model detail page —
+     meta description (real vendor copy), full spec table (`td.td1` rows), main
+     product image downloaded to `assets/img/daheng/<id>.<ext>`.
+  3. `daheng-p3-merge.js`: rebuilds all `daheng-*` products in catalog.js (slim)
+     + `assets/data/details/<id>.js` (specs + datasheet link). Safe to re-run.
+- Daheng entries: brand "Daheng", tab "area-scan", `ref` = official detail page,
+  datasheet PDFs linked from the series table (`/uploadfile/...pdf`).
+
+### Shop pagination (90 per page)
+
+- `PAGE_SIZE = 90` in `shop.js`; pager nav (`← 1 2 3 … n →`) under the grid with
+  a numbered window + ellipses. Page resets on tab switch, search, sort, filter
+  change and hash change; count line shows "580 products · page 3 of 7".
+- Works in both grid and list views; pager CSS is `.pager*` in components.css.
+
+### Catalogue split: on-demand detail files
+
+- `catalog.js` now carries only list fields (~500 KB). Specs/features/docs/pros/cons
+  live in `assets/data/details/<id>.js` (`window.BITMAP_DETAILS[id] = {...}`),
+  injected as a `<script>` by product.html only when that product's PDP opens —
+  works on `file://`, keeps the shop payload small.
+- Splitter: `split-catalog.js` (one-off). Admin note: **Export catalog.js from
+  admin.html still writes a single self-contained file** (with inline detail
+  fields); product-page.js renders inline fields first and only injects the
+  details file when the product has none — both formats work.
+
+> **⚠️ Stale localStorage overlay.** Browsers that visited the site before this
+> harvest may hold an old `bitmap-catalog-v3` localStorage copy, which
+> **overrides the shipped catalogue** — those users will not see the new
+> Hikrobot/Daheng models until the overlay is cleared (admin.html → Site → Reset,
+> or `localStorage.removeItem("bitmap-catalog-v3")`).
 
 ## Key design decisions
 
@@ -255,8 +314,10 @@ the blue gradient.
    visual once-over yourself in the morning — the layout math is right, but taste-check
    the hero and product grid at 1440px.
 2. **Copy is my rewrite.** Tone is confident-technical. Some claims need your eyes:
-   - Brand-partner wording: REMOVED (Dec 2026) — client confirmed no vendor
-     partnership; that vendor's camera models were also pulled from the catalogue.
+   - Brand-partner wording: **Hikrobot and Daheng are confirmed close partners**
+     (client, Dec 2026) — their catalogue harvests and image usage are approved.
+     The previously listed third vendor remains NOT a partner; its camera models
+     were pulled from the catalogue and its showcase photos must still be replaced.
    - Industries list (semiconductor, solar/battery, etc.) is inferred from your market —
      trim to what you actually serve.
    - "Bench-tested in our KL lab" / "test lab & training centre" — based on the 2017
