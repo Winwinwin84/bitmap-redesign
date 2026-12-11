@@ -141,16 +141,14 @@
       '<div class="pcard__body">' +
       (p.badge && !pimg ? '<span class="pcard__badge-chip">' + esc(p.badge) + "</span>" : "") +
       '<p class="pcard__brand">' + esc(p.brand) + "</p>" +
-      '<h2 class="pcard__name">' + esc(p.name) + "</h2>" +
+      '<h2 class="pcard__name"><a href="product.html?id=' + encodeURIComponent(p.id) + '">' + esc(p.name) + "</a></h2>" +
       "</div>" +
       '<dl class="pcard__attrs">' +
       attrs.map(function (a) {
         return "<div><dt>" + esc(a.k.toUpperCase()) + "</dt><dd>" + esc(a.v) + "</dd></div>";
       }).join("") +
       "</dl>" +
-      '<div class="pcard__foot">' + price +
-      '<a class="btn btn--ghost-light btn--sm" href="product.html?id=' + encodeURIComponent(p.id) + '">View product</a>' +
-      "</div></article>";
+      '<div class="pcard__foot">' + price + "</div></article>";
   }
 
   function renderGrid() {
