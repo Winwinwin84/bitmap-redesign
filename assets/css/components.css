@@ -639,7 +639,7 @@ body.nav-open .nav-toggle .icon-close { display: block; }
 .wa-float a:focus-visible { outline: 3px solid var(--c-scan-600); outline-offset: 2px; }
 .wa-float a.wa-float__wa {
   width: 58px; height: 76px; /* vertical pill */
-  border-radius: 29px;
+  border-radius: 23px; /* radius reduced by 20% (29 -> 23) */
   gap: 3px;
   background: #25d366;
   color: #fff;
@@ -647,7 +647,7 @@ body.nav-open .nav-toggle .icon-close { display: block; }
 .wa-float__wa svg { width: 22px; height: 22px; fill: currentColor; }
 .wa-float__tag {
   font-family: var(--f-mono);
-  font-size: 10px;
+  font-size: 13px;
   font-weight: 600;
   letter-spacing: 0.08em;
   line-height: 1;
