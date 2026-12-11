@@ -1456,6 +1456,16 @@ body.lb-open { overflow: hidden; }
   color: var(--c-mist-400);
   font-weight: 700;
 }
+.pdp-pl--feat li::before {
+  content: "\25AA";
+  position: absolute; left: 0.2em;
+  color: var(--c-scan-600);
+}
+.pdp-pl__src {
+  margin-top: var(--s-3);
+  font-size: var(--t-xs);
+  color: var(--on-light-dim);
+}
 .pdp-missing { padding-block: calc(var(--nav-h) + 4rem) 6rem; text-align: center; }
 .pdp-missing .lead { margin-inline: auto; }
 

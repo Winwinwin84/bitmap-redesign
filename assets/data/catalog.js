@@ -240,15 +240,7 @@ window.BITMAP_CATALOG = {
         "Focal Length": "12 mm",
         "Format": "2/3\""
       },
-      "description": "12 MP-corrected fixed focal lens for high-resolution area-scan setups. Low distortion, locked focus — set it once and forget it.",
-      "pros": [
-        "Resolves 12 MP sensors cleanly",
-        "Locked focus and iris resist vibration",
-        "Excellent price per inspection pixel"
-      ],
-      "cons": [
-        "Fixed working distance — plan optics before ordering"
-      ]
+      "description": "12 MP-corrected fixed focal lens for high-resolution area-scan setups. Low distortion, locked focus — set it once and forget it."
     },
     {
       "id": "hikrobot-mml3-hd162-5mp",
@@ -266,14 +258,7 @@ window.BITMAP_CATALOG = {
         "Focal Length": "16 mm",
         "Format": "2/3\""
       },
-      "description": "Mid-tele fixed lens for 5 MP cameras on medium working distances — a common fit for label and assembly verification.",
-      "pros": [
-        "Good working distance without telephoto cost",
-        "Tight tolerance on focus ring detents"
-      ],
-      "cons": [
-        "2/3\" format only — not for 1\" sensors"
-      ]
+      "description": "Mid-tele fixed lens for 5 MP cameras on medium working distances — a common fit for label and assembly verification."
     },
     {
       "id": "hikrobot-hf-h2824-12mp",
@@ -291,15 +276,7 @@ window.BITMAP_CATALOG = {
         "Focal Length": "28–24 mm",
         "Control": "Step motor (LVDS)"
       },
-      "description": "Motorised zoom lens for cells that inspect multiple product variants. Recall focus and zoom per recipe from software — no operator touching the lens.",
-      "pros": [
-        "Recipe-driven zoom/focus from the PLC or PC",
-        "Removes operator lens-adjustment errors"
-      ],
-      "cons": [
-        "Motor driver adds cabling",
-        "Slower to reconfigure than a fixed lens is to never touch"
-      ]
+      "description": "Motorised zoom lens for cells that inspect multiple product variants. Recall focus and zoom per recipe from software — no operator touching the lens."
     },
     {
       "id": "moritex-mbl440r-bar",
@@ -591,14 +568,13 @@ window.BITMAP_CATALOG = {
         "Ingress Rating": "IP40"
       },
       "description": "Hikrobot 3rd Gen. 0.4 MP mono area-scan camera with a Stacked BSI global shutter sensor on GigE Vision. BASE tier is the cost-optimised variant with standard connectors. PoE means one cable carries power and data over long runs.",
-      "pros": [
-        "Stacked BSI global shutter sensor — short exposures on moving parts",
-        "Lowest-cost entry into the 3rd-gen BSI range, PoE-capable"
-      ],
-      "cons": [
-        "GigE bandwidth caps frame rate at full resolution",
-        "IP40 only — seal the enclosure for washdown areas",
-        "MVS software is thinner than Basler's Pylon tooling"
+      "features": [
+        "The devices with PRO version and MAX version support waterproof connector.",
+        "The devices with PRO version and MAX version adopt precision temperature control design for fast heat balance.",
+        "The color devices with PRO version and MAX version support auto color correction based on multi-spectral fusion technology.",
+        "The device with MAX version supports lens focusing and light source control, which are sold separately.",
+        "Adopts GigE interface and max. transmission distance of 100 meters without relay.",
+        "Compatible with GigE Vision V2.0 Protocol, GenlCam Standard, and third-party software based on the protocol and standard."
       ]
     },
     {
@@ -625,14 +601,13 @@ window.BITMAP_CATALOG = {
         "Ingress Rating": "IP40"
       },
       "description": "Hikrobot 3rd Gen. 0.4 MP colour area-scan camera with a Stacked BSI global shutter sensor on GigE Vision. BASE tier is the cost-optimised variant with standard connectors. PoE means one cable carries power and data over long runs.",
-      "pros": [
-        "Stacked BSI global shutter sensor — short exposures on moving parts",
-        "Lowest-cost entry into the 3rd-gen BSI range, PoE-capable"
-      ],
-      "cons": [
-        "GigE bandwidth caps frame rate at full resolution",
-        "IP40 only — seal the enclosure for washdown areas",
-        "MVS software is thinner than Basler's Pylon tooling"
+      "features": [
+        "The devices with PRO version and MAX version support waterproof connector.",
+        "The devices with PRO version and MAX version adopt precision temperature control design for fast heat balance.",
+        "The color devices with PRO version and MAX version support auto color correction based on multi-spectral fusion technology.",
+        "The device with MAX version supports lens focusing and light source control, which are sold separately.",
+        "Adopts GigE interface and max. transmission distance of 100 meters without relay.",
+        "Compatible with GigE Vision V2.0 Protocol, GenlCam Standard, and third-party software based on the protocol and standard."
       ]
     },
     {
@@ -659,15 +634,13 @@ window.BITMAP_CATALOG = {
         "Ingress Rating": "IP67"
       },
       "description": "Hikrobot 3rd Gen. 0.4 MP colour area-scan camera with a Stacked BSI global shutter sensor on GigE Vision. PRO tier adds IP67 sealing, waterproof M12 X-coded connectors and precision temperature control for fast heat balance. PoE means one cable carries power and data over long runs.",
-      "pros": [
-        "Stacked BSI global shutter sensor — short exposures on moving parts",
-        "IP67 with waterproof M12 X-coded connectors",
-        "Precision temperature control keeps output stable"
-      ],
-      "cons": [
-        "GigE bandwidth caps frame rate at full resolution",
-        "Waterproof M12 cabling costs more than RJ45",
-        "MVS software is thinner than Basler's Pylon tooling"
+      "features": [
+        "The devices with PRO version and MAX version support waterproof connector.",
+        "The devices with PRO version and MAX version adopt precision temperature control design for fast heat balance.",
+        "The color devices with PRO version and MAX version support auto color correction based on multi-spectral fusion technology.",
+        "The device with MAX version supports lens focusing and light source control, which are sold separately.",
+        "Adopts GigE interface and max. transmission distance of 100 meters without relay.",
+        "Compatible with GigE Vision V2.0 Protocol, GenlCam Standard, and third-party software based on the protocol and standard."
       ]
     },
     {
@@ -694,15 +667,13 @@ window.BITMAP_CATALOG = {
         "Ingress Rating": "IP67"
       },
       "description": "Hikrobot 3rd Gen. 0.4 MP mono area-scan camera with a Stacked BSI global shutter sensor on GigE Vision. PRO tier adds IP67 sealing, waterproof M12 X-coded connectors and precision temperature control for fast heat balance. PoE means one cable carries power and data over long runs.",
-      "pros": [
-        "Stacked BSI global shutter sensor — short exposures on moving parts",
-        "IP67 with waterproof M12 X-coded connectors",
-        "Precision temperature control keeps output stable"
-      ],
-      "cons": [
-        "GigE bandwidth caps frame rate at full resolution",
-        "Waterproof M12 cabling costs more than RJ45",
-        "MVS software is thinner than Basler's Pylon tooling"
+      "features": [
+        "The devices with PRO version and MAX version support waterproof connector.",
+        "The devices with PRO version and MAX version adopt precision temperature control design for fast heat balance.",
+        "The color devices with PRO version and MAX version support auto color correction based on multi-spectral fusion technology.",
+        "The device with MAX version supports lens focusing and light source control, which are sold separately.",
+        "Adopts GigE interface and max. transmission distance of 100 meters without relay.",
+        "Compatible with GigE Vision V2.0 Protocol, GenlCam Standard, and third-party software based on the protocol and standard."
       ]
     },
     {
@@ -729,15 +700,13 @@ window.BITMAP_CATALOG = {
         "Ingress Rating": "IP67"
       },
       "description": "Hikrobot 3rd Gen. 0.4 MP mono area-scan camera with a Stacked BSI global shutter sensor on GigE Vision. MAX tier adds a control interface for motorised lenses and on-camera lighting, plus IP67 sealing with waterproof M12 connectors. PoE means one cable carries power and data over long runs.",
-      "pros": [
-        "Stacked BSI global shutter sensor — short exposures on moving parts",
-        "On-camera control interface for motorised lenses and lighting",
-        "IP67 with waterproof M12 connectors"
-      ],
-      "cons": [
-        "GigE bandwidth caps frame rate at full resolution",
-        "Waterproof M12 cabling costs more than RJ45",
-        "MVS software is thinner than Basler's Pylon tooling"
+      "features": [
+        "The devices with PRO version and MAX version support waterproof connector.",
+        "The devices with PRO version and MAX version adopt precision temperature control design for fast heat balance.",
+        "The color devices with PRO version and MAX version support auto color correction based on multi-spectral fusion technology.",
+        "The device with MAX version supports lens focusing and light source control, which are sold separately.",
+        "Adopts GigE interface and max. transmission distance of 100 meters without relay.",
+        "Compatible with GigE Vision V2.0 Protocol, GenlCam Standard, and third-party software based on the protocol and standard."
       ]
     },
     {
@@ -764,15 +733,13 @@ window.BITMAP_CATALOG = {
         "Ingress Rating": "IP67"
       },
       "description": "Hikrobot 3rd Gen. 0.4 MP colour area-scan camera with a Stacked BSI global shutter sensor on GigE Vision. MAX tier adds a control interface for motorised lenses and on-camera lighting, plus IP67 sealing with waterproof M12 connectors. PoE means one cable carries power and data over long runs.",
-      "pros": [
-        "Stacked BSI global shutter sensor — short exposures on moving parts",
-        "On-camera control interface for motorised lenses and lighting",
-        "IP67 with waterproof M12 connectors"
-      ],
-      "cons": [
-        "GigE bandwidth caps frame rate at full resolution",
-        "Waterproof M12 cabling costs more than RJ45",
-        "MVS software is thinner than Basler's Pylon tooling"
+      "features": [
+        "The devices with PRO version and MAX version support waterproof connector.",
+        "The devices with PRO version and MAX version adopt precision temperature control design for fast heat balance.",
+        "The color devices with PRO version and MAX version support auto color correction based on multi-spectral fusion technology.",
+        "The device with MAX version supports lens focusing and light source control, which are sold separately.",
+        "Adopts GigE interface and max. transmission distance of 100 meters without relay.",
+        "Compatible with GigE Vision V2.0 Protocol, GenlCam Standard, and third-party software based on the protocol and standard."
       ]
     },
     {
@@ -799,14 +766,13 @@ window.BITMAP_CATALOG = {
         "Ingress Rating": "IP40"
       },
       "description": "Hikrobot 3rd Gen. 1.6 MP mono area-scan camera with a Stacked BSI global shutter sensor on GigE Vision. BASE tier is the cost-optimised variant with standard connectors. PoE means one cable carries power and data over long runs.",
-      "pros": [
-        "Stacked BSI global shutter sensor — short exposures on moving parts",
-        "Lowest-cost entry into the 3rd-gen BSI range, PoE-capable"
-      ],
-      "cons": [
-        "GigE bandwidth caps frame rate at full resolution",
-        "IP40 only — seal the enclosure for washdown areas",
-        "MVS software is thinner than Basler's Pylon tooling"
+      "features": [
+        "The devices with PRO version and MAX version support waterproof connector.",
+        "The devices with PRO version and MAX version adopt precision temperature control design for fast heat balance.",
+        "The color devices with PRO version and MAX version support auto color correction based on multi-spectral fusion technology.",
+        "The device with MAX version supports lens focusing and light source control, which are sold separately.",
+        "Adopts GigE interface and max. transmission distance of 100 meters without relay.",
+        "Compatible with GigE Vision V2.0 Protocol, GenlCam Standard, and third-party software based on the protocol and standard."
       ]
     },
     {
@@ -833,14 +799,13 @@ window.BITMAP_CATALOG = {
         "Ingress Rating": "IP40"
       },
       "description": "Hikrobot 3rd Gen. 1.6 MP colour area-scan camera with a Stacked BSI global shutter sensor on GigE Vision. BASE tier is the cost-optimised variant with standard connectors. PoE means one cable carries power and data over long runs.",
-      "pros": [
-        "Stacked BSI global shutter sensor — short exposures on moving parts",
-        "Lowest-cost entry into the 3rd-gen BSI range, PoE-capable"
-      ],
-      "cons": [
-        "GigE bandwidth caps frame rate at full resolution",
-        "IP40 only — seal the enclosure for washdown areas",
-        "MVS software is thinner than Basler's Pylon tooling"
+      "features": [
+        "The devices with PRO version and MAX version support waterproof connector.",
+        "The devices with PRO version and MAX version adopt precision temperature control design for fast heat balance.",
+        "The color devices with PRO version and MAX version support auto color correction based on multi-spectral fusion technology.",
+        "The device with MAX version supports lens focusing and light source control, which are sold separately.",
+        "Adopts GigE interface and max. transmission distance of 100 meters without relay.",
+        "Compatible with GigE Vision V2.0 Protocol, GenlCam Standard, and third-party software based on the protocol and standard."
       ]
     },
     {
@@ -867,14 +832,13 @@ window.BITMAP_CATALOG = {
         "Ingress Rating": "IP40"
       },
       "description": "Hikrobot 3rd Gen. 1.6 MP mono area-scan camera with a Stacked BSI global shutter sensor on USB3 Vision. BASE tier is the cost-optimised variant with standard connectors. Type-C USB3 Vision connection suits bench work and compact stations.",
-      "pros": [
-        "Stacked BSI global shutter sensor — short exposures on moving parts",
-        "USB bus-powered — no external supply needed"
-      ],
-      "cons": [
-        "USB3 cable runs limited to ~5 m active",
-        "IP40 only — seal the enclosure for washdown areas",
-        "MVS software is thinner than Basler's Pylon tooling"
+      "features": [
+        "The devices with PRO version and MAX version support waterproof connector.",
+        "The devices with PRO version and MAX version adopt precision temperature control design for fast heat balance.",
+        "The color devices with PRO version and MAX version support auto color correction based on multi-spectral fusion technology.",
+        "The device with MAX version supports lens focusing and light source control, which are sold separately.",
+        "Adopts Type-C interface and supports higher transmission bandwidth.",
+        "Compatible with USB3 Vision Protocol, GenlCam Standard, and the third-party software based on the protocol and standard."
       ]
     },
     {
@@ -901,14 +865,13 @@ window.BITMAP_CATALOG = {
         "Ingress Rating": "IP40"
       },
       "description": "Hikrobot 3rd Gen. 1.6 MP colour area-scan camera with a Stacked BSI global shutter sensor on USB3 Vision. BASE tier is the cost-optimised variant with standard connectors. Type-C USB3 Vision connection suits bench work and compact stations.",
-      "pros": [
-        "Stacked BSI global shutter sensor — short exposures on moving parts",
-        "USB bus-powered — no external supply needed"
-      ],
-      "cons": [
-        "USB3 cable runs limited to ~5 m active",
-        "IP40 only — seal the enclosure for washdown areas",
-        "MVS software is thinner than Basler's Pylon tooling"
+      "features": [
+        "The devices with PRO version and MAX version support waterproof connector.",
+        "The devices with PRO version and MAX version adopt precision temperature control design for fast heat balance.",
+        "The color devices with PRO version and MAX version support auto color correction based on multi-spectral fusion technology.",
+        "The device with MAX version supports lens focusing and light source control, which are sold separately.",
+        "Adopts Type-C interface and supports higher transmission bandwidth.",
+        "Compatible with USB3 Vision Protocol, GenlCam Standard, and the third-party software based on the protocol and standard."
       ]
     },
     {
@@ -935,15 +898,13 @@ window.BITMAP_CATALOG = {
         "Ingress Rating": "IP67"
       },
       "description": "Hikrobot 3rd Gen. 1.6 MP mono area-scan camera with a Stacked BSI global shutter sensor on GigE Vision. PRO tier adds IP67 sealing, waterproof M12 X-coded connectors and precision temperature control for fast heat balance. PoE means one cable carries power and data over long runs.",
-      "pros": [
-        "Stacked BSI global shutter sensor — short exposures on moving parts",
-        "IP67 with waterproof M12 X-coded connectors",
-        "Precision temperature control keeps output stable"
-      ],
-      "cons": [
-        "GigE bandwidth caps frame rate at full resolution",
-        "Waterproof M12 cabling costs more than RJ45",
-        "MVS software is thinner than Basler's Pylon tooling"
+      "features": [
+        "The devices with PRO version and MAX version support waterproof connector.",
+        "The devices with PRO version and MAX version adopt precision temperature control design for fast heat balance.",
+        "The color devices with PRO version and MAX version support auto color correction based on multi-spectral fusion technology.",
+        "The device with MAX version supports lens focusing and light source control, which are sold separately.",
+        "Adopts GigE interface and max. transmission distance of 100 meters without relay.",
+        "Compatible with GigE Vision V2.0 Protocol, GenlCam Standard, and third-party software based on the protocol and standard."
       ]
     },
     {
@@ -970,15 +931,13 @@ window.BITMAP_CATALOG = {
         "Ingress Rating": "IP67"
       },
       "description": "Hikrobot 3rd Gen. 1.6 MP colour area-scan camera with a Stacked BSI global shutter sensor on GigE Vision. PRO tier adds IP67 sealing, waterproof M12 X-coded connectors and precision temperature control for fast heat balance. PoE means one cable carries power and data over long runs.",
-      "pros": [
-        "Stacked BSI global shutter sensor — short exposures on moving parts",
-        "IP67 with waterproof M12 X-coded connectors",
-        "Precision temperature control keeps output stable"
-      ],
-      "cons": [
-        "GigE bandwidth caps frame rate at full resolution",
-        "Waterproof M12 cabling costs more than RJ45",
-        "MVS software is thinner than Basler's Pylon tooling"
+      "features": [
+        "The devices with PRO version and MAX version support waterproof connector.",
+        "The devices with PRO version and MAX version adopt precision temperature control design for fast heat balance.",
+        "The color devices with PRO version and MAX version support auto color correction based on multi-spectral fusion technology.",
+        "The device with MAX version supports lens focusing and light source control, which are sold separately.",
+        "Adopts GigE interface and max. transmission distance of 100 meters without relay.",
+        "Compatible with GigE Vision V2.0 Protocol, GenlCam Standard, and third-party software based on the protocol and standard."
       ]
     },
     {
@@ -1005,15 +964,13 @@ window.BITMAP_CATALOG = {
         "Ingress Rating": "IP67"
       },
       "description": "Hikrobot 3rd Gen. 1.6 MP mono area-scan camera with a Stacked BSI global shutter sensor on GigE Vision. MAX tier adds a control interface for motorised lenses and on-camera lighting, plus IP67 sealing with waterproof M12 connectors. PoE means one cable carries power and data over long runs.",
-      "pros": [
-        "Stacked BSI global shutter sensor — short exposures on moving parts",
-        "On-camera control interface for motorised lenses and lighting",
-        "IP67 with waterproof M12 connectors"
-      ],
-      "cons": [
-        "GigE bandwidth caps frame rate at full resolution",
-        "Waterproof M12 cabling costs more than RJ45",
-        "MVS software is thinner than Basler's Pylon tooling"
+      "features": [
+        "The devices with PRO version and MAX version support waterproof connector.",
+        "The devices with PRO version and MAX version adopt precision temperature control design for fast heat balance.",
+        "The color devices with PRO version and MAX version support auto color correction based on multi-spectral fusion technology.",
+        "The device with MAX version supports lens focusing and light source control, which are sold separately.",
+        "Adopts GigE interface and max. transmission distance of 100 meters without relay.",
+        "Compatible with GigE Vision V2.0 Protocol, GenlCam Standard, and third-party software based on the protocol and standard."
       ]
     },
     {
@@ -1040,15 +997,13 @@ window.BITMAP_CATALOG = {
         "Ingress Rating": "IP67"
       },
       "description": "Hikrobot 3rd Gen. 1.6 MP colour area-scan camera with a Stacked BSI global shutter sensor on GigE Vision. MAX tier adds a control interface for motorised lenses and on-camera lighting, plus IP67 sealing with waterproof M12 connectors. PoE means one cable carries power and data over long runs.",
-      "pros": [
-        "Stacked BSI global shutter sensor — short exposures on moving parts",
-        "On-camera control interface for motorised lenses and lighting",
-        "IP67 with waterproof M12 connectors"
-      ],
-      "cons": [
-        "GigE bandwidth caps frame rate at full resolution",
-        "Waterproof M12 cabling costs more than RJ45",
-        "MVS software is thinner than Basler's Pylon tooling"
+      "features": [
+        "The devices with PRO version and MAX version support waterproof connector.",
+        "The devices with PRO version and MAX version adopt precision temperature control design for fast heat balance.",
+        "The color devices with PRO version and MAX version support auto color correction based on multi-spectral fusion technology.",
+        "The device with MAX version supports lens focusing and light source control, which are sold separately.",
+        "Adopts GigE interface and max. transmission distance of 100 meters without relay.",
+        "Compatible with GigE Vision V2.0 Protocol, GenlCam Standard, and third-party software based on the protocol and standard."
       ]
     },
     {
@@ -1075,14 +1030,13 @@ window.BITMAP_CATALOG = {
         "Ingress Rating": "IP40"
       },
       "description": "Hikrobot 3rd Gen. 2 MP mono area-scan camera with a Stacked BSI global shutter sensor on GigE Vision. BASE tier is the cost-optimised variant with standard connectors. PoE means one cable carries power and data over long runs.",
-      "pros": [
-        "Stacked BSI global shutter sensor — short exposures on moving parts",
-        "Lowest-cost entry into the 3rd-gen BSI range, PoE-capable"
-      ],
-      "cons": [
-        "GigE bandwidth caps frame rate at full resolution",
-        "IP40 only — seal the enclosure for washdown areas",
-        "MVS software is thinner than Basler's Pylon tooling"
+      "features": [
+        "The devices with PRO version and MAX version support waterproof connector.",
+        "The devices with PRO version and MAX version adopt precision temperature control design for fast heat balance.",
+        "The color devices with PRO version and MAX version support auto color correction based on multi-spectral fusion technology.",
+        "The device with MAX version supports lens focusing and light source control, which are sold separately.",
+        "Adopts GigE interface and max. transmission distance of 100 meters without relay.",
+        "Compatible with GigE Vision V2.0 Protocol, GenlCam Standard, and third-party software based on the protocol and standard."
       ]
     },
     {
@@ -1109,14 +1063,13 @@ window.BITMAP_CATALOG = {
         "Ingress Rating": "IP40"
       },
       "description": "Hikrobot 3rd Gen. 2 MP colour area-scan camera with a Stacked BSI global shutter sensor on GigE Vision. BASE tier is the cost-optimised variant with standard connectors. PoE means one cable carries power and data over long runs.",
-      "pros": [
-        "Stacked BSI global shutter sensor — short exposures on moving parts",
-        "Lowest-cost entry into the 3rd-gen BSI range, PoE-capable"
-      ],
-      "cons": [
-        "GigE bandwidth caps frame rate at full resolution",
-        "IP40 only — seal the enclosure for washdown areas",
-        "MVS software is thinner than Basler's Pylon tooling"
+      "features": [
+        "The devices with PRO version and MAX version support waterproof connector.",
+        "The devices with PRO version and MAX version adopt precision temperature control design for fast heat balance.",
+        "The color devices with PRO version and MAX version support auto color correction based on multi-spectral fusion technology.",
+        "The device with MAX version supports lens focusing and light source control, which are sold separately.",
+        "Adopts GigE interface and max. transmission distance of 100 meters without relay.",
+        "Compatible with GigE Vision V2.0 Protocol, GenlCam Standard, and third-party software based on the protocol and standard."
       ]
     },
     {
@@ -1143,14 +1096,13 @@ window.BITMAP_CATALOG = {
         "Ingress Rating": "IP40"
       },
       "description": "Hikrobot 3rd Gen. 2 MP mono area-scan camera with a Stacked BSI global shutter sensor on USB3 Vision. BASE tier is the cost-optimised variant with standard connectors. Type-C USB3 Vision connection suits bench work and compact stations.",
-      "pros": [
-        "Stacked BSI global shutter sensor — short exposures on moving parts",
-        "USB bus-powered — no external supply needed"
-      ],
-      "cons": [
-        "USB3 cable runs limited to ~5 m active",
-        "IP40 only — seal the enclosure for washdown areas",
-        "MVS software is thinner than Basler's Pylon tooling"
+      "features": [
+        "The devices with PRO version and MAX version support waterproof connector.",
+        "The devices with PRO version and MAX version adopt precision temperature control design for fast heat balance.",
+        "The color devices with PRO version and MAX version support auto color correction based on multi-spectral fusion technology.",
+        "The device with MAX version supports lens focusing and light source control, which are sold separately.",
+        "Adopts Type-C interface and supports higher transmission bandwidth.",
+        "Compatible with USB3 Vision Protocol, GenlCam Standard, and the third-party software based on the protocol and standard."
       ]
     },
     {
@@ -1177,14 +1129,13 @@ window.BITMAP_CATALOG = {
         "Ingress Rating": "IP40"
       },
       "description": "Hikrobot 3rd Gen. 2 MP colour area-scan camera with a Stacked BSI global shutter sensor on USB3 Vision. BASE tier is the cost-optimised variant with standard connectors. Type-C USB3 Vision connection suits bench work and compact stations.",
-      "pros": [
-        "Stacked BSI global shutter sensor — short exposures on moving parts",
-        "USB bus-powered — no external supply needed"
-      ],
-      "cons": [
-        "USB3 cable runs limited to ~5 m active",
-        "IP40 only — seal the enclosure for washdown areas",
-        "MVS software is thinner than Basler's Pylon tooling"
+      "features": [
+        "The devices with PRO version and MAX version support waterproof connector.",
+        "The devices with PRO version and MAX version adopt precision temperature control design for fast heat balance.",
+        "The color devices with PRO version and MAX version support auto color correction based on multi-spectral fusion technology.",
+        "The device with MAX version supports lens focusing and light source control, which are sold separately.",
+        "Adopts Type-C interface and supports higher transmission bandwidth.",
+        "Compatible with USB3 Vision Protocol, GenlCam Standard, and the third-party software based on the protocol and standard."
       ]
     },
     {
@@ -1211,15 +1162,13 @@ window.BITMAP_CATALOG = {
         "Ingress Rating": "IP67"
       },
       "description": "Hikrobot 3rd Gen. 2 MP mono area-scan camera with a Stacked BSI global shutter sensor on GigE Vision. PRO tier adds IP67 sealing, waterproof M12 X-coded connectors and precision temperature control for fast heat balance. PoE means one cable carries power and data over long runs.",
-      "pros": [
-        "Stacked BSI global shutter sensor — short exposures on moving parts",
-        "IP67 with waterproof M12 X-coded connectors",
-        "Precision temperature control keeps output stable"
-      ],
-      "cons": [
-        "GigE bandwidth caps frame rate at full resolution",
-        "Waterproof M12 cabling costs more than RJ45",
-        "MVS software is thinner than Basler's Pylon tooling"
+      "features": [
+        "The devices with PRO version and MAX version support waterproof connector.",
+        "The devices with PRO version and MAX version adopt precision temperature control design for fast heat balance.",
+        "The color devices with PRO version and MAX version support auto color correction based on multi-spectral fusion technology.",
+        "The device with MAX version supports lens focusing and light source control, which are sold separately.",
+        "Adopts GigE interface and max. transmission distance of 100 meters without relay.",
+        "Compatible with GigE Vision V2.0 Protocol, GenlCam Standard, and third-party software based on the protocol and standard."
       ]
     },
     {
@@ -1246,15 +1195,13 @@ window.BITMAP_CATALOG = {
         "Ingress Rating": "IP67"
       },
       "description": "Hikrobot 3rd Gen. 2 MP colour area-scan camera with a Stacked BSI global shutter sensor on GigE Vision. PRO tier adds IP67 sealing, waterproof M12 X-coded connectors and precision temperature control for fast heat balance. PoE means one cable carries power and data over long runs.",
-      "pros": [
-        "Stacked BSI global shutter sensor — short exposures on moving parts",
-        "IP67 with waterproof M12 X-coded connectors",
-        "Precision temperature control keeps output stable"
-      ],
-      "cons": [
-        "GigE bandwidth caps frame rate at full resolution",
-        "Waterproof M12 cabling costs more than RJ45",
-        "MVS software is thinner than Basler's Pylon tooling"
+      "features": [
+        "The devices with PRO version and MAX version support waterproof connector.",
+        "The devices with PRO version and MAX version adopt precision temperature control design for fast heat balance.",
+        "The color devices with PRO version and MAX version support auto color correction based on multi-spectral fusion technology.",
+        "The device with MAX version supports lens focusing and light source control, which are sold separately.",
+        "Adopts GigE interface and max. transmission distance of 100 meters without relay.",
+        "Compatible with GigE Vision V2.0 Protocol, GenlCam Standard, and third-party software based on the protocol and standard."
       ]
     },
     {
@@ -1281,15 +1228,13 @@ window.BITMAP_CATALOG = {
         "Ingress Rating": "IP67"
       },
       "description": "Hikrobot 3rd Gen. 2 MP mono area-scan camera with a Stacked BSI global shutter sensor on GigE Vision. MAX tier adds a control interface for motorised lenses and on-camera lighting, plus IP67 sealing with waterproof M12 connectors. PoE means one cable carries power and data over long runs.",
-      "pros": [
-        "Stacked BSI global shutter sensor — short exposures on moving parts",
-        "On-camera control interface for motorised lenses and lighting",
-        "IP67 with waterproof M12 connectors"
-      ],
-      "cons": [
-        "GigE bandwidth caps frame rate at full resolution",
-        "Waterproof M12 cabling costs more than RJ45",
-        "MVS software is thinner than Basler's Pylon tooling"
+      "features": [
+        "The devices with PRO version and MAX version support waterproof connector.",
+        "The devices with PRO version and MAX version adopt precision temperature control design for fast heat balance.",
+        "The color devices with PRO version and MAX version support auto color correction based on multi-spectral fusion technology.",
+        "The device with MAX version supports lens focusing and light source control, which are sold separately.",
+        "Adopts GigE interface and max. transmission distance of 100 meters without relay.",
+        "Compatible with GigE Vision V2.0 Protocol, GenlCam Standard, and third-party software based on the protocol and standard."
       ]
     },
     {
@@ -1316,15 +1261,13 @@ window.BITMAP_CATALOG = {
         "Ingress Rating": "IP67"
       },
       "description": "Hikrobot 3rd Gen. 2 MP colour area-scan camera with a Stacked BSI global shutter sensor on GigE Vision. MAX tier adds a control interface for motorised lenses and on-camera lighting, plus IP67 sealing with waterproof M12 connectors. PoE means one cable carries power and data over long runs.",
-      "pros": [
-        "Stacked BSI global shutter sensor — short exposures on moving parts",
-        "On-camera control interface for motorised lenses and lighting",
-        "IP67 with waterproof M12 connectors"
-      ],
-      "cons": [
-        "GigE bandwidth caps frame rate at full resolution",
-        "Waterproof M12 cabling costs more than RJ45",
-        "MVS software is thinner than Basler's Pylon tooling"
+      "features": [
+        "The devices with PRO version and MAX version support waterproof connector.",
+        "The devices with PRO version and MAX version adopt precision temperature control design for fast heat balance.",
+        "The color devices with PRO version and MAX version support auto color correction based on multi-spectral fusion technology.",
+        "The device with MAX version supports lens focusing and light source control, which are sold separately.",
+        "Adopts GigE interface and max. transmission distance of 100 meters without relay.",
+        "Compatible with GigE Vision V2.0 Protocol, GenlCam Standard, and third-party software based on the protocol and standard."
       ]
     },
     {
@@ -1351,14 +1294,13 @@ window.BITMAP_CATALOG = {
         "Ingress Rating": "IP40"
       },
       "description": "Hikrobot 3rd Gen. 3.1 MP mono area-scan camera with a Stacked BSI global shutter sensor on GigE Vision. BASE tier is the cost-optimised variant with standard connectors. PoE means one cable carries power and data over long runs.",
-      "pros": [
-        "Stacked BSI global shutter sensor — short exposures on moving parts",
-        "Lowest-cost entry into the 3rd-gen BSI range, PoE-capable"
-      ],
-      "cons": [
-        "GigE bandwidth caps frame rate at full resolution",
-        "IP40 only — seal the enclosure for washdown areas",
-        "MVS software is thinner than Basler's Pylon tooling"
+      "features": [
+        "The devices with PRO version and MAX version support waterproof connector.",
+        "The devices with PRO version and MAX version adopt precision temperature control design for fast heat balance.",
+        "The color devices with PRO version and MAX version support auto color correction based on multi-spectral fusion technology.",
+        "The device with MAX version supports lens focusing and light source control, which are sold separately.",
+        "Adopts GigE interface and max. transmission distance of 100 meters without relay.",
+        "Compatible with GigE Vision V2.0 Protocol, GenlCam Standard, and third-party software based on the protocol and standard."
       ]
     },
     {
@@ -1385,14 +1327,13 @@ window.BITMAP_CATALOG = {
         "Ingress Rating": "IP40"
       },
       "description": "Hikrobot 3rd Gen. 3.1 MP colour area-scan camera with a Stacked BSI global shutter sensor on GigE Vision. BASE tier is the cost-optimised variant with standard connectors. PoE means one cable carries power and data over long runs.",
-      "pros": [
-        "Stacked BSI global shutter sensor — short exposures on moving parts",
-        "Lowest-cost entry into the 3rd-gen BSI range, PoE-capable"
-      ],
-      "cons": [
-        "GigE bandwidth caps frame rate at full resolution",
-        "IP40 only — seal the enclosure for washdown areas",
-        "MVS software is thinner than Basler's Pylon tooling"
+      "features": [
+        "The devices with PRO version and MAX version support waterproof connector.",
+        "The devices with PRO version and MAX version adopt precision temperature control design for fast heat balance.",
+        "The color devices with PRO version and MAX version support auto color correction based on multi-spectral fusion technology.",
+        "The device with MAX version supports lens focusing and light source control, which are sold separately.",
+        "Adopts GigE interface and max. transmission distance of 100 meters without relay.",
+        "Compatible with GigE Vision V2.0 Protocol, GenlCam Standard, and third-party software based on the protocol and standard."
       ]
     },
     {
@@ -1419,14 +1360,13 @@ window.BITMAP_CATALOG = {
         "Ingress Rating": "IP40"
       },
       "description": "Hikrobot 3rd Gen. 3.1 MP mono area-scan camera with a Stacked BSI global shutter sensor on USB3 Vision. BASE tier is the cost-optimised variant with standard connectors. Type-C USB3 Vision connection suits bench work and compact stations.",
-      "pros": [
-        "Stacked BSI global shutter sensor — short exposures on moving parts",
-        "USB bus-powered — no external supply needed"
-      ],
-      "cons": [
-        "USB3 cable runs limited to ~5 m active",
-        "IP40 only — seal the enclosure for washdown areas",
-        "MVS software is thinner than Basler's Pylon tooling"
+      "features": [
+        "The devices with PRO version and MAX version support waterproof connector.",
+        "The devices with PRO version and MAX version adopt precision temperature control design for fast heat balance.",
+        "The color devices with PRO version and MAX version support auto color correction based on multi-spectral fusion technology.",
+        "The device with MAX version supports lens focusing and light source control, which are sold separately.",
+        "Adopts Type-C interface and supports higher transmission bandwidth.",
+        "Compatible with USB3 Vision Protocol, GenlCam Standard, and the third-party software based on the protocol and standard."
       ]
     },
     {
@@ -1453,14 +1393,13 @@ window.BITMAP_CATALOG = {
         "Ingress Rating": "IP40"
       },
       "description": "Hikrobot 3rd Gen. 3.1 MP colour area-scan camera with a Stacked BSI global shutter sensor on USB3 Vision. BASE tier is the cost-optimised variant with standard connectors. Type-C USB3 Vision connection suits bench work and compact stations.",
-      "pros": [
-        "Stacked BSI global shutter sensor — short exposures on moving parts",
-        "USB bus-powered — no external supply needed"
-      ],
-      "cons": [
-        "USB3 cable runs limited to ~5 m active",
-        "IP40 only — seal the enclosure for washdown areas",
-        "MVS software is thinner than Basler's Pylon tooling"
+      "features": [
+        "The devices with PRO version and MAX version support waterproof connector.",
+        "The devices with PRO version and MAX version adopt precision temperature control design for fast heat balance.",
+        "The color devices with PRO version and MAX version support auto color correction based on multi-spectral fusion technology.",
+        "The device with MAX version supports lens focusing and light source control, which are sold separately.",
+        "Adopts Type-C interface and supports higher transmission bandwidth.",
+        "Compatible with USB3 Vision Protocol, GenlCam Standard, and the third-party software based on the protocol and standard."
       ]
     },
     {
@@ -1487,15 +1426,13 @@ window.BITMAP_CATALOG = {
         "Ingress Rating": "IP67"
       },
       "description": "Hikrobot 3rd Gen. 3.1 MP mono area-scan camera with a Stacked BSI global shutter sensor on GigE Vision. PRO tier adds IP67 sealing, waterproof M12 X-coded connectors and precision temperature control for fast heat balance. PoE means one cable carries power and data over long runs.",
-      "pros": [
-        "Stacked BSI global shutter sensor — short exposures on moving parts",
-        "IP67 with waterproof M12 X-coded connectors",
-        "Precision temperature control keeps output stable"
-      ],
-      "cons": [
-        "GigE bandwidth caps frame rate at full resolution",
-        "Waterproof M12 cabling costs more than RJ45",
-        "MVS software is thinner than Basler's Pylon tooling"
+      "features": [
+        "The devices with PRO version and MAX version support waterproof connector.",
+        "The devices with PRO version and MAX version adopt precision temperature control design for fast heat balance.",
+        "The color devices with PRO version and MAX version support auto color correction based on multi-spectral fusion technology.",
+        "The device with MAX version supports lens focusing and light source control, which are sold separately.",
+        "Adopts GigE interface and max. transmission distance of 100 meters without relay.",
+        "Compatible with GigE Vision V2.0 Protocol, GenlCam Standard, and third-party software based on the protocol and standard."
       ]
     },
     {
@@ -1522,15 +1459,13 @@ window.BITMAP_CATALOG = {
         "Ingress Rating": "IP67"
       },
       "description": "Hikrobot 3rd Gen. 3.1 MP colour area-scan camera with a Stacked BSI global shutter sensor on GigE Vision. PRO tier adds IP67 sealing, waterproof M12 X-coded connectors and precision temperature control for fast heat balance. PoE means one cable carries power and data over long runs.",
-      "pros": [
-        "Stacked BSI global shutter sensor — short exposures on moving parts",
-        "IP67 with waterproof M12 X-coded connectors",
-        "Precision temperature control keeps output stable"
-      ],
-      "cons": [
-        "GigE bandwidth caps frame rate at full resolution",
-        "Waterproof M12 cabling costs more than RJ45",
-        "MVS software is thinner than Basler's Pylon tooling"
+      "features": [
+        "The devices with PRO version and MAX version support waterproof connector.",
+        "The devices with PRO version and MAX version adopt precision temperature control design for fast heat balance.",
+        "The color devices with PRO version and MAX version support auto color correction based on multi-spectral fusion technology.",
+        "The device with MAX version supports lens focusing and light source control, which are sold separately.",
+        "Adopts GigE interface and max. transmission distance of 100 meters without relay.",
+        "Compatible with GigE Vision V2.0 Protocol, GenlCam Standard, and third-party software based on the protocol and standard."
       ]
     },
     {
@@ -1557,15 +1492,13 @@ window.BITMAP_CATALOG = {
         "Ingress Rating": "IP67"
       },
       "description": "Hikrobot 3rd Gen. 3.1 MP mono area-scan camera with a Stacked BSI global shutter sensor on USB3 Vision. PRO tier adds IP67 sealing, waterproof M12 X-coded connectors and precision temperature control for fast heat balance. Type-C USB3 Vision connection suits bench work and compact stations.",
-      "pros": [
-        "Stacked BSI global shutter sensor — short exposures on moving parts",
-        "IP67 with waterproof M12 X-coded connectors",
-        "Precision temperature control keeps output stable"
-      ],
-      "cons": [
-        "USB3 cable runs limited to ~5 m active",
-        "Waterproof M12 cabling costs more than RJ45",
-        "MVS software is thinner than Basler's Pylon tooling"
+      "features": [
+        "The devices with PRO version and MAX version support waterproof connector.",
+        "The devices with PRO version and MAX version adopt precision temperature control design for fast heat balance.",
+        "The color devices with PRO version and MAX version support auto color correction based on multi-spectral fusion technology.",
+        "The device with MAX version supports lens focusing and light source control, which are sold separately.",
+        "Adopts Type-C interface and supports higher transmission bandwidth.",
+        "Compatible with USB3 Vision Protocol, GenlCam Standard, and the third-party software based on the protocol and standard."
       ]
     },
     {
@@ -1592,15 +1525,13 @@ window.BITMAP_CATALOG = {
         "Ingress Rating": "IP67"
       },
       "description": "Hikrobot 3rd Gen. 3.1 MP colour area-scan camera with a Stacked BSI global shutter sensor on USB3 Vision. PRO tier adds IP67 sealing, waterproof M12 X-coded connectors and precision temperature control for fast heat balance. Type-C USB3 Vision connection suits bench work and compact stations.",
-      "pros": [
-        "Stacked BSI global shutter sensor — short exposures on moving parts",
-        "IP67 with waterproof M12 X-coded connectors",
-        "Precision temperature control keeps output stable"
-      ],
-      "cons": [
-        "USB3 cable runs limited to ~5 m active",
-        "Waterproof M12 cabling costs more than RJ45",
-        "MVS software is thinner than Basler's Pylon tooling"
+      "features": [
+        "The devices with PRO version and MAX version support waterproof connector.",
+        "The devices with PRO version and MAX version adopt precision temperature control design for fast heat balance.",
+        "The color devices with PRO version and MAX version support auto color correction based on multi-spectral fusion technology.",
+        "The device with MAX version supports lens focusing and light source control, which are sold separately.",
+        "Adopts Type-C interface and supports higher transmission bandwidth.",
+        "Compatible with USB3 Vision Protocol, GenlCam Standard, and the third-party software based on the protocol and standard."
       ]
     },
     {
@@ -1627,15 +1558,13 @@ window.BITMAP_CATALOG = {
         "Ingress Rating": "IP67"
       },
       "description": "Hikrobot 3rd Gen. 3.1 MP mono area-scan camera with a Stacked BSI global shutter sensor on GigE Vision. MAX tier adds a control interface for motorised lenses and on-camera lighting, plus IP67 sealing with waterproof M12 connectors. PoE means one cable carries power and data over long runs.",
-      "pros": [
-        "Stacked BSI global shutter sensor — short exposures on moving parts",
-        "On-camera control interface for motorised lenses and lighting",
-        "IP67 with waterproof M12 connectors"
-      ],
-      "cons": [
-        "GigE bandwidth caps frame rate at full resolution",
-        "Waterproof M12 cabling costs more than RJ45",
-        "MVS software is thinner than Basler's Pylon tooling"
+      "features": [
+        "The devices with PRO version and MAX version support waterproof connector.",
+        "The devices with PRO version and MAX version adopt precision temperature control design for fast heat balance.",
+        "The color devices with PRO version and MAX version support auto color correction based on multi-spectral fusion technology.",
+        "The device with MAX version supports lens focusing and light source control, which are sold separately.",
+        "Adopts GigE interface and max. transmission distance of 100 meters without relay.",
+        "Compatible with GigE Vision V2.0 Protocol, GenlCam Standard, and third-party software based on the protocol and standard."
       ]
     },
     {
@@ -1662,15 +1591,13 @@ window.BITMAP_CATALOG = {
         "Ingress Rating": "IP67"
       },
       "description": "Hikrobot 3rd Gen. 3.1 MP colour area-scan camera with a Stacked BSI global shutter sensor on GigE Vision. MAX tier adds a control interface for motorised lenses and on-camera lighting, plus IP67 sealing with waterproof M12 connectors. PoE means one cable carries power and data over long runs.",
-      "pros": [
-        "Stacked BSI global shutter sensor — short exposures on moving parts",
-        "On-camera control interface for motorised lenses and lighting",
-        "IP67 with waterproof M12 connectors"
-      ],
-      "cons": [
-        "GigE bandwidth caps frame rate at full resolution",
-        "Waterproof M12 cabling costs more than RJ45",
-        "MVS software is thinner than Basler's Pylon tooling"
+      "features": [
+        "The devices with PRO version and MAX version support waterproof connector.",
+        "The devices with PRO version and MAX version adopt precision temperature control design for fast heat balance.",
+        "The color devices with PRO version and MAX version support auto color correction based on multi-spectral fusion technology.",
+        "The device with MAX version supports lens focusing and light source control, which are sold separately.",
+        "Adopts GigE interface and max. transmission distance of 100 meters without relay.",
+        "Compatible with GigE Vision V2.0 Protocol, GenlCam Standard, and third-party software based on the protocol and standard."
       ]
     },
     {
@@ -1697,12 +1624,13 @@ window.BITMAP_CATALOG = {
         "Ingress Rating": "IP67"
       },
       "description": "Hikrobot 3rd Gen. 3.1 MP mono area-scan camera with a Stacked BSI global shutter sensor on GigE Vision. BASE tier is the cost-optimised variant with standard connectors. PoE means one cable carries power and data over long runs.",
-      "pros": [
-        "Stacked BSI global shutter sensor — short exposures on moving parts"
-      ],
-      "cons": [
-        "GigE bandwidth caps frame rate at full resolution",
-        "MVS software is thinner than Basler's Pylon tooling"
+      "features": [
+        "The devices with PRO version and MAX version support waterproof connector.",
+        "The devices with PRO version and MAX version adopt precision temperature control design for fast heat balance.",
+        "The color devices with PRO version and MAX version support auto color correction based on multi-spectral fusion technology.",
+        "The device with MAX version supports lens focusing and light source control, which are sold separately.",
+        "Adopts GigE interface and max. transmission distance of 100 meters without relay.",
+        "Compatible with GigE Vision V2.0 Protocol, GenlCam Standard, and third-party software based on the protocol and standard."
       ]
     },
     {
@@ -1729,12 +1657,13 @@ window.BITMAP_CATALOG = {
         "Ingress Rating": "IP67"
       },
       "description": "Hikrobot 3rd Gen. 3.1 MP colour area-scan camera with a Stacked BSI global shutter sensor on GigE Vision. BASE tier is the cost-optimised variant with standard connectors. PoE means one cable carries power and data over long runs.",
-      "pros": [
-        "Stacked BSI global shutter sensor — short exposures on moving parts"
-      ],
-      "cons": [
-        "GigE bandwidth caps frame rate at full resolution",
-        "MVS software is thinner than Basler's Pylon tooling"
+      "features": [
+        "The devices with PRO version and MAX version support waterproof connector.",
+        "The devices with PRO version and MAX version adopt precision temperature control design for fast heat balance.",
+        "The color devices with PRO version and MAX version support auto color correction based on multi-spectral fusion technology.",
+        "The device with MAX version supports lens focusing and light source control, which are sold separately.",
+        "Adopts GigE interface and max. transmission distance of 100 meters without relay.",
+        "Compatible with GigE Vision V2.0 Protocol, GenlCam Standard, and third-party software based on the protocol and standard."
       ]
     },
     {
@@ -1761,15 +1690,13 @@ window.BITMAP_CATALOG = {
         "Ingress Rating": "IP67"
       },
       "description": "Hikrobot 3rd Gen. 3.1 MP mono area-scan camera with a Stacked BSI global shutter sensor on USB3 Vision. MAX tier adds a control interface for motorised lenses and on-camera lighting, plus IP67 sealing with waterproof M12 connectors. Type-C USB3 Vision connection suits bench work and compact stations.",
-      "pros": [
-        "Stacked BSI global shutter sensor — short exposures on moving parts",
-        "On-camera control interface for motorised lenses and lighting",
-        "IP67 with waterproof M12 connectors"
-      ],
-      "cons": [
-        "USB3 cable runs limited to ~5 m active",
-        "Waterproof M12 cabling costs more than RJ45",
-        "MVS software is thinner than Basler's Pylon tooling"
+      "features": [
+        "The devices with PRO version and MAX version support waterproof connector.",
+        "The devices with PRO version and MAX version adopt precision temperature control design for fast heat balance.",
+        "The color devices with PRO version and MAX version support auto color correction based on multi-spectral fusion technology.",
+        "The device with MAX version supports lens focusing and light source control, which are sold separately.",
+        "Adopts Type-C interface and supports higher transmission bandwidth.",
+        "Compatible with USB3 Vision Protocol, GenlCam Standard, and the third-party software based on the protocol and standard."
       ]
     },
     {
@@ -1796,15 +1723,13 @@ window.BITMAP_CATALOG = {
         "Ingress Rating": "IP67"
       },
       "description": "Hikrobot 3rd Gen. 3.1 MP colour area-scan camera with a Stacked BSI global shutter sensor on USB3 Vision. MAX tier adds a control interface for motorised lenses and on-camera lighting, plus IP67 sealing with waterproof M12 connectors. Type-C USB3 Vision connection suits bench work and compact stations.",
-      "pros": [
-        "Stacked BSI global shutter sensor — short exposures on moving parts",
-        "On-camera control interface for motorised lenses and lighting",
-        "IP67 with waterproof M12 connectors"
-      ],
-      "cons": [
-        "USB3 cable runs limited to ~5 m active",
-        "Waterproof M12 cabling costs more than RJ45",
-        "MVS software is thinner than Basler's Pylon tooling"
+      "features": [
+        "The devices with PRO version and MAX version support waterproof connector.",
+        "The devices with PRO version and MAX version adopt precision temperature control design for fast heat balance.",
+        "The color devices with PRO version and MAX version support auto color correction based on multi-spectral fusion technology.",
+        "The device with MAX version supports lens focusing and light source control, which are sold separately.",
+        "Adopts Type-C interface and supports higher transmission bandwidth.",
+        "Compatible with USB3 Vision Protocol, GenlCam Standard, and the third-party software based on the protocol and standard."
       ]
     },
     {
@@ -1831,14 +1756,13 @@ window.BITMAP_CATALOG = {
         "Ingress Rating": "IP40"
       },
       "description": "Hikrobot 3rd Gen. 5 MP mono area-scan camera with a Stacked BSI global shutter sensor on GigE Vision. BASE tier is the cost-optimised variant with standard connectors. PoE means one cable carries power and data over long runs.",
-      "pros": [
-        "Stacked BSI global shutter sensor — short exposures on moving parts",
-        "Lowest-cost entry into the 3rd-gen BSI range, PoE-capable"
-      ],
-      "cons": [
-        "GigE bandwidth caps frame rate at full resolution",
-        "IP40 only — seal the enclosure for washdown areas",
-        "MVS software is thinner than Basler's Pylon tooling"
+      "features": [
+        "The devices with PRO version and MAX version support waterproof connector.",
+        "The devices with PRO version and MAX version adopt precision temperature control design for fast heat balance.",
+        "The color devices with PRO version and MAX version support auto color correction based on multi-spectral fusion technology.",
+        "The device with MAX version supports lens focusing and light source control, which are sold separately.",
+        "Adopts GigE interface and max. transmission distance of 100 meters without relay.",
+        "Compatible with GigE Vision V2.0 Protocol, GenlCam Standard, and third-party software based on the protocol and standard."
       ]
     },
     {
@@ -1865,14 +1789,13 @@ window.BITMAP_CATALOG = {
         "Ingress Rating": "IP40"
       },
       "description": "Hikrobot 3rd Gen. 5 MP colour area-scan camera with a Stacked BSI global shutter sensor on GigE Vision. BASE tier is the cost-optimised variant with standard connectors. PoE means one cable carries power and data over long runs.",
-      "pros": [
-        "Stacked BSI global shutter sensor — short exposures on moving parts",
-        "Lowest-cost entry into the 3rd-gen BSI range, PoE-capable"
-      ],
-      "cons": [
-        "GigE bandwidth caps frame rate at full resolution",
-        "IP40 only — seal the enclosure for washdown areas",
-        "MVS software is thinner than Basler's Pylon tooling"
+      "features": [
+        "The devices with PRO version and MAX version support waterproof connector.",
+        "The devices with PRO version and MAX version adopt precision temperature control design for fast heat balance.",
+        "The color devices with PRO version and MAX version support auto color correction based on multi-spectral fusion technology.",
+        "The device with MAX version supports lens focusing and light source control, which are sold separately.",
+        "Adopts GigE interface and max. transmission distance of 100 meters without relay.",
+        "Compatible with GigE Vision V2.0 Protocol, GenlCam Standard, and third-party software based on the protocol and standard."
       ]
     },
     {
@@ -1899,14 +1822,13 @@ window.BITMAP_CATALOG = {
         "Ingress Rating": "IP40"
       },
       "description": "Hikrobot 3rd Gen. 5 MP mono area-scan camera with a Stacked BSI global shutter sensor on USB3 Vision. BASE tier is the cost-optimised variant with standard connectors. Type-C USB3 Vision connection suits bench work and compact stations.",
-      "pros": [
-        "Stacked BSI global shutter sensor — short exposures on moving parts",
-        "USB bus-powered — no external supply needed"
-      ],
-      "cons": [
-        "USB3 cable runs limited to ~5 m active",
-        "IP40 only — seal the enclosure for washdown areas",
-        "MVS software is thinner than Basler's Pylon tooling"
+      "features": [
+        "The devices with PRO version and MAX version support waterproof connector.",
+        "The devices with PRO version and MAX version adopt precision temperature control design for fast heat balance.",
+        "The color devices with PRO version and MAX version support auto color correction based on multi-spectral fusion technology.",
+        "The device with MAX version supports lens focusing and light source control, which are sold separately.",
+        "Adopts Type-C interface and supports higher transmission bandwidth.",
+        "Compatible with USB3 Vision Protocol, GenlCam Standard, and the third-party software based on the protocol and standard."
       ]
     },
     {
@@ -1933,14 +1855,13 @@ window.BITMAP_CATALOG = {
         "Ingress Rating": "IP40"
       },
       "description": "Hikrobot 3rd Gen. 5 MP colour area-scan camera with a Stacked BSI global shutter sensor on USB3 Vision. BASE tier is the cost-optimised variant with standard connectors. Type-C USB3 Vision connection suits bench work and compact stations.",
-      "pros": [
-        "Stacked BSI global shutter sensor — short exposures on moving parts",
-        "USB bus-powered — no external supply needed"
-      ],
-      "cons": [
-        "USB3 cable runs limited to ~5 m active",
-        "IP40 only — seal the enclosure for washdown areas",
-        "MVS software is thinner than Basler's Pylon tooling"
+      "features": [
+        "The devices with PRO version and MAX version support waterproof connector.",
+        "The devices with PRO version and MAX version adopt precision temperature control design for fast heat balance.",
+        "The color devices with PRO version and MAX version support auto color correction based on multi-spectral fusion technology.",
+        "The device with MAX version supports lens focusing and light source control, which are sold separately.",
+        "Adopts Type-C interface and supports higher transmission bandwidth.",
+        "Compatible with USB3 Vision Protocol, GenlCam Standard, and the third-party software based on the protocol and standard."
       ]
     },
     {
@@ -1967,15 +1888,13 @@ window.BITMAP_CATALOG = {
         "Ingress Rating": "IP67"
       },
       "description": "Hikrobot 3rd Gen. 5 MP mono area-scan camera with a Stacked BSI global shutter sensor on GigE Vision. PRO tier adds IP67 sealing, waterproof M12 X-coded connectors and precision temperature control for fast heat balance. PoE means one cable carries power and data over long runs.",
-      "pros": [
-        "Stacked BSI global shutter sensor — short exposures on moving parts",
-        "IP67 with waterproof M12 X-coded connectors",
-        "Precision temperature control keeps output stable"
-      ],
-      "cons": [
-        "GigE bandwidth caps frame rate at full resolution",
-        "Waterproof M12 cabling costs more than RJ45",
-        "MVS software is thinner than Basler's Pylon tooling"
+      "features": [
+        "The devices with PRO version and MAX version support waterproof connector.",
+        "The devices with PRO version and MAX version adopt precision temperature control design for fast heat balance.",
+        "The color devices with PRO version and MAX version support auto color correction based on multi-spectral fusion technology.",
+        "The device with MAX version supports lens focusing and light source control, which are sold separately.",
+        "Adopts GigE interface and max. transmission distance of 100 meters without relay.",
+        "Compatible with GigE Vision V2.0 Protocol, GenlCam Standard, and third-party software based on the protocol and standard."
       ]
     },
     {
@@ -2002,15 +1921,13 @@ window.BITMAP_CATALOG = {
         "Ingress Rating": "IP67"
       },
       "description": "Hikrobot 3rd Gen. 5 MP colour area-scan camera with a Stacked BSI global shutter sensor on GigE Vision. PRO tier adds IP67 sealing, waterproof M12 X-coded connectors and precision temperature control for fast heat balance. PoE means one cable carries power and data over long runs.",
-      "pros": [
-        "Stacked BSI global shutter sensor — short exposures on moving parts",
-        "IP67 with waterproof M12 X-coded connectors",
-        "Precision temperature control keeps output stable"
-      ],
-      "cons": [
-        "GigE bandwidth caps frame rate at full resolution",
-        "Waterproof M12 cabling costs more than RJ45",
-        "MVS software is thinner than Basler's Pylon tooling"
+      "features": [
+        "The devices with PRO version and MAX version support waterproof connector.",
+        "The devices with PRO version and MAX version adopt precision temperature control design for fast heat balance.",
+        "The color devices with PRO version and MAX version support auto color correction based on multi-spectral fusion technology.",
+        "The device with MAX version supports lens focusing and light source control, which are sold separately.",
+        "Adopts GigE interface and max. transmission distance of 100 meters without relay.",
+        "Compatible with GigE Vision V2.0 Protocol, GenlCam Standard, and third-party software based on the protocol and standard."
       ]
     },
     {
@@ -2037,15 +1954,13 @@ window.BITMAP_CATALOG = {
         "Ingress Rating": "IP67"
       },
       "description": "Hikrobot 3rd Gen. 5 MP colour area-scan camera with a Stacked BSI global shutter sensor on USB3 Vision. PRO tier adds IP67 sealing, waterproof M12 X-coded connectors and precision temperature control for fast heat balance. Type-C USB3 Vision connection suits bench work and compact stations.",
-      "pros": [
-        "Stacked BSI global shutter sensor — short exposures on moving parts",
-        "IP67 with waterproof M12 X-coded connectors",
-        "Precision temperature control keeps output stable"
-      ],
-      "cons": [
-        "USB3 cable runs limited to ~5 m active",
-        "Waterproof M12 cabling costs more than RJ45",
-        "MVS software is thinner than Basler's Pylon tooling"
+      "features": [
+        "The devices with PRO version and MAX version support waterproof connector.",
+        "The devices with PRO version and MAX version adopt precision temperature control design for fast heat balance.",
+        "The color devices with PRO version and MAX version support auto color correction based on multi-spectral fusion technology.",
+        "The device with MAX version supports lens focusing and light source control, which are sold separately.",
+        "Adopts Type-C interface and supports higher transmission bandwidth.",
+        "Compatible with USB3 Vision Protocol, GenlCam Standard, and the third-party software based on the protocol and standard."
       ]
     },
     {
@@ -2072,15 +1987,13 @@ window.BITMAP_CATALOG = {
         "Ingress Rating": "IP67"
       },
       "description": "Hikrobot 3rd Gen. 5 MP mono area-scan camera with a Stacked BSI global shutter sensor on USB3 Vision. PRO tier adds IP67 sealing, waterproof M12 X-coded connectors and precision temperature control for fast heat balance. Type-C USB3 Vision connection suits bench work and compact stations.",
-      "pros": [
-        "Stacked BSI global shutter sensor — short exposures on moving parts",
-        "IP67 with waterproof M12 X-coded connectors",
-        "Precision temperature control keeps output stable"
-      ],
-      "cons": [
-        "USB3 cable runs limited to ~5 m active",
-        "Waterproof M12 cabling costs more than RJ45",
-        "MVS software is thinner than Basler's Pylon tooling"
+      "features": [
+        "The devices with PRO version and MAX version support waterproof connector.",
+        "The devices with PRO version and MAX version adopt precision temperature control design for fast heat balance.",
+        "The color devices with PRO version and MAX version support auto color correction based on multi-spectral fusion technology.",
+        "The device with MAX version supports lens focusing and light source control, which are sold separately.",
+        "Adopts Type-C interface and supports higher transmission bandwidth.",
+        "Compatible with USB3 Vision Protocol, GenlCam Standard, and the third-party software based on the protocol and standard."
       ]
     },
     {
@@ -2107,15 +2020,13 @@ window.BITMAP_CATALOG = {
         "Ingress Rating": "IP67"
       },
       "description": "Hikrobot 3rd Gen. 5 MP mono area-scan camera with a Stacked BSI global shutter sensor on GigE Vision. MAX tier adds a control interface for motorised lenses and on-camera lighting, plus IP67 sealing with waterproof M12 connectors. PoE means one cable carries power and data over long runs.",
-      "pros": [
-        "Stacked BSI global shutter sensor — short exposures on moving parts",
-        "On-camera control interface for motorised lenses and lighting",
-        "IP67 with waterproof M12 connectors"
-      ],
-      "cons": [
-        "GigE bandwidth caps frame rate at full resolution",
-        "Waterproof M12 cabling costs more than RJ45",
-        "MVS software is thinner than Basler's Pylon tooling"
+      "features": [
+        "The devices with PRO version and MAX version support waterproof connector.",
+        "The devices with PRO version and MAX version adopt precision temperature control design for fast heat balance.",
+        "The color devices with PRO version and MAX version support auto color correction based on multi-spectral fusion technology.",
+        "The device with MAX version supports lens focusing and light source control, which are sold separately.",
+        "Adopts GigE interface and max. transmission distance of 100 meters without relay.",
+        "Compatible with GigE Vision V2.0 Protocol, GenlCam Standard, and third-party software based on the protocol and standard."
       ]
     },
     {
@@ -2142,15 +2053,13 @@ window.BITMAP_CATALOG = {
         "Ingress Rating": "IP67"
       },
       "description": "Hikrobot 3rd Gen. 5 MP colour area-scan camera with a Stacked BSI global shutter sensor on GigE Vision. MAX tier adds a control interface for motorised lenses and on-camera lighting, plus IP67 sealing with waterproof M12 connectors. PoE means one cable carries power and data over long runs.",
-      "pros": [
-        "Stacked BSI global shutter sensor — short exposures on moving parts",
-        "On-camera control interface for motorised lenses and lighting",
-        "IP67 with waterproof M12 connectors"
-      ],
-      "cons": [
-        "GigE bandwidth caps frame rate at full resolution",
-        "Waterproof M12 cabling costs more than RJ45",
-        "MVS software is thinner than Basler's Pylon tooling"
+      "features": [
+        "The devices with PRO version and MAX version support waterproof connector.",
+        "The devices with PRO version and MAX version adopt precision temperature control design for fast heat balance.",
+        "The color devices with PRO version and MAX version support auto color correction based on multi-spectral fusion technology.",
+        "The device with MAX version supports lens focusing and light source control, which are sold separately.",
+        "Adopts GigE interface and max. transmission distance of 100 meters without relay.",
+        "Compatible with GigE Vision V2.0 Protocol, GenlCam Standard, and third-party software based on the protocol and standard."
       ]
     },
     {
@@ -2177,12 +2086,13 @@ window.BITMAP_CATALOG = {
         "Ingress Rating": "IP67"
       },
       "description": "Hikrobot 3rd Gen. 5 MP mono area-scan camera with a Stacked BSI global shutter sensor on GigE Vision. BASE tier is the cost-optimised variant with standard connectors. PoE means one cable carries power and data over long runs.",
-      "pros": [
-        "Stacked BSI global shutter sensor — short exposures on moving parts"
-      ],
-      "cons": [
-        "GigE bandwidth caps frame rate at full resolution",
-        "MVS software is thinner than Basler's Pylon tooling"
+      "features": [
+        "The devices with PRO version and MAX version support waterproof connector.",
+        "The devices with PRO version and MAX version adopt precision temperature control design for fast heat balance.",
+        "The color devices with PRO version and MAX version support auto color correction based on multi-spectral fusion technology.",
+        "The device with MAX version supports lens focusing and light source control, which are sold separately.",
+        "Adopts GigE interface and max. transmission distance of 100 meters without relay.",
+        "Compatible with GigE Vision V2.0 Protocol, GenlCam Standard, and third-party software based on the protocol and standard."
       ]
     },
     {
@@ -2209,12 +2119,13 @@ window.BITMAP_CATALOG = {
         "Ingress Rating": "IP67"
       },
       "description": "Hikrobot 3rd Gen. 5 MP colour area-scan camera with a Stacked BSI global shutter sensor on GigE Vision. BASE tier is the cost-optimised variant with standard connectors. PoE means one cable carries power and data over long runs.",
-      "pros": [
-        "Stacked BSI global shutter sensor — short exposures on moving parts"
-      ],
-      "cons": [
-        "GigE bandwidth caps frame rate at full resolution",
-        "MVS software is thinner than Basler's Pylon tooling"
+      "features": [
+        "The devices with PRO version and MAX version support waterproof connector.",
+        "The devices with PRO version and MAX version adopt precision temperature control design for fast heat balance.",
+        "The color devices with PRO version and MAX version support auto color correction based on multi-spectral fusion technology.",
+        "The device with MAX version supports lens focusing and light source control, which are sold separately.",
+        "Adopts GigE interface and max. transmission distance of 100 meters without relay.",
+        "Compatible with GigE Vision V2.0 Protocol, GenlCam Standard, and third-party software based on the protocol and standard."
       ]
     },
     {
@@ -2241,15 +2152,13 @@ window.BITMAP_CATALOG = {
         "Ingress Rating": "IP67"
       },
       "description": "Hikrobot 3rd Gen. 5 MP mono area-scan camera with a Stacked BSI global shutter sensor on USB3 Vision. MAX tier adds a control interface for motorised lenses and on-camera lighting, plus IP67 sealing with waterproof M12 connectors. Type-C USB3 Vision connection suits bench work and compact stations.",
-      "pros": [
-        "Stacked BSI global shutter sensor — short exposures on moving parts",
-        "On-camera control interface for motorised lenses and lighting",
-        "IP67 with waterproof M12 connectors"
-      ],
-      "cons": [
-        "USB3 cable runs limited to ~5 m active",
-        "Waterproof M12 cabling costs more than RJ45",
-        "MVS software is thinner than Basler's Pylon tooling"
+      "features": [
+        "The devices with PRO version and MAX version support waterproof connector.",
+        "The devices with PRO version and MAX version adopt precision temperature control design for fast heat balance.",
+        "The color devices with PRO version and MAX version support auto color correction based on multi-spectral fusion technology.",
+        "The device with MAX version supports lens focusing and light source control, which are sold separately.",
+        "Adopts Type-C interface and supports higher transmission bandwidth.",
+        "Compatible with USB3 Vision Protocol, GenlCam Standard, and the third-party software based on the protocol and standard."
       ]
     },
     {
@@ -2276,15 +2185,13 @@ window.BITMAP_CATALOG = {
         "Ingress Rating": "IP67"
       },
       "description": "Hikrobot 3rd Gen. 5 MP colour area-scan camera with a Stacked BSI global shutter sensor on USB3 Vision. MAX tier adds a control interface for motorised lenses and on-camera lighting, plus IP67 sealing with waterproof M12 connectors. Type-C USB3 Vision connection suits bench work and compact stations.",
-      "pros": [
-        "Stacked BSI global shutter sensor — short exposures on moving parts",
-        "On-camera control interface for motorised lenses and lighting",
-        "IP67 with waterproof M12 connectors"
-      ],
-      "cons": [
-        "USB3 cable runs limited to ~5 m active",
-        "Waterproof M12 cabling costs more than RJ45",
-        "MVS software is thinner than Basler's Pylon tooling"
+      "features": [
+        "The devices with PRO version and MAX version support waterproof connector.",
+        "The devices with PRO version and MAX version adopt precision temperature control design for fast heat balance.",
+        "The color devices with PRO version and MAX version support auto color correction based on multi-spectral fusion technology.",
+        "The device with MAX version supports lens focusing and light source control, which are sold separately.",
+        "Adopts Type-C interface and supports higher transmission bandwidth.",
+        "Compatible with USB3 Vision Protocol, GenlCam Standard, and the third-party software based on the protocol and standard."
       ]
     }
   ]

@@ -57,6 +57,13 @@ specs/prices before launch.
   then auto-rotates the photos (pauses on hover / reduced-motion) and clicking
   any photo opens a full-screen viewer (arrows/Esc supported). Cards and related
   tiles always show the first image.
+- `features` field: the 50 Hikrobot area-scan models carry their real "Key
+  Feature" bullets harvested from the Hikrobot product API (`productIntroduction`
+  of the VisionProductContent list API), rendered in the Features tab with a
+  "as published by Hikrobot" source note. No editorial copy. Products without
+  `features` fall back to `pros`/`cons` (still used by Basler/other entries);
+  products with neither hide the Features tab. Re-run pattern: temp script
+  `harvest-features.js` (needs browser-like headers — the CDN 403s plain node).
 - New filter groups on Cameras: Colour, Shutter, Ingress Rating.
 - Re-run pipeline (if you want newer models later): the harvest script pattern is
   list API `VisionProductContent?firstModuleId=78&secondaryModuleId=145&page=1&size=50`

@@ -41,6 +41,17 @@
       "</ul></div>";
   }
 
+  /* Features: harvested vendor data first, editorial pros/cons as fallback */
+  var featHTML = "";
+  if (p.features && p.features.length) {
+    featHTML = '<div class="pdp-pl pdp-pl--feat"><h3>Key features</h3><ul>' +
+      p.features.map(function (t) { return "<li>" + esc(t) + "</li>"; }).join("") +
+      "</ul><p class=\"pdp-pl__src\">Feature list as published by " + esc(p.brand) + ".</p></div>";
+  } else {
+    featHTML = list(p.pros, "pdp-pl--pros", "Why we like it") + list(p.cons, "pdp-pl--cons", "Trade-offs");
+  }
+  var hasFeatures = !!featHTML;
+
   var imgs = window.CatalogStore.imagesOf(p);
 
   var visualHTML = "";
@@ -80,15 +91,16 @@
     "</div></div></div>" +
     '<div class="pdp-tabs" role="tablist" aria-label="Product information">' +
     '<button class="pdp-tab is-active" role="tab" id="pdp-tab-specs" aria-selected="true" aria-controls="pdp-panel-specs">Specifications</button>' +
-    '<button class="pdp-tab" role="tab" id="pdp-tab-features" aria-selected="false" aria-controls="pdp-panel-features" tabindex="-1">Features</button>' +
+    (hasFeatures ? '<button class="pdp-tab" role="tab" id="pdp-tab-features" aria-selected="false" aria-controls="pdp-panel-features" tabindex="-1">Features</button>' : "") +
     '<button class="pdp-tab" role="tab" id="pdp-tab-docs" aria-selected="false" aria-controls="pdp-panel-docs" tabindex="-1">Downloads &amp; Documentation</button>' +
     "</div>" +
     '<div class="pdp-panel" id="pdp-panel-specs" role="tabpanel" aria-labelledby="pdp-tab-specs">' +
     '<h2 class="visually-hidden">Specifications</h2>' +
     '<table class="spec-table"><tbody>' + specRows + "</tbody></table></div>" +
-    '<div class="pdp-panel" id="pdp-panel-features" role="tabpanel" aria-labelledby="pdp-tab-features" hidden>' +
-    '<h2 class="visually-hidden">Features</h2>' +
-    list(p.pros, "pdp-pl--pros", "Why we like it") + list(p.cons, "pdp-pl--cons", "Trade-offs") + "</div>" +
+    (hasFeatures
+      ? '<div class="pdp-panel" id="pdp-panel-features" role="tabpanel" aria-labelledby="pdp-tab-features" hidden>' +
+        '<h2 class="visually-hidden">Features</h2>' + featHTML + "</div>"
+      : "") +
     '<div class="pdp-panel" id="pdp-panel-docs" role="tabpanel" aria-labelledby="pdp-tab-docs" hidden>' +
     '<h2 class="visually-hidden">Downloads &amp; Documentation</h2>' +
     '<p class="lead pdp-docs__intro">Datasheets, user manuals, dimensional drawings and declarations of conformity for <strong>' + esc(p.name) + "</strong> are supplied directly by our engineers — usually the same day, together with sizing advice for lenses, cables and lighting.</p>" +

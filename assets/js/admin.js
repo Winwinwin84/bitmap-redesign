@@ -147,7 +147,7 @@
     if (!editingId) { form.hidden = true; return; }
     form.hidden = false;
     var isNew = editingId === "new";
-    var p = isNew ? { name: "", brand: "", tab: db.tabs[0] && db.tabs[0].id, sub: "", badge: "", price: "", image: "", ref: "", description: "", attributes: {}, pros: [], cons: [] }
+    var p = isNew ? { name: "", brand: "", tab: db.tabs[0] && db.tabs[0].id, sub: "", badge: "", price: "", image: "", ref: "", description: "", attributes: {}, features: [], pros: [], cons: [] }
       : db.products.find(function (x) { return x.id === editingId; });
     if (!p) { editingId = null; form.hidden = true; return; }
 
@@ -165,6 +165,7 @@
     form.elements.image.value = (Array.isArray(p.images) && p.images.length ? p.images : (p.image ? [p.image] : [])).join(", ");
     form.elements.ref.value = p.ref || "";
     form.elements.description.value = p.description || "";
+    form.elements.features.value = (p.features || []).join("\n");
     form.elements.pros.value = (p.pros || []).join("\n");
     form.elements.cons.value = (p.cons || []).join("\n");
     document.getElementById("f-attrs").innerHTML = Object.keys(p.attributes || {}).map(function (k) { return attrRow(k, p.attributes[k]); }).join("");
@@ -197,6 +198,7 @@
       image: imgList[0] || "", ref: f.ref.value.trim(),
       description: f.description.value.trim(),
       attributes: attrs,
+      features: f.features.value.split("\n").map(function (s) { return s.trim(); }).filter(Boolean),
       pros: f.pros.value.split("\n").map(function (s) { return s.trim(); }).filter(Boolean),
       cons: f.cons.value.split("\n").map(function (s) { return s.trim(); }).filter(Boolean)
     };
