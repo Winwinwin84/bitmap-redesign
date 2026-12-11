@@ -45,6 +45,7 @@
   /* ---- Typography ---- */
   --f-display: "Space Grotesk", "Inter", "Segoe UI", system-ui, sans-serif;
   --f-body: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --f-brand: "Futura", "Futura PT", "Jost", "Space Grotesk", sans-serif; /* Futura where installed; Jost is the free web stand-in */
   --f-mono: "IBM Plex Mono", "SFMono-Regular", ui-monospace, "Consolas", monospace;
 
   /* Fluid type scale */
