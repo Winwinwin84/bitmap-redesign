@@ -213,6 +213,23 @@
 }
 .nav-cta { margin-left: var(--s-3); }
 
+/* WhatsApp quick-chat bubble beside Contact */
+.nav-links a.nav-wa {
+  padding: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 1px solid var(--c-mist-200);
+  background: var(--c-white);
+  color: #0f8a4d;
+  transition: background var(--dur-fast) var(--ease-out), color var(--dur-fast) var(--ease-out), transform var(--dur-fast) var(--ease-out);
+}
+.nav-wa svg { width: 19px; height: 19px; fill: currentColor; }
+.nav-links a.nav-wa:hover { background: #25d366; color: #fff; transform: translateY(-1px); }
+
 .nav-toggle {
   display: none;
   width: 44px;
@@ -260,6 +277,7 @@ body.nav-open .nav-toggle .icon-close { display: block; }
     border-bottom: 1px solid var(--c-mist-100);
   }
   .nav-links a.is-active::after { display: none; }
+  .nav-links a.nav-wa { width: 46px; height: 46px; border-bottom: none; margin-top: var(--s-4); }
   .nav-cta { margin: var(--s-5) 0 0; justify-content: center; }
 }
 
