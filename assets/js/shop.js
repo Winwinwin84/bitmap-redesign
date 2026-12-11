@@ -18,7 +18,9 @@
   var gridEl = document.getElementById("product-grid");
   var countEl = document.getElementById("result-count");
   var emptyEl = document.getElementById("empty-state");
-  var blurbEl = document.getElementById("tab-blurb");
+  var titleEl = document.getElementById("page-title");
+  var leadEl = document.getElementById("page-lead");
+  var DEFAULT_LEAD = leadEl ? leadEl.textContent : "";
   var sortEl = document.getElementById("sort-select");
   var searchEl = document.getElementById("product-search");
 
@@ -87,9 +89,10 @@
         esc(t.label) + '<span class="cat-tab__n">' + n + "</span></button>";
     });
     tabsEl.innerHTML = html;
-    var blurb = (db.tabs.find(function (t) { return t.id === state.tab; }) || {}).blurb || "";
-    blurbEl.textContent = blurb;
-    blurbEl.hidden = !blurb;
+    var t = db.tabs.find(function (x) { return x.id === state.tab; }) || {};
+    /* hero reflects the selected category */
+    if (titleEl) titleEl.textContent = t.label || "Product catalogue";
+    if (leadEl) leadEl.textContent = t.blurb || DEFAULT_LEAD;
   }
 
   /* ---------------- Filter sidebar ---------------- */
