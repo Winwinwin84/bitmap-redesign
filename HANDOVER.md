@@ -5,7 +5,7 @@ Open `index.html` directly — everything works from `file://` (relative paths, 
 
 ## What was built
 
-A 5-page static site (index / products / services / about / contact) in plain
+A 6-page static site (index / products / services / **applications** / about / contact) in plain
 HTML/CSS/JS with a token-based design system, **plus a data-driven product shop**:
 
 - `assets/css/tokens.css` — all colors, fluid type scale, spacing, radii, shadows, motion
@@ -44,6 +44,17 @@ specs/prices before launch.
 space-separated word must appear in the product's name, brand, series, attributes
 or description. It narrows the grid, the result count and the filter counts
 together; it resets when you switch category tabs.
+
+### Applications page (added 2026-12-11)
+
+- `applications.html` — nav item **after Products** on every page. Eight industry
+  cards (Electronics & PCBA, Semiconductor, Automotive, F&B packaging, Pharma,
+  Precision machining, Logistics, Solar & battery), each with typical inspections
+  and a link to the matching shop category; plus a 3-step "how an application gets
+  proven" section and the standard CTA band. Content is generic machine-vision
+  practice (no invented client claims) — review with the client before launch.
+- The nav now collapses to the hamburger at **1020px** (was 900px) because the
+  five links + three WhatsApp pills need ~1016px.
 
 ### Shop categories = Hikrobot taxonomy (restructured 2026-12-11)
 
