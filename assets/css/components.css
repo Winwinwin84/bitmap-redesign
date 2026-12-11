@@ -442,7 +442,7 @@ body.nav-open .nav-toggle .icon-close { display: block; }
   overflow: hidden;
   background: linear-gradient(180deg, #ffffff 0%, var(--c-mist-50) 100%);
   color: var(--on-light);
-  padding-top: calc(var(--nav-h) + clamp(3.5rem, 8vw, 6.5rem));
+  padding-top: calc(var(--nav-h) + clamp(1.75rem, 4vw, 3.25rem)); /* gap under nav halved */
   padding-bottom: clamp(4rem, 9vw, 7.5rem);
 }
 .hero h1 {
