@@ -168,6 +168,10 @@
   text-decoration: none;
 }
 .brand__mark { width: 30px; height: 30px; flex: none; }
+/* Real company logo in the nav (full lockup, replaces mark + text) */
+.brand__logo { height: 34px; width: auto; display: block; flex: none; }
+/* Colour-grid crop of the logo for the dark footer (text part is dark-on-transparent) */
+.brand__mark--grid { object-fit: cover; object-position: left center; border-radius: 4px; }
 .brand__name {
   font-family: var(--f-display);
   font-weight: 700;
