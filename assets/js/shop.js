@@ -2,10 +2,9 @@
 (function () {
   "use strict";
   var db = window.CatalogStore.get();
-  var ALL = "__all";
 
   var state = {
-    tab: ALL,
+    tab: db.tabs.length ? db.tabs[0].id : null,  // no "All" view: attributes differ per category
     filters: {},          // groupKey -> Set of values
     groupSearch: {},      // groupKey -> search string
     expanded: {},         // groupKey -> bool (show more)
@@ -27,7 +26,7 @@
   }
 
   function tabProducts() {
-    return db.products.filter(function (p) { return state.tab === ALL || p.tab === state.tab; });
+    return db.products.filter(function (p) { return p.tab === state.tab; });
   }
 
   function attrVal(p, key) {
@@ -57,14 +56,14 @@
 
   /* ---------------- Tabs ---------------- */
   function renderTabs() {
-    var html = '<button class="cat-tab' + (state.tab === ALL ? " is-active" : "") + '" data-tab="' + ALL + '" aria-pressed="' + (state.tab === ALL) + '">All products</button>';
+    var html = "";
     db.tabs.forEach(function (t) {
       var n = db.products.filter(function (p) { return p.tab === t.id; }).length;
       html += '<button class="cat-tab' + (state.tab === t.id ? " is-active" : "") + '" data-tab="' + esc(t.id) + '" aria-pressed="' + (state.tab === t.id) + '">' +
         esc(t.label) + '<span class="cat-tab__n">' + n + "</span></button>";
     });
     tabsEl.innerHTML = html;
-    var blurb = state.tab === ALL ? "" : (db.tabs.find(function (t) { return t.id === state.tab; }) || {}).blurb || "";
+    var blurb = (db.tabs.find(function (t) { return t.id === state.tab; }) || {}).blurb || "";
     blurbEl.textContent = blurb;
     blurbEl.hidden = !blurb;
   }
@@ -165,7 +164,7 @@
     if (!b) return;
     state.tab = b.dataset.tab;
     state.filters = {};
-    history.replaceState(null, "", state.tab === ALL ? "products.html" : "#" + state.tab);
+    history.replaceState(null, "", "#" + state.tab);
     renderAll();
   });
 
@@ -207,12 +206,12 @@
 
   sortEl.addEventListener("change", function () { state.sort = sortEl.value; renderGrid(); });
 
-  /* Deep links: products.html#cameras etc. */
+  /* Deep links: products.html#cameras etc.; no/unknown hash lands on the first category */
   function applyHash() {
     var h = decodeURIComponent(location.hash.replace("#", ""));
-    if (h && db.tabs.some(function (t) { return t.id === h; })) state.tab = h;
+    state.tab = db.tabs.some(function (t) { return t.id === h; }) ? h : (db.tabs.length ? db.tabs[0].id : null);
   }
-  window.addEventListener("hashchange", function () { state.tab = ALL; applyHash(); state.filters = {}; renderAll(); });
+  window.addEventListener("hashchange", function () { applyHash(); state.filters = {}; renderAll(); });
 
   applyHash();
   renderAll();
