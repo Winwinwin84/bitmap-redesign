@@ -622,24 +622,24 @@ body.nav-open .nav-toggle .icon-close { display: block; }
 .wa-float a {
   display: grid;
   place-items: center;
+  align-content: center;
   border-radius: 50%;
+  text-decoration: none;
   box-shadow: 0 8px 24px rgba(29, 29, 31, 0.22);
   transition: transform var(--dur-fast) var(--ease-out), box-shadow var(--dur-fast) var(--ease-out);
 }
 .wa-float a:hover { transform: translateY(-2px); box-shadow: 0 12px 28px rgba(29, 29, 31, 0.28); }
 .wa-float a:focus-visible { outline: 3px solid var(--c-scan-600); outline-offset: 2px; }
 .wa-float__wa {
-  width: 54px;
-  padding: 9px 0 7px;
-  border-radius: 27px;
-  gap: 1px;
+  width: 58px; height: 58px;
+  gap: 2px;
   background: #25d366;
   color: #fff;
 }
-.wa-float__wa svg { width: 24px; height: 24px; fill: currentColor; }
+.wa-float__wa svg { width: 22px; height: 22px; fill: currentColor; }
 .wa-float__tag {
   font-family: var(--f-mono);
-  font-size: 9px;
+  font-size: 10px;
   font-weight: 600;
   letter-spacing: 0.08em;
   line-height: 1;
