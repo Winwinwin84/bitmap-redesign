@@ -57,19 +57,47 @@
     visualHTML +
     '<div class="pdp__head">' +
     '<p class="pdp__brand">' + esc(p.brand) + (p.sub ? " · " + esc(p.sub) : "") + "</p>" +
-    "<h1 class=\"display-m\">" + esc(p.name) + "</h1>" +
+    '<h1 class="pdp__title">' + esc(p.name) + "</h1>" +
     '<p class="lead">' + esc(p.description) + "</p>" +
     price +
     '<div class="pdp__actions">' +
     '<a class="btn btn--primary btn--lg" href="contact.html?product=' + encodeURIComponent(p.name) + '">Request a quote <span class="arrow">→</span></a>' +
     '<a class="btn btn--ghost-light btn--lg" href="mailto:sales@bitmap.com.my?subject=' + encodeURIComponent("Enquiry: " + p.name) + '">Email sales</a>' +
-    (p.ref ? '<a class="btn btn--ghost-light btn--lg" href="' + esc(p.ref) + '" target="_blank" rel="noopener">Official ' + esc(p.brand) + ' page ↗</a>' : "") +
     "</div></div></div>" +
-    '<div class="pdp__specs">' +
-    "<div><h2 class=\"h2\">Specifications</h2>" +
+    '<div class="pdp-tabs" role="tablist" aria-label="Product information">' +
+    '<button class="pdp-tab is-active" role="tab" id="pdp-tab-specs" aria-selected="true" aria-controls="pdp-panel-specs">Specifications</button>' +
+    '<button class="pdp-tab" role="tab" id="pdp-tab-features" aria-selected="false" aria-controls="pdp-panel-features" tabindex="-1">Features</button>' +
+    '<button class="pdp-tab" role="tab" id="pdp-tab-docs" aria-selected="false" aria-controls="pdp-panel-docs" tabindex="-1">Downloads &amp; Documentation</button>' +
+    "</div>" +
+    '<div class="pdp-panel" id="pdp-panel-specs" role="tabpanel" aria-labelledby="pdp-tab-specs">' +
+    '<h2 class="visually-hidden">Specifications</h2>' +
     '<table class="spec-table"><tbody>' + specRows + "</tbody></table></div>" +
-    "<div>" + list(p.pros, "pdp-pl--pros", "Why we like it") + list(p.cons, "pdp-pl--cons", "Trade-offs") + "</div>" +
+    '<div class="pdp-panel" id="pdp-panel-features" role="tabpanel" aria-labelledby="pdp-tab-features" hidden>' +
+    '<h2 class="visually-hidden">Features</h2>' +
+    list(p.pros, "pdp-pl--pros", "Why we like it") + list(p.cons, "pdp-pl--cons", "Trade-offs") + "</div>" +
+    '<div class="pdp-panel" id="pdp-panel-docs" role="tabpanel" aria-labelledby="pdp-tab-docs" hidden>' +
+    '<h2 class="visually-hidden">Downloads &amp; Documentation</h2>' +
+    '<p class="lead pdp-docs__intro">Datasheets, user manuals, dimensional drawings and declarations of conformity for <strong>' + esc(p.name) + "</strong> are supplied directly by our engineers — usually the same day, together with sizing advice for lenses, cables and lighting.</p>" +
+    '<ul class="pdp-docs">' +
+    ["Datasheet (PDF)", "User manual", "Dimensional / CAD drawings", "Declaration of conformity"]
+      .map(function (d) { return "<li>" + d + "</li>"; }).join("") +
+    "</ul>" +
+    '<p style="margin-top:var(--s-6)"><a class="btn btn--primary" href="mailto:sales@bitmap.com.my?subject=' + encodeURIComponent("Documentation request: " + p.name) + '">Request documentation <span class="arrow">→</span></a></p>' +
     "</div>";
+
+  /* Tab switching */
+  var tabbar = root.querySelector(".pdp-tabs");
+  tabbar.addEventListener("click", function (e) {
+    var b = e.target.closest(".pdp-tab");
+    if (!b) return;
+    tabbar.querySelectorAll(".pdp-tab").forEach(function (x) {
+      var on = x === b;
+      x.classList.toggle("is-active", on);
+      x.setAttribute("aria-selected", String(on));
+      x.tabIndex = on ? 0 : -1;
+    });
+    document.querySelectorAll(".pdp-panel").forEach(function (pn) { pn.hidden = pn.id !== b.getAttribute("aria-controls"); });
+  });
 
   /* Related: same tab, exclude self, max 3 */
   var rel = db.products.filter(function (x) { return x.tab === p.tab && x.id !== p.id; }).slice(0, 3);

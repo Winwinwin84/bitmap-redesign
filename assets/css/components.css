@@ -1276,6 +1276,55 @@ body.nav-open .nav-toggle .icon-close { display: block; }
   margin-top: clamp(3rem, 6vw, 5rem);
 }
 @media (max-width: 900px) { .pdp__specs { grid-template-columns: 1fr; } }
+
+/* Part-number title: half the old display size */
+.pdp__title {
+  font-family: var(--f-display);
+  font-size: clamp(1.25rem, 2vw, 1.5rem);
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  color: var(--c-mist-900);
+}
+
+/* Specifications / Features / Downloads tabs */
+.pdp-tabs {
+  display: flex;
+  gap: clamp(1.25rem, 3vw, 2.5rem);
+  overflow-x: auto;
+  scrollbar-width: none;
+  border-bottom: 1px solid var(--c-mist-200);
+  margin-top: clamp(3rem, 6vw, 5rem);
+}
+.pdp-tabs::-webkit-scrollbar { display: none; }
+.pdp-tab {
+  position: relative;
+  flex: none;
+  padding: 0.9em 0.1em;
+  font-family: var(--f-display);
+  font-size: var(--t-body);
+  font-weight: 600;
+  color: var(--c-mist-700);
+  border-bottom: 3px solid transparent;
+  transition: color var(--dur-fast) var(--ease-out), border-color var(--dur-fast) var(--ease-out);
+}
+.pdp-tab:hover { color: var(--c-mist-900); }
+.pdp-tab.is-active { color: var(--c-scan-700); border-bottom-color: var(--c-scan-600); }
+.pdp-panel { padding-top: var(--s-6); }
+.pdp-panel[hidden] { display: none; }
+.pdp-docs__intro { max-width: 62ch; }
+.pdp-docs { margin-top: var(--s-5); display: grid; gap: 0.55rem; }
+.pdp-docs li {
+  position: relative;
+  list-style: none;
+  padding-left: 1.6em;
+  font-size: var(--t-sm);
+  color: var(--on-light);
+}
+.pdp-docs li::before {
+  content: "\25AA";
+  position: absolute; left: 0;
+  color: var(--c-scan-600);
+}
 .spec-table { width: 100%; border-collapse: collapse; margin-top: var(--s-4); }
 .spec-table th, .spec-table td {
   text-align: left;
