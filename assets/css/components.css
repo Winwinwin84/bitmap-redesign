@@ -638,8 +638,8 @@ body.nav-open .nav-toggle .icon-close { display: block; }
 .wa-float a:hover { transform: translateY(-2px); box-shadow: 0 12px 28px rgba(29, 29, 31, 0.28); }
 .wa-float a:focus-visible { outline: 3px solid var(--c-scan-600); outline-offset: 2px; }
 .wa-float a.wa-float__wa {
-  width: 58px; height: 76px; /* vertical pill */
-  border-radius: 23px; /* radius reduced by 20% (29 -> 23) */
+  width: 44px; height: 57px; /* pill shrunk 25% (58x76 -> 44x57); icon + label keep their sizes */
+  border-radius: 17px;
   gap: 3px;
   background: #25d366;
   color: #fff;
