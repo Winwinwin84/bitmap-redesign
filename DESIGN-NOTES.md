@@ -42,7 +42,7 @@ borrowed from focus frames.
   IBM Plex Mono (labels/chips). Fluid `clamp()` scale in `tokens.css`, display tracking
   tightened to −0.03em like Apple's SF display usage.
 - **Rhythm:** Apple-style alternating full-bleed tiles (dark ↔ light) so every section
-  reads as a chapter; Basler-style product-family bar directly under the hero;
+  reads as a chapter; product-family bar directly under the hero;
   Xiaomi-style rigid card anatomy (visual → title → spec line → link).
 - **Motion:** scroll-reveal via IntersectionObserver (staggered with `data-reveal-delay`),
   animated hero "inspection viewport" (scanline + target lock), subtle pointer parallax on
@@ -55,9 +55,9 @@ borrowed from focus frames.
    keeping facts (company name, SSM no., addresses, service names, category names,
    history dates) exactly as on the live site. Original copy is preserved in
    `research/content-inventory.md` for comparison.
-2. **Basler partner claim.** The live shop sells 12+ Basler camera lines, so I state
-   "Basler camera partner / full Basler range". If the distribution agreement has
-   lapsed, remove those mentions (search for "Basler").
+2. **Brand-partner claims.** Resolved Dec 2026: client confirmed no vendor
+   partnership — all brand-partner wording and that vendor's camera models were
+   removed from the site and catalogue.
 3. **No phone numbers.** None are published on the current site, so none were invented.
    Contact = email + form + addresses. Add real numbers when provided.
 4. **No client logos / case studies** exist publicly → the trust section uses only

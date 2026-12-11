@@ -17,14 +17,14 @@ HTML/CSS/JS with a token-based design system, **plus a data-driven product shop*
 - `assets/data/catalog.js` — **the catalogue database** (tabs, sub-categories, filter groups,
   card attributes, products with attributes/pros/cons/optional price). Single source of truth.
 - `assets/js/catalog-store.js` — loads catalog + localStorage overlay; shared SVG art library
-- `assets/js/shop.js` — products.html: category tabs, Basler-style filter sidebar
+- `assets/js/shop.js` — products.html: category tabs, filter sidebar
   (per-category groups, live counts, group search, show-more), sort, card grid
 - `assets/js/product-page.js` — product.html?id=…: detail page with spec table, pros/cons,
   related products
 - `assets/js/admin.js` + `admin.html` — **catalogue admin studio**: CRUD categories,
   sub-categories, products, attribute→filter/card config; edits persist in localStorage;
   Export/Import catalog.js publishes them to the site
-- `research/benchmark-analysis.md` — critique of Hikrobotics / Basler / Apple / Xiaomi MY
+- `research/benchmark-analysis.md` — critique of Hikrobotics / a leading vision-vendor site / Apple / Xiaomi MY
 - `research/content-inventory.md` — every fact extracted from the live bitmap.com.my
 - `DESIGN-NOTES.md` — full assumptions log (read this second)
 
@@ -68,14 +68,14 @@ specs/prices before launch.
 - `specs` field: the full vendor spec sheet, harvested per model from
   `VisionProductConfig?id=<ref id>` — array of `{group, name, value}` (groups:
   Model, Performance, Electrical feature, Mechanical, General). The Specifications
-  tab renders it grouped with section headers; products without `specs` (Basler,
+  tab renders it grouped with section headers; products without `specs` (non-Hikrobot,
   manual entries) fall back to the curated `attributes` table. `attributes`
   remain the source for shop filters/cards. Re-run: temp script `harvest-specs.js`.
 - `features` field: the 50 Hikrobot area-scan models carry their real "Key
   Feature" bullets harvested from the Hikrobot product API (`productIntroduction`
   of the VisionProductContent list API), rendered in the Features tab with a
   "as published by Hikrobot" source note. No editorial copy. Products without
-  `features` fall back to `pros`/`cons` (still used by Basler/other entries);
+  `features` fall back to `pros`/`cons` (still used by non-Hikrobot entries);
   products with neither hide the Features tab. Re-run pattern: temp script
   `harvest-features.js` (needs browser-like headers — the CDN 403s plain node).
 - New filter groups on Cameras: Colour, Shutter, Ingress Rating.
@@ -111,8 +111,8 @@ specs/prices before launch.
 2. **Hybrid positioning is the spine.** Hero says "components *and* systems"; a dedicated
    "hybrid advantage" split section on the homepage states it in one sentence; the footer
    repeats it. Success criterion #2 is addressed head-on.
-3. **Apple-style rhythm, Basler structure.** Alternating white/`#f5f5f7` full-bleed
-   sections, one idea each; product-family bar under the hero (Basler pattern); rigid card anatomy
+3. **Apple-style rhythm, structured B2B catalogue layout.** Alternating white/`#f5f5f7` full-bleed
+   sections, one idea each; product-family bar under the hero; rigid card anatomy
    (Xiaomi discipline); trust built from verifiable facts only (SSM no., dates, offices).
 4. **All visuals are generated** (CSS/SVG): hero "inspection viewport" with scanline +
    target-lock animation, 10 hand-drawn category line-art icons, schematic map
@@ -150,8 +150,8 @@ specs/prices before launch.
    visual once-over yourself in the morning — the layout math is right, but taste-check
    the hero and product grid at 1440px.
 2. **Copy is my rewrite.** Tone is confident-technical. Some claims need your eyes:
-   - "Basler camera partner / full Basler range" — evidenced by the live shop's 12 Basler
-     lines, but confirm the partnership wording you're allowed to use.
+   - Brand-partner wording: REMOVED (Dec 2026) — client confirmed no vendor
+     partnership; that vendor's camera models were also pulled from the catalogue.
    - Industries list (semiconductor, solar/battery, etc.) is inferred from your market —
      trim to what you actually serve.
    - "Bench-tested in our KL lab" / "test lab & training centre" — based on the 2017
@@ -170,8 +170,8 @@ specs/prices before launch.
 
 ## Open questions for you
 
-1. Exact partner wording for Basler (and which other brands — lighting/lenses — are you
-   authorized to name?).
+1. Which brands (lighting/lenses/etc.) are you authorized to name publicly?
+   (Brand-partner claims were removed Dec 2026 per client confirmation.)
 2. Phone numbers for KL + Penang; do you want WhatsApp click-to-chat?
 3. Is the 8Trium → Emporis office history line accurate as written?
 4. Any real case studies / client logos (even anonymized: "a Bayan Lepas PCBA OEM")?

@@ -29,7 +29,7 @@ Contact form on current site has an enquiry-type selector: `Component / Service 
 
 | Category | Notes from live site |
 |---|---|
-| Camera | 17 items listed — all Basler lines: ace (Classic), ace L, ace U, aviator, beat, dart, L300, MED ace, pilot, pulse, racer, Runner → **Bitmap is a Basler camera channel partner** |
+| Camera | 17 items listed — product families of one major global camera brand (ace, dart, pilot, racer, etc.) |
 | Lens | 1 item |
 | Illumination | 5 items |
 | Acquisitions (frame grabbers) | listed, no items shown |
@@ -75,5 +75,5 @@ Contact form on current site has an enquiry-type selector: `Component / Service 
 
 - No phone numbers published anywhere on the current site → new site shows email only; phone marked as placeholder.
 - No client logos / case studies available → trust section uses factual stats (year founded, offices, categories, brands) instead of invented logos.
-- Brand partners: Basler confirmed via product list; other lines (lighting/lens brands) not visible → keep brand mentions generic ("global machine-vision brands") except Basler, which is evidenced.
+- Brand partners: one camera brand evidenced via the old product list; other lines (lighting/lens brands) not visible → keep brand mentions generic ("global machine-vision brands"). Dec 2026: client confirmed no partnership — no brand-partner claims anywhere.
 - No product photos we may reuse → all visuals are CSS/SVG-generated abstractions.

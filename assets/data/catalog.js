@@ -11,7 +11,7 @@ window.BITMAP_CATALOG = {
     {
       "id": "cameras",
       "label": "Cameras",
-      "blurb": "Industrial area, line-scan and smart cameras — the full Basler range plus Hikrobot."
+      "blurb": "Industrial area, line-scan and smart cameras — Hikrobot plus other global brands."
     },
     {
       "id": "lenses",
@@ -89,141 +89,6 @@ window.BITMAP_CATALOG = {
     "Max Frame Rate"
   ],
   "products": [
-    {
-      "id": "basler-ace2-a2503-20gm",
-      "name": "ace 2 A2503-20gm",
-      "brand": "Basler",
-      "tab": "cameras",
-      "sub": "Area Scan Cameras",
-      "badge": "Basler partner",
-      "price": "",
-      "art": "camera",
-      "attributes": {
-        "Product Type": "Area Scan Camera",
-        "Interface": "GigE Vision",
-        "Resolution": "2.3 MP",
-        "Sensor": "Sony Pregius",
-        "Max Frame Rate": "22 fps"
-      },
-      "description": "The workhorse of factory GigE vision. ace 2 pairs a proven Sony Pregius sensor with Basler's day-of-life tooling — the camera we install most often when a line needs stable, long-life inspection.",
-      "pros": [
-        "Proven GigE stability over long cable runs",
-        "Long Basler availability window — spares for years",
-        "PoE-capable: one cable to the camera"
-      ],
-      "cons": [
-        "Needs a PoE+ switch port or separate power",
-        "GigE bandwidth limits frame rate at full resolution"
-      ]
-    },
-    {
-      "id": "basler-ace2-a1920-25uc",
-      "name": "ace 2 A1920-25uc",
-      "brand": "Basler",
-      "tab": "cameras",
-      "sub": "Area Scan Cameras",
-      "badge": "Basler partner",
-      "price": "",
-      "art": "camera",
-      "attributes": {
-        "Product Type": "Area Scan Camera",
-        "Interface": "USB3 Vision",
-        "Resolution": "1.9 MP",
-        "Sensor": "Sony Pregius",
-        "Max Frame Rate": "25 fps"
-      },
-      "description": "Compact USB3 area-scan camera for bench work and compact stations where a network drop is inconvenient. Plug in, calibrate, inspect.",
-      "pros": [
-        "High frame rate at 1080p-class resolution",
-        "No network configuration — plug and inspect",
-        "Small C-mount body fits tight heads"
-      ],
-      "cons": [
-        "USB3 cable runs limited to ~5 m active",
-        "Cable routing needs strain relief on moving axes"
-      ]
-    },
-    {
-      "id": "basler-dart-daa2500-14uc",
-      "name": "dart daA2500-14uc",
-      "brand": "Basler",
-      "tab": "cameras",
-      "sub": "Area Scan Cameras",
-      "badge": "Basler partner",
-      "price": "",
-      "art": "camera",
-      "attributes": {
-        "Product Type": "Board Camera",
-        "Interface": "USB3 Vision",
-        "Resolution": "2.3 MP",
-        "Sensor": "Sony Pregius",
-        "Max Frame Rate": "14 fps"
-      },
-      "description": "Palm-sized board camera for embedded and space-constrained designs. Solder-ready board format with the same Pylon software stack as every Basler camera.",
-      "pros": [
-        "Smallest Basler footprint — fits inside enclosures",
-        "Very low power draw",
-        "Same Pylon SDK as full-size cameras"
-      ],
-      "cons": [
-        "Board format needs a carrier or custom mount",
-        "S-mount lenses only — smaller lens selection"
-      ]
-    },
-    {
-      "id": "basler-racer2-pro-hs",
-      "name": "racer 2 Pro HS",
-      "brand": "Basler",
-      "tab": "cameras",
-      "sub": "Line Scan Cameras",
-      "badge": "Basler partner",
-      "price": "",
-      "art": "camera",
-      "attributes": {
-        "Product Type": "Line Scan Camera",
-        "Interface": "Camera Link HS",
-        "Resolution": "4K (4096 px)",
-        "Sensor": "TDI line sensor",
-        "Max Line Rate": "28 kHz"
-      },
-      "description": "High-speed line-scan camera for web, PCB and label inspection. True TDI sensitivity keeps exposure short even at production line speeds.",
-      "pros": [
-        "4K TDI sensitivity at high line rates",
-        "Camera Link HS keeps data integrity at speed",
-        "Ideal for continuous web and moving parts"
-      ],
-      "cons": [
-        "Requires a compatible frame grabber",
-        "Needs careful lighting for line-scan uniformity"
-      ]
-    },
-    {
-      "id": "basler-boost-x165-lc",
-      "name": "boost X165-LC",
-      "brand": "Basler",
-      "tab": "cameras",
-      "sub": "Smart Cameras",
-      "badge": "Basler partner",
-      "price": "",
-      "art": "camera",
-      "attributes": {
-        "Product Type": "Smart Camera",
-        "Interface": "GigE Vision",
-        "Resolution": "1.6 MP",
-        "On-camera processing": "Yes (Linux runtime)",
-        "I/O": "4 in / 4 out"
-      },
-      "description": "Smart camera with on-board processing — run the whole inspection inside the camera and report pass/fail over the network. No industrial PC required.",
-      "pros": [
-        "No IPC needed — processing runs on the camera",
-        "Full Linux inside: run your own algorithms",
-        "Hardware I/O triggers directly on the line"
-      ],
-      "cons": [
-        "Heavier algorithms need careful CPU budgeting",
-        "On-camera UI is slower than desktop tooling"
-      ]
-    },
     {
       "id": "hikrobot-mml2-hd125-12mp",
       "name": "MML2-HD125-12MP",
@@ -395,7 +260,7 @@ window.BITMAP_CATALOG = {
         "Ports": "2 × SFP+",
         "Optimisation": "Filtering & DMA"
       },
-      "description": "Dual-port 10GigE PCIe card with on-card packet filtering — pulls full bandwidth from modern Basler 10G cameras without loading the CPU.",
+      "description": "Dual-port 10GigE PCIe card with on-card packet filtering — pulls full bandwidth from modern 10G cameras without loading the CPU.",
       "pros": [
         "Full 10Gbps per port, two cameras per card",
         "On-card filtering keeps CPU free for algorithms"
@@ -419,7 +284,7 @@ window.BITMAP_CATALOG = {
         "Bus": "PCIe x8",
         "Ports": "1 × SFP+"
       },
-      "description": "CLHS acquisition card matched to Basler racer line-scan cameras — deterministic capture at line rates that USB and standard GigE cannot hold.",
+      "description": "CLHS acquisition card matched to high-end line-scan cameras — deterministic capture at line rates that USB and standard GigE cannot hold.",
       "pros": [
         "Deterministic capture for line-scan",
         "Fibre runs up to 100 m between camera and IPC"

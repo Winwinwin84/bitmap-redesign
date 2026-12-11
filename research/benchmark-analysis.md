@@ -23,7 +23,7 @@ All four sites were fetched and read in full (text + structure) before designing
 
 ---
 
-## 2. Basler (baslerweb.com/en-sg) — technical B2B elegance
+## 2. Leading B2B vision-vendor site — technical B2B elegance
 
 **What they do well**
 - One-line positioning that does all the work: **"We Give Technology the Power of Sight"** + "Hardware and software from a single source." Instantly memorable, instantly clear.
@@ -103,11 +103,11 @@ it now reads as a device screen on a light page (Apple does this with product sc
 
 ## Synthesis → design language for Bitmap
 
-1. **Positioning first.** The "hybrid vision company — components + integration" idea is our version of Basler's "single source" line. It must appear in the hero, not buried.
-2. **Dark technical aesthetic.** Basler/Hikrobotics lean light; Apple alternates. We'll use a deep near-black base (#0A0E14-ish) with an electric accent (machine-vision "scan" cyan/green), light content sections for products — Apple-style alternating tiles give rhythm and let both moods shine.
+1. **Positioning first.** The "hybrid vision company — components + integration" idea is our version of the reference vendor's "single source" line. It must appear in the hero, not buried.
+2. **Dark technical aesthetic.** The B2B vision vendors lean light; Apple alternates. We'll use a deep near-black base (#0A0E14-ish) with an electric accent (machine-vision "scan" cyan/green), light content sections for products — Apple-style alternating tiles give rhythm and let both moods shine.
 3. **Type system:** a precise grotesk (e.g. "Space Grotesk" display + "Inter" body) with extreme scale contrast, tight tracking on display sizes.
-4. **Product family bar** under the hero (Basler pattern) — the 10 categories are the catalog and the nav.
+4. **Product family bar** under the hero (reference-vendor pattern) — the 10 categories are the catalog and the nav.
 5. **Card system** with fixed anatomy (Xiaomi discipline): visual, category tag, title, spec line, link.
-6. **Trust strip** (Basler): SSM number, since-2016, two offices, response time — concrete, not adjectives.
+6. **Trust strip**: SSM number, since-2016, two offices, response time — concrete, not adjectives.
 7. **Scroll storytelling** on index (Apple): reveal-on-scroll, one idea per section, alternating dark/light.
 8. **No price-led copy.** Consultative B2B: "Get a quote / Talk to an engineer."

@@ -100,7 +100,7 @@
         html += '<div class="fgroup__search"><input type="search" placeholder="Search ' + esc(key) + '" data-gsearch="' + esc(key) + '" value="' + esc(state.groupSearch[key] || "") + '"></div>';
       }
       visible.forEach(function (v) {
-        // Basler-style count: how many would remain if this value were toggled on
+        // Filter count: how many would remain if this value were toggled on
         var probe = new Set(sel); probe.add(v);
         var saved = state.filters[key]; state.filters[key] = probe;
         var n = matches(pool, key).filter(function (p) { return attrVal(p, key) === v; }).length;
