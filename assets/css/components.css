@@ -574,6 +574,43 @@ body.nav-open .nav-toggle .icon-close { display: block; }
   padding: var(--s-5);
 }
 
+/* Floating contact bubble: WhatsApp (primary) + contact-page link (secondary) */
+.wa-float {
+  position: fixed;
+  right: 18px;
+  bottom: 18px;
+  z-index: 60;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+.wa-float a {
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  box-shadow: 0 8px 24px rgba(29, 29, 31, 0.22);
+  transition: transform var(--dur-fast) var(--ease-out), box-shadow var(--dur-fast) var(--ease-out);
+}
+.wa-float a:hover { transform: translateY(-2px); box-shadow: 0 12px 28px rgba(29, 29, 31, 0.28); }
+.wa-float a:focus-visible { outline: 3px solid var(--c-scan-600); outline-offset: 2px; }
+.wa-float__wa {
+  width: 54px; height: 54px;
+  background: #25d366;
+  color: #fff;
+}
+.wa-float__wa svg { width: 28px; height: 28px; fill: currentColor; }
+.wa-float__contact {
+  width: 40px; height: 40px;
+  background: var(--c-white);
+  border: 1px solid var(--c-mist-200);
+  color: var(--on-light);
+}
+.wa-float__contact svg { width: 19px; height: 19px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+@media (max-width: 640px) {
+  .wa-float { right: 14px; bottom: calc(14px + env(safe-area-inset-bottom, 0px)); }
+}
+
 /* --------------------------------------------------------------------------
    Family bar (product strip under hero) — light
    -------------------------------------------------------------------------- */
