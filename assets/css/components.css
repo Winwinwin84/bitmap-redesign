@@ -637,9 +637,10 @@ body.nav-open .nav-toggle .icon-close { display: block; }
 }
 .wa-float a:hover { transform: translateY(-2px); box-shadow: 0 12px 28px rgba(29, 29, 31, 0.28); }
 .wa-float a:focus-visible { outline: 3px solid var(--c-scan-600); outline-offset: 2px; }
-.wa-float__wa {
-  width: 58px; height: 58px;
-  gap: 2px;
+.wa-float a.wa-float__wa {
+  width: 58px; height: 76px; /* vertical pill */
+  border-radius: 29px;
+  gap: 3px;
   background: #25d366;
   color: #fff;
 }
@@ -652,13 +653,6 @@ body.nav-open .nav-toggle .icon-close { display: block; }
   line-height: 1;
   color: #0b3d20; /* dark green: passes AA contrast on #25d366 */
 }
-.wa-float__contact {
-  width: 40px; height: 40px;
-  background: var(--c-white);
-  border: 1px solid var(--c-mist-200);
-  color: var(--on-light);
-}
-.wa-float__contact svg { width: 19px; height: 19px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
 @media (max-width: 640px) {
   .wa-float { right: 14px; bottom: calc(14px + env(safe-area-inset-bottom, 0px)); }
 }
