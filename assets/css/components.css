@@ -1487,6 +1487,38 @@ body.nav-open .nav-toggle .icon-close { display: block; }
   color: var(--on-light-dim);
 }
 
+/* Pagination under the shop grid */
+.pager {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 0.4rem;
+  margin-top: var(--s-7);
+}
+.pager[hidden] { display: none; }
+.pager__num, .pager__btn {
+  min-width: 2.4em;
+  padding: 0.5em 0.7em;
+  border: 1px solid var(--c-mist-300);
+  border-radius: var(--r-full);
+  background: var(--c-white);
+  color: var(--on-light);
+  font-family: var(--f-mono);
+  font-size: var(--t-sm);
+  cursor: pointer;
+  transition: border-color var(--dur-fast) var(--ease-out), background var(--dur-fast) var(--ease-out);
+}
+.pager__num:hover, .pager__btn:hover:not(:disabled) { border-color: var(--c-scan-600); }
+.pager__num.is-active {
+  background: var(--c-scan-700);
+  border-color: var(--c-scan-700);
+  color: #fff;
+}
+.pager__btn:disabled { opacity: 0.4; cursor: default; }
+.pager__num:focus-visible, .pager__btn:focus-visible { outline: 3px solid var(--c-scan-600); outline-offset: 2px; }
+.pager__gap { padding: 0 0.3em; color: var(--on-light-dim); }
+
 /* ==========================================================================
    Product detail (product.html)
    ========================================================================== */

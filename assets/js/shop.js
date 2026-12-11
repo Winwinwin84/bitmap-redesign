@@ -11,8 +11,10 @@
     sort: "featured",
     q: "",                // free-text search within the tab
     view: "grid",         // "grid" | "list" layout for the result cards
-    range: { min: "", max: "" }   // numeric range on the Resolution attribute (MP)
+    range: { min: "", max: "" },   // numeric range on the Resolution attribute (MP)
+    page: 1               // current page of the paginated result list
   };
+  var PAGE_SIZE = 90;
   try {
     var savedView = localStorage.getItem("bitmap-shop-view");
     if (savedView === "list" || savedView === "grid") state.view = savedView;
@@ -21,6 +23,7 @@
   var tabsEl = document.getElementById("cat-tabs");
   var filtersEl = document.getElementById("filters");
   var gridEl = document.getElementById("product-grid");
+  var pagerEl = document.getElementById("pagination");
   var countEl = document.getElementById("result-count");
   var emptyEl = document.getElementById("empty-state");
   var titleEl = document.getElementById("page-title");
@@ -286,10 +289,52 @@
 
   function renderGrid() {
     var list = filtered();
-    countEl.textContent = list.length + (list.length === 1 ? " product" : " products");
-    gridEl.innerHTML = state.view === "list" ? tableHTML(list) : list.map(cardHTML).join("");
+    var pages = Math.max(1, Math.ceil(list.length / PAGE_SIZE));
+    if (state.page > pages) state.page = pages;
+    if (state.page < 1) state.page = 1;
+    var from = (state.page - 1) * PAGE_SIZE;
+    var pageList = list.slice(from, from + PAGE_SIZE);
+    countEl.textContent = list.length + (list.length === 1 ? " product" : " products") +
+      (pages > 1 ? " · page " + state.page + " of " + pages : "");
+    gridEl.innerHTML = state.view === "list" ? tableHTML(pageList) : pageList.map(cardHTML).join("");
     emptyEl.hidden = list.length > 0;
+    renderPager(pages);
   }
+
+  /* Pagination controls: prev / numbered window / next */
+  function renderPager(pages) {
+    if (!pagerEl) return;
+    if (pages <= 1) { pagerEl.hidden = true; pagerEl.innerHTML = ""; return; }
+    var p = state.page;
+    var nums = [];
+    if (pages <= 9) {
+      for (var i = 1; i <= pages; i++) nums.push(i);
+    } else {
+      nums.push(1);
+      if (p > 3) nums.push("…");
+      for (var j = Math.max(2, p - 1); j <= Math.min(pages - 1, p + 1); j++) nums.push(j);
+      if (p < pages - 2) nums.push("…");
+      nums.push(pages);
+    }
+    var html = '<button class="pager__btn" data-page="' + (p - 1) + '"' + (p === 1 ? " disabled" : "") + ' aria-label="Previous page">←</button>';
+    nums.forEach(function (n) {
+      if (n === "…") html += '<span class="pager__gap">…</span>';
+      else html += '<button class="pager__num' + (n === p ? " is-active" : "") + '" data-page="' + n + '"' +
+        (n === p ? ' aria-current="page"' : "") + ' aria-label="Page ' + n + '">' + n + "</button>";
+    });
+    html += '<button class="pager__btn" data-page="' + (p + 1) + '"' + (p === pages ? " disabled" : "") + ' aria-label="Next page">→</button>';
+    pagerEl.innerHTML = html;
+    pagerEl.hidden = false;
+  }
+
+  if (pagerEl) pagerEl.addEventListener("click", function (e) {
+    var b = e.target.closest("[data-page]");
+    if (!b || b.disabled) return;
+    state.page = parseInt(b.dataset.page, 10);
+    renderGrid();
+    var top = gridEl.getBoundingClientRect().top + window.scrollY - 90;
+    window.scrollTo({ top: top, behavior: "smooth" });
+  });
 
   /* Grid / list layout toggle (persisted in localStorage) */
   var viewBtns = {
@@ -320,6 +365,7 @@
     state.filters = {};
     state.range = { min: "", max: "" };
     state.q = "";
+    state.page = 1;
     if (searchEl) searchEl.value = "";
     history.replaceState(null, "", "#" + state.tab);
     renderAll();
@@ -327,6 +373,7 @@
 
   if (searchEl) searchEl.addEventListener("input", function () {
     state.q = searchEl.value.trim().toLowerCase();
+    state.page = 1;
     renderFilters();
     renderGrid();
   });
@@ -346,6 +393,7 @@
     if (e.target.id === "clear-filters") {
       for (var k in state.filters) state.filters[k].clear();
       state.range = { min: "", max: "" };
+      state.page = 1;
       renderFilters(); renderGrid();
     }
   });
@@ -356,12 +404,14 @@
     var r = e.target.closest("[data-range]");
     if (!r) return;
     state.range[r.dataset.range] = r.value.trim();
+    state.page = 1;
     renderGrid();
   });
   filtersEl.addEventListener("change", function (e) {
     var r = e.target.closest("[data-range]");
     if (!r) return;
     state.range[r.dataset.range] = r.value.trim();
+    state.page = 1;
     renderFilters(); renderGrid();
   });
 
@@ -370,6 +420,7 @@
     if (!cb) return;
     var set = state.filters[cb.dataset.g] || (state.filters[cb.dataset.g] = new Set());
     if (cb.checked) set.add(cb.dataset.v); else set.delete(cb.dataset.v);
+    state.page = 1;
     renderFilters(); renderGrid();
   });
 
@@ -383,14 +434,14 @@
     if (again) { again.focus(); try { again.setSelectionRange(pos, pos); } catch (e2) {} }
   });
 
-  sortEl.addEventListener("change", function () { state.sort = sortEl.value; renderGrid(); });
+  sortEl.addEventListener("change", function () { state.sort = sortEl.value; state.page = 1; renderGrid(); });
 
   /* Deep links: products.html#cameras etc.; no/unknown hash lands on the first category */
   function applyHash() {
     var h = decodeURIComponent(location.hash.replace("#", ""));
     state.tab = db.tabs.some(function (t) { return t.id === h; }) ? h : (db.tabs.length ? db.tabs[0].id : null);
   }
-  window.addEventListener("hashchange", function () { applyHash(); state.filters = {}; state.range = { min: "", max: "" }; renderAll(); });
+  window.addEventListener("hashchange", function () { applyHash(); state.filters = {}; state.range = { min: "", max: "" }; state.page = 1; renderAll(); });
 
   applyHash();
   renderAll();
