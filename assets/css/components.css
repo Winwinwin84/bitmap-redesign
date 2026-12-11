@@ -917,7 +917,7 @@ body.nav-open .nav-toggle .icon-close { display: block; }
 }
 .page-hero h1 { color: var(--c-mist-900); max-width: 20ch; }
 .page-hero .kicker { margin-bottom: var(--s-4); }
-.page-hero .lead { margin-top: var(--s-5); }
+.page-hero .lead { margin-top: var(--s-5); max-width: none; }
 .page-hero .breadcrumb {
   margin-top: var(--s-5);
   font-family: var(--f-mono);
@@ -1100,7 +1100,7 @@ body.nav-open .nav-toggle .icon-close { display: block; }
   padding-bottom: var(--s-5);
 }
 .shop-head h1 { font-size: var(--t-display-m); }
-.shop-head .lead { margin-top: var(--s-3); }
+.shop-head .lead { margin-top: var(--s-3); max-width: none; }
 
 .cat-tabs {
   display: flex;
