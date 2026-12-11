@@ -479,6 +479,7 @@ body.nav-open .nav-toggle .icon-close { display: block; }
 @media (max-width: 980px) {
   .hero__grid { grid-template-columns: 1fr; }
   .hero__visual { max-width: 560px; }
+  .showcase { aspect-ratio: 4 / 3.4; height: auto; }
 }
 @media (max-width: 640px) {
   .hero__visual { display: none; }
@@ -488,7 +489,7 @@ body.nav-open .nav-toggle .icon-close { display: block; }
 .showcase {
   position: relative;
   margin: 0;
-  aspect-ratio: 4 / 3.4;
+  aspect-ratio: auto; /* height comes from the stretched column; image is cover-cropped */
   height: 100%;
   border: 1px solid var(--c-ink-700);
   border-radius: var(--r-lg);
