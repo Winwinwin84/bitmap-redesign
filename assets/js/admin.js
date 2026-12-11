@@ -147,7 +147,7 @@
     if (!editingId) { form.hidden = true; return; }
     form.hidden = false;
     var isNew = editingId === "new";
-    var p = isNew ? { name: "", brand: "", tab: db.tabs[0] && db.tabs[0].id, sub: "", badge: "", price: "", image: "", ref: "", description: "", attributes: {}, features: [], pros: [], cons: [] }
+    var p = isNew ? { name: "", brand: "", tab: db.tabs[0] && db.tabs[0].id, sub: "", badge: "", price: "", image: "", ref: "", description: "", attributes: {}, docs: [], features: [], pros: [], cons: [] }
       : db.products.find(function (x) { return x.id === editingId; });
     if (!p) { editingId = null; form.hidden = true; return; }
 
@@ -165,6 +165,7 @@
     form.elements.image.value = (Array.isArray(p.images) && p.images.length ? p.images : (p.image ? [p.image] : [])).join(", ");
     form.elements.ref.value = p.ref || "";
     form.elements.description.value = p.description || "";
+    form.elements.docs.value = (p.docs || []).map(function (d) { return d.label + " | " + d.url; }).join("\n");
     form.elements.features.value = (p.features || []).join("\n");
     form.elements.pros.value = (p.pros || []).join("\n");
     form.elements.cons.value = (p.cons || []).join("\n");
@@ -198,6 +199,12 @@
       image: imgList[0] || "", ref: f.ref.value.trim(),
       description: f.description.value.trim(),
       attributes: attrs,
+      docs: f.docs.value.split("\n").map(function (s) {
+        var i = s.indexOf("|");
+        if (i < 0) return null;
+        var label = s.slice(0, i).trim(), url = s.slice(i + 1).trim();
+        return label && url ? { label: label, url: url } : null;
+      }).filter(Boolean),
       features: f.features.value.split("\n").map(function (s) { return s.trim(); }).filter(Boolean),
       pros: f.pros.value.split("\n").map(function (s) { return s.trim(); }).filter(Boolean),
       cons: f.cons.value.split("\n").map(function (s) { return s.trim(); }).filter(Boolean)

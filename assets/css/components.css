@@ -1418,6 +1418,12 @@ body.lb-open { overflow: hidden; }
   position: absolute; left: 0;
   color: var(--c-scan-600);
 }
+.pdp-docs li a {
+  color: var(--c-scan-700);
+  font-weight: 600;
+  text-decoration: none;
+}
+.pdp-docs li a:hover { text-decoration: underline; }
 .spec-table { width: 100%; border-collapse: collapse; margin-top: var(--s-4); }
 .spec-table th, .spec-table td {
   text-align: left;

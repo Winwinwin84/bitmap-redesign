@@ -57,6 +57,14 @@ specs/prices before launch.
   then auto-rotates the photos (pauses on hover / reduced-motion) and clicking
   any photo opens a full-screen viewer (arrows/Esc supported). Cards and related
   tiles always show the first image.
+- `docs` field: array of `{label, url}` shown as plain links in the Downloads &
+  Documentation tab (no intro text). The 50 Hikrobot models' links were harvested
+  from `VisionProductDocument?id=<ref id>` (the same file API hikrobotics.com
+  uses; files live on itapi.hikvision.com). Products without docs show a single
+  "Request documentation" mailto. Editable in admin as "Label | URL" lines —
+  replace a harvested link with a local file (e.g. `Datasheet (PDF) |
+  assets/docs/x.pdf`) any time. Note: itapi links could not be click-verified
+  from our build environment — spot-check one; if blocked, host the PDF locally.
 - `features` field: the 50 Hikrobot area-scan models carry their real "Key
   Feature" bullets harvested from the Hikrobot product API (`productIntroduction`
   of the VisionProductContent list API), rendered in the Features tab with a

@@ -575,6 +575,20 @@ window.BITMAP_CATALOG = {
         "The device with MAX version supports lens focusing and light source control, which are sold separately.",
         "Adopts GigE interface and max. transmission distance of 100 meters without relay.",
         "Compatible with GigE Vision V2.0 Protocol, GenlCam Standard, and third-party software based on the protocol and standard."
+      ],
+      "docs": [
+        {
+          "label": "Drawing (ZIP)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:603209593&appId=OR:wt.content.ApplicationData:603209711"
+        },
+        {
+          "label": "Data Sheet (PDF)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:698587776&appId=OR:wt.content.ApplicationData:698587793"
+        },
+        {
+          "label": "User Manual (PDF)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:704373125&appId=OR:wt.content.ApplicationData:704373142"
+        }
       ]
     },
     {
@@ -608,6 +622,20 @@ window.BITMAP_CATALOG = {
         "The device with MAX version supports lens focusing and light source control, which are sold separately.",
         "Adopts GigE interface and max. transmission distance of 100 meters without relay.",
         "Compatible with GigE Vision V2.0 Protocol, GenlCam Standard, and third-party software based on the protocol and standard."
+      ],
+      "docs": [
+        {
+          "label": "Drawing (ZIP)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:603209593&appId=OR:wt.content.ApplicationData:603209711"
+        },
+        {
+          "label": "Data Sheet (PDF)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:698587776&appId=OR:wt.content.ApplicationData:698587793"
+        },
+        {
+          "label": "User Manual (PDF)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:704373125&appId=OR:wt.content.ApplicationData:704373142"
+        }
       ]
     },
     {
@@ -641,6 +669,20 @@ window.BITMAP_CATALOG = {
         "The device with MAX version supports lens focusing and light source control, which are sold separately.",
         "Adopts GigE interface and max. transmission distance of 100 meters without relay.",
         "Compatible with GigE Vision V2.0 Protocol, GenlCam Standard, and third-party software based on the protocol and standard."
+      ],
+      "docs": [
+        {
+          "label": "Drawing (ZIP)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:603209593&appId=OR:wt.content.ApplicationData:603209711"
+        },
+        {
+          "label": "Data Sheet (PDF)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:698587776&appId=OR:wt.content.ApplicationData:698587793"
+        },
+        {
+          "label": "User Manual (PDF)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:704373125&appId=OR:wt.content.ApplicationData:704373142"
+        }
       ]
     },
     {
@@ -674,6 +716,20 @@ window.BITMAP_CATALOG = {
         "The device with MAX version supports lens focusing and light source control, which are sold separately.",
         "Adopts GigE interface and max. transmission distance of 100 meters without relay.",
         "Compatible with GigE Vision V2.0 Protocol, GenlCam Standard, and third-party software based on the protocol and standard."
+      ],
+      "docs": [
+        {
+          "label": "Drawing (ZIP)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:603209593&appId=OR:wt.content.ApplicationData:603209711"
+        },
+        {
+          "label": "Data Sheet (PDF)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:698587776&appId=OR:wt.content.ApplicationData:698587793"
+        },
+        {
+          "label": "User Manual (PDF)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:704373125&appId=OR:wt.content.ApplicationData:704373142"
+        }
       ]
     },
     {
@@ -707,6 +763,20 @@ window.BITMAP_CATALOG = {
         "The device with MAX version supports lens focusing and light source control, which are sold separately.",
         "Adopts GigE interface and max. transmission distance of 100 meters without relay.",
         "Compatible with GigE Vision V2.0 Protocol, GenlCam Standard, and third-party software based on the protocol and standard."
+      ],
+      "docs": [
+        {
+          "label": "Drawing (ZIP)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:603209593&appId=OR:wt.content.ApplicationData:603209711"
+        },
+        {
+          "label": "Data Sheet (PDF)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:698587776&appId=OR:wt.content.ApplicationData:698587793"
+        },
+        {
+          "label": "User Manual (PDF)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:704373125&appId=OR:wt.content.ApplicationData:704373142"
+        }
       ]
     },
     {
@@ -740,6 +810,20 @@ window.BITMAP_CATALOG = {
         "The device with MAX version supports lens focusing and light source control, which are sold separately.",
         "Adopts GigE interface and max. transmission distance of 100 meters without relay.",
         "Compatible with GigE Vision V2.0 Protocol, GenlCam Standard, and third-party software based on the protocol and standard."
+      ],
+      "docs": [
+        {
+          "label": "Drawing (ZIP)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:603209593&appId=OR:wt.content.ApplicationData:603209711"
+        },
+        {
+          "label": "Data Sheet (PDF)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:698587776&appId=OR:wt.content.ApplicationData:698587793"
+        },
+        {
+          "label": "User Manual (PDF)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:704373125&appId=OR:wt.content.ApplicationData:704373142"
+        }
       ]
     },
     {
@@ -773,6 +857,20 @@ window.BITMAP_CATALOG = {
         "The device with MAX version supports lens focusing and light source control, which are sold separately.",
         "Adopts GigE interface and max. transmission distance of 100 meters without relay.",
         "Compatible with GigE Vision V2.0 Protocol, GenlCam Standard, and third-party software based on the protocol and standard."
+      ],
+      "docs": [
+        {
+          "label": "Data Sheet (PDF)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:698588056&appId=OR:wt.content.ApplicationData:698588073"
+        },
+        {
+          "label": "User Manual (PDF)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:704373125&appId=OR:wt.content.ApplicationData:704373142"
+        },
+        {
+          "label": "Drawing (ZIP)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:603209739&appId=OR:wt.content.ApplicationData:603209757"
+        }
       ]
     },
     {
@@ -806,6 +904,20 @@ window.BITMAP_CATALOG = {
         "The device with MAX version supports lens focusing and light source control, which are sold separately.",
         "Adopts GigE interface and max. transmission distance of 100 meters without relay.",
         "Compatible with GigE Vision V2.0 Protocol, GenlCam Standard, and third-party software based on the protocol and standard."
+      ],
+      "docs": [
+        {
+          "label": "Data Sheet (PDF)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:698588056&appId=OR:wt.content.ApplicationData:698588073"
+        },
+        {
+          "label": "User Manual (PDF)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:704373125&appId=OR:wt.content.ApplicationData:704373142"
+        },
+        {
+          "label": "Drawing (ZIP)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:603209739&appId=OR:wt.content.ApplicationData:603209757"
+        }
       ]
     },
     {
@@ -839,6 +951,20 @@ window.BITMAP_CATALOG = {
         "The device with MAX version supports lens focusing and light source control, which are sold separately.",
         "Adopts Type-C interface and supports higher transmission bandwidth.",
         "Compatible with USB3 Vision Protocol, GenlCam Standard, and the third-party software based on the protocol and standard."
+      ],
+      "docs": [
+        {
+          "label": "Data Sheet (PDF)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:698586276&appId=OR:wt.content.ApplicationData:698586293"
+        },
+        {
+          "label": "Drawing (ZIP)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:645333516&appId=OR:wt.content.ApplicationData:645333529"
+        },
+        {
+          "label": "User Manual (PDF)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:704373436&appId=OR:wt.content.ApplicationData:704373450"
+        }
       ]
     },
     {
@@ -872,6 +998,20 @@ window.BITMAP_CATALOG = {
         "The device with MAX version supports lens focusing and light source control, which are sold separately.",
         "Adopts Type-C interface and supports higher transmission bandwidth.",
         "Compatible with USB3 Vision Protocol, GenlCam Standard, and the third-party software based on the protocol and standard."
+      ],
+      "docs": [
+        {
+          "label": "Data Sheet (PDF)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:698586276&appId=OR:wt.content.ApplicationData:698586293"
+        },
+        {
+          "label": "Drawing (ZIP)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:645333516&appId=OR:wt.content.ApplicationData:645333529"
+        },
+        {
+          "label": "User Manual (PDF)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:704373436&appId=OR:wt.content.ApplicationData:704373450"
+        }
       ]
     },
     {
@@ -905,6 +1045,20 @@ window.BITMAP_CATALOG = {
         "The device with MAX version supports lens focusing and light source control, which are sold separately.",
         "Adopts GigE interface and max. transmission distance of 100 meters without relay.",
         "Compatible with GigE Vision V2.0 Protocol, GenlCam Standard, and third-party software based on the protocol and standard."
+      ],
+      "docs": [
+        {
+          "label": "Data Sheet (PDF)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:698588056&appId=OR:wt.content.ApplicationData:698588073"
+        },
+        {
+          "label": "User Manual (PDF)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:704373125&appId=OR:wt.content.ApplicationData:704373142"
+        },
+        {
+          "label": "Drawing (ZIP)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:603209739&appId=OR:wt.content.ApplicationData:603209757"
+        }
       ]
     },
     {
@@ -938,6 +1092,20 @@ window.BITMAP_CATALOG = {
         "The device with MAX version supports lens focusing and light source control, which are sold separately.",
         "Adopts GigE interface and max. transmission distance of 100 meters without relay.",
         "Compatible with GigE Vision V2.0 Protocol, GenlCam Standard, and third-party software based on the protocol and standard."
+      ],
+      "docs": [
+        {
+          "label": "Data Sheet (PDF)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:698588056&appId=OR:wt.content.ApplicationData:698588073"
+        },
+        {
+          "label": "User Manual (PDF)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:704373125&appId=OR:wt.content.ApplicationData:704373142"
+        },
+        {
+          "label": "Drawing (ZIP)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:603209739&appId=OR:wt.content.ApplicationData:603209757"
+        }
       ]
     },
     {
@@ -971,6 +1139,20 @@ window.BITMAP_CATALOG = {
         "The device with MAX version supports lens focusing and light source control, which are sold separately.",
         "Adopts GigE interface and max. transmission distance of 100 meters without relay.",
         "Compatible with GigE Vision V2.0 Protocol, GenlCam Standard, and third-party software based on the protocol and standard."
+      ],
+      "docs": [
+        {
+          "label": "Data Sheet (PDF)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:698588056&appId=OR:wt.content.ApplicationData:698588073"
+        },
+        {
+          "label": "User Manual (PDF)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:704373125&appId=OR:wt.content.ApplicationData:704373142"
+        },
+        {
+          "label": "Drawing (ZIP)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:603209739&appId=OR:wt.content.ApplicationData:603209757"
+        }
       ]
     },
     {
@@ -1004,6 +1186,20 @@ window.BITMAP_CATALOG = {
         "The device with MAX version supports lens focusing and light source control, which are sold separately.",
         "Adopts GigE interface and max. transmission distance of 100 meters without relay.",
         "Compatible with GigE Vision V2.0 Protocol, GenlCam Standard, and third-party software based on the protocol and standard."
+      ],
+      "docs": [
+        {
+          "label": "Data Sheet (PDF)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:698588056&appId=OR:wt.content.ApplicationData:698588073"
+        },
+        {
+          "label": "User Manual (PDF)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:704373125&appId=OR:wt.content.ApplicationData:704373142"
+        },
+        {
+          "label": "Drawing (ZIP)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:603209739&appId=OR:wt.content.ApplicationData:603209757"
+        }
       ]
     },
     {
@@ -1037,6 +1233,20 @@ window.BITMAP_CATALOG = {
         "The device with MAX version supports lens focusing and light source control, which are sold separately.",
         "Adopts GigE interface and max. transmission distance of 100 meters without relay.",
         "Compatible with GigE Vision V2.0 Protocol, GenlCam Standard, and third-party software based on the protocol and standard."
+      ],
+      "docs": [
+        {
+          "label": "Data Sheet (PDF)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:698588016&appId=OR:wt.content.ApplicationData:698588033"
+        },
+        {
+          "label": "User Manual (PDF)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:704373125&appId=OR:wt.content.ApplicationData:704373142"
+        },
+        {
+          "label": "Drawing (ZIP)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:603209785&appId=OR:wt.content.ApplicationData:603210003"
+        }
       ]
     },
     {
@@ -1070,6 +1280,20 @@ window.BITMAP_CATALOG = {
         "The device with MAX version supports lens focusing and light source control, which are sold separately.",
         "Adopts GigE interface and max. transmission distance of 100 meters without relay.",
         "Compatible with GigE Vision V2.0 Protocol, GenlCam Standard, and third-party software based on the protocol and standard."
+      ],
+      "docs": [
+        {
+          "label": "Data Sheet (PDF)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:698588016&appId=OR:wt.content.ApplicationData:698588033"
+        },
+        {
+          "label": "User Manual (PDF)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:704373125&appId=OR:wt.content.ApplicationData:704373142"
+        },
+        {
+          "label": "Drawing (ZIP)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:603209785&appId=OR:wt.content.ApplicationData:603210003"
+        }
       ]
     },
     {
@@ -1103,6 +1327,20 @@ window.BITMAP_CATALOG = {
         "The device with MAX version supports lens focusing and light source control, which are sold separately.",
         "Adopts Type-C interface and supports higher transmission bandwidth.",
         "Compatible with USB3 Vision Protocol, GenlCam Standard, and the third-party software based on the protocol and standard."
+      ],
+      "docs": [
+        {
+          "label": "Data Sheet (PDF)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:698586516&appId=OR:wt.content.ApplicationData:698586533"
+        },
+        {
+          "label": "Drawing (ZIP)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:645333535&appId=OR:wt.content.ApplicationData:645333548"
+        },
+        {
+          "label": "User Manual (PDF)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:704373436&appId=OR:wt.content.ApplicationData:704373450"
+        }
       ]
     },
     {
@@ -1136,6 +1374,20 @@ window.BITMAP_CATALOG = {
         "The device with MAX version supports lens focusing and light source control, which are sold separately.",
         "Adopts Type-C interface and supports higher transmission bandwidth.",
         "Compatible with USB3 Vision Protocol, GenlCam Standard, and the third-party software based on the protocol and standard."
+      ],
+      "docs": [
+        {
+          "label": "Data Sheet (PDF)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:698586516&appId=OR:wt.content.ApplicationData:698586533"
+        },
+        {
+          "label": "Drawing (ZIP)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:645333535&appId=OR:wt.content.ApplicationData:645333548"
+        },
+        {
+          "label": "User Manual (PDF)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:704373436&appId=OR:wt.content.ApplicationData:704373450"
+        }
       ]
     },
     {
@@ -1169,6 +1421,20 @@ window.BITMAP_CATALOG = {
         "The device with MAX version supports lens focusing and light source control, which are sold separately.",
         "Adopts GigE interface and max. transmission distance of 100 meters without relay.",
         "Compatible with GigE Vision V2.0 Protocol, GenlCam Standard, and third-party software based on the protocol and standard."
+      ],
+      "docs": [
+        {
+          "label": "Data Sheet (PDF)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:698588016&appId=OR:wt.content.ApplicationData:698588033"
+        },
+        {
+          "label": "User Manual (PDF)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:704373125&appId=OR:wt.content.ApplicationData:704373142"
+        },
+        {
+          "label": "Drawing (ZIP)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:603209785&appId=OR:wt.content.ApplicationData:603210003"
+        }
       ]
     },
     {
@@ -1202,6 +1468,20 @@ window.BITMAP_CATALOG = {
         "The device with MAX version supports lens focusing and light source control, which are sold separately.",
         "Adopts GigE interface and max. transmission distance of 100 meters without relay.",
         "Compatible with GigE Vision V2.0 Protocol, GenlCam Standard, and third-party software based on the protocol and standard."
+      ],
+      "docs": [
+        {
+          "label": "Data Sheet (PDF)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:698588016&appId=OR:wt.content.ApplicationData:698588033"
+        },
+        {
+          "label": "User Manual (PDF)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:704373125&appId=OR:wt.content.ApplicationData:704373142"
+        },
+        {
+          "label": "Drawing (ZIP)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:603209785&appId=OR:wt.content.ApplicationData:603210003"
+        }
       ]
     },
     {
@@ -1235,6 +1515,20 @@ window.BITMAP_CATALOG = {
         "The device with MAX version supports lens focusing and light source control, which are sold separately.",
         "Adopts GigE interface and max. transmission distance of 100 meters without relay.",
         "Compatible with GigE Vision V2.0 Protocol, GenlCam Standard, and third-party software based on the protocol and standard."
+      ],
+      "docs": [
+        {
+          "label": "Data Sheet (PDF)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:698588016&appId=OR:wt.content.ApplicationData:698588033"
+        },
+        {
+          "label": "User Manual (PDF)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:704373125&appId=OR:wt.content.ApplicationData:704373142"
+        },
+        {
+          "label": "Drawing (ZIP)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:603209785&appId=OR:wt.content.ApplicationData:603210003"
+        }
       ]
     },
     {
@@ -1268,6 +1562,20 @@ window.BITMAP_CATALOG = {
         "The device with MAX version supports lens focusing and light source control, which are sold separately.",
         "Adopts GigE interface and max. transmission distance of 100 meters without relay.",
         "Compatible with GigE Vision V2.0 Protocol, GenlCam Standard, and third-party software based on the protocol and standard."
+      ],
+      "docs": [
+        {
+          "label": "Data Sheet (PDF)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:698588016&appId=OR:wt.content.ApplicationData:698588033"
+        },
+        {
+          "label": "User Manual (PDF)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:704373125&appId=OR:wt.content.ApplicationData:704373142"
+        },
+        {
+          "label": "Drawing (ZIP)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:603209785&appId=OR:wt.content.ApplicationData:603210003"
+        }
       ]
     },
     {
@@ -1301,6 +1609,28 @@ window.BITMAP_CATALOG = {
         "The device with MAX version supports lens focusing and light source control, which are sold separately.",
         "Adopts GigE interface and max. transmission distance of 100 meters without relay.",
         "Compatible with GigE Vision V2.0 Protocol, GenlCam Standard, and third-party software based on the protocol and standard."
+      ],
+      "docs": [
+        {
+          "label": "Drawing (ZIP)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:606414801&appId=OR:wt.content.ApplicationData:606414814"
+        },
+        {
+          "label": "Drawing (ZIP)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:603210077&appId=OR:wt.content.ApplicationData:603210095"
+        },
+        {
+          "label": "Data Sheet (PDF)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:606414742&appId=OR:wt.content.ApplicationData:606414755"
+        },
+        {
+          "label": "Data Sheet (PDF)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:698588745&appId=OR:wt.content.ApplicationData:698588762"
+        },
+        {
+          "label": "User Manual (PDF)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:704373125&appId=OR:wt.content.ApplicationData:704373142"
+        }
       ]
     },
     {
@@ -1334,6 +1664,28 @@ window.BITMAP_CATALOG = {
         "The device with MAX version supports lens focusing and light source control, which are sold separately.",
         "Adopts GigE interface and max. transmission distance of 100 meters without relay.",
         "Compatible with GigE Vision V2.0 Protocol, GenlCam Standard, and third-party software based on the protocol and standard."
+      ],
+      "docs": [
+        {
+          "label": "Drawing (ZIP)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:606414801&appId=OR:wt.content.ApplicationData:606414814"
+        },
+        {
+          "label": "Drawing (ZIP)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:603210077&appId=OR:wt.content.ApplicationData:603210095"
+        },
+        {
+          "label": "Data Sheet (PDF)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:606414742&appId=OR:wt.content.ApplicationData:606414755"
+        },
+        {
+          "label": "Data Sheet (PDF)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:698588745&appId=OR:wt.content.ApplicationData:698588762"
+        },
+        {
+          "label": "User Manual (PDF)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:704373125&appId=OR:wt.content.ApplicationData:704373142"
+        }
       ]
     },
     {
@@ -1367,6 +1719,20 @@ window.BITMAP_CATALOG = {
         "The device with MAX version supports lens focusing and light source control, which are sold separately.",
         "Adopts Type-C interface and supports higher transmission bandwidth.",
         "Compatible with USB3 Vision Protocol, GenlCam Standard, and the third-party software based on the protocol and standard."
+      ],
+      "docs": [
+        {
+          "label": "Drawing (ZIP)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:616336270&appId=OR:wt.content.ApplicationData:616336283"
+        },
+        {
+          "label": "Data Sheet (PDF)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:698586556&appId=OR:wt.content.ApplicationData:698586573"
+        },
+        {
+          "label": "User Manual (PDF)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:704373436&appId=OR:wt.content.ApplicationData:704373450"
+        }
       ]
     },
     {
@@ -1400,6 +1766,20 @@ window.BITMAP_CATALOG = {
         "The device with MAX version supports lens focusing and light source control, which are sold separately.",
         "Adopts Type-C interface and supports higher transmission bandwidth.",
         "Compatible with USB3 Vision Protocol, GenlCam Standard, and the third-party software based on the protocol and standard."
+      ],
+      "docs": [
+        {
+          "label": "Drawing (ZIP)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:616336270&appId=OR:wt.content.ApplicationData:616336283"
+        },
+        {
+          "label": "Data Sheet (PDF)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:698586556&appId=OR:wt.content.ApplicationData:698586573"
+        },
+        {
+          "label": "User Manual (PDF)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:704373436&appId=OR:wt.content.ApplicationData:704373450"
+        }
       ]
     },
     {
@@ -1433,6 +1813,28 @@ window.BITMAP_CATALOG = {
         "The device with MAX version supports lens focusing and light source control, which are sold separately.",
         "Adopts GigE interface and max. transmission distance of 100 meters without relay.",
         "Compatible with GigE Vision V2.0 Protocol, GenlCam Standard, and third-party software based on the protocol and standard."
+      ],
+      "docs": [
+        {
+          "label": "Drawing (ZIP)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:606414801&appId=OR:wt.content.ApplicationData:606414814"
+        },
+        {
+          "label": "Drawing (ZIP)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:603210077&appId=OR:wt.content.ApplicationData:603210095"
+        },
+        {
+          "label": "Data Sheet (PDF)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:606414742&appId=OR:wt.content.ApplicationData:606414755"
+        },
+        {
+          "label": "Data Sheet (PDF)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:698588745&appId=OR:wt.content.ApplicationData:698588762"
+        },
+        {
+          "label": "User Manual (PDF)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:704373125&appId=OR:wt.content.ApplicationData:704373142"
+        }
       ]
     },
     {
@@ -1466,6 +1868,28 @@ window.BITMAP_CATALOG = {
         "The device with MAX version supports lens focusing and light source control, which are sold separately.",
         "Adopts GigE interface and max. transmission distance of 100 meters without relay.",
         "Compatible with GigE Vision V2.0 Protocol, GenlCam Standard, and third-party software based on the protocol and standard."
+      ],
+      "docs": [
+        {
+          "label": "Drawing (ZIP)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:606414801&appId=OR:wt.content.ApplicationData:606414814"
+        },
+        {
+          "label": "Drawing (ZIP)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:603210077&appId=OR:wt.content.ApplicationData:603210095"
+        },
+        {
+          "label": "Data Sheet (PDF)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:606414742&appId=OR:wt.content.ApplicationData:606414755"
+        },
+        {
+          "label": "Data Sheet (PDF)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:698588745&appId=OR:wt.content.ApplicationData:698588762"
+        },
+        {
+          "label": "User Manual (PDF)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:704373125&appId=OR:wt.content.ApplicationData:704373142"
+        }
       ]
     },
     {
@@ -1499,6 +1923,20 @@ window.BITMAP_CATALOG = {
         "The device with MAX version supports lens focusing and light source control, which are sold separately.",
         "Adopts Type-C interface and supports higher transmission bandwidth.",
         "Compatible with USB3 Vision Protocol, GenlCam Standard, and the third-party software based on the protocol and standard."
+      ],
+      "docs": [
+        {
+          "label": "Drawing (ZIP)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:616336270&appId=OR:wt.content.ApplicationData:616336283"
+        },
+        {
+          "label": "Data Sheet (PDF)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:698586556&appId=OR:wt.content.ApplicationData:698586573"
+        },
+        {
+          "label": "User Manual (PDF)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:704373436&appId=OR:wt.content.ApplicationData:704373450"
+        }
       ]
     },
     {
@@ -1532,6 +1970,20 @@ window.BITMAP_CATALOG = {
         "The device with MAX version supports lens focusing and light source control, which are sold separately.",
         "Adopts Type-C interface and supports higher transmission bandwidth.",
         "Compatible with USB3 Vision Protocol, GenlCam Standard, and the third-party software based on the protocol and standard."
+      ],
+      "docs": [
+        {
+          "label": "Drawing (ZIP)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:616336270&appId=OR:wt.content.ApplicationData:616336283"
+        },
+        {
+          "label": "Data Sheet (PDF)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:698586556&appId=OR:wt.content.ApplicationData:698586573"
+        },
+        {
+          "label": "User Manual (PDF)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:704373436&appId=OR:wt.content.ApplicationData:704373450"
+        }
       ]
     },
     {
@@ -1565,6 +2017,28 @@ window.BITMAP_CATALOG = {
         "The device with MAX version supports lens focusing and light source control, which are sold separately.",
         "Adopts GigE interface and max. transmission distance of 100 meters without relay.",
         "Compatible with GigE Vision V2.0 Protocol, GenlCam Standard, and third-party software based on the protocol and standard."
+      ],
+      "docs": [
+        {
+          "label": "Drawing (ZIP)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:606414801&appId=OR:wt.content.ApplicationData:606414814"
+        },
+        {
+          "label": "Drawing (ZIP)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:603210077&appId=OR:wt.content.ApplicationData:603210095"
+        },
+        {
+          "label": "Data Sheet (PDF)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:606414742&appId=OR:wt.content.ApplicationData:606414755"
+        },
+        {
+          "label": "Data Sheet (PDF)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:698588745&appId=OR:wt.content.ApplicationData:698588762"
+        },
+        {
+          "label": "User Manual (PDF)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:704373125&appId=OR:wt.content.ApplicationData:704373142"
+        }
       ]
     },
     {
@@ -1598,6 +2072,28 @@ window.BITMAP_CATALOG = {
         "The device with MAX version supports lens focusing and light source control, which are sold separately.",
         "Adopts GigE interface and max. transmission distance of 100 meters without relay.",
         "Compatible with GigE Vision V2.0 Protocol, GenlCam Standard, and third-party software based on the protocol and standard."
+      ],
+      "docs": [
+        {
+          "label": "Drawing (ZIP)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:606414801&appId=OR:wt.content.ApplicationData:606414814"
+        },
+        {
+          "label": "Drawing (ZIP)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:603210077&appId=OR:wt.content.ApplicationData:603210095"
+        },
+        {
+          "label": "Data Sheet (PDF)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:606414742&appId=OR:wt.content.ApplicationData:606414755"
+        },
+        {
+          "label": "Data Sheet (PDF)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:698588745&appId=OR:wt.content.ApplicationData:698588762"
+        },
+        {
+          "label": "User Manual (PDF)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:704373125&appId=OR:wt.content.ApplicationData:704373142"
+        }
       ]
     },
     {
@@ -1631,6 +2127,28 @@ window.BITMAP_CATALOG = {
         "The device with MAX version supports lens focusing and light source control, which are sold separately.",
         "Adopts GigE interface and max. transmission distance of 100 meters without relay.",
         "Compatible with GigE Vision V2.0 Protocol, GenlCam Standard, and third-party software based on the protocol and standard."
+      ],
+      "docs": [
+        {
+          "label": "User Manual (PDF)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:704373125&appId=OR:wt.content.ApplicationData:704373142"
+        },
+        {
+          "label": "Drawing (ZIP)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:606414801&appId=OR:wt.content.ApplicationData:606414814"
+        },
+        {
+          "label": "Drawing (ZIP)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:603210077&appId=OR:wt.content.ApplicationData:603210095"
+        },
+        {
+          "label": "Data Sheet (PDF)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:606414742&appId=OR:wt.content.ApplicationData:606414755"
+        },
+        {
+          "label": "Data Sheet (PDF)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:698588745&appId=OR:wt.content.ApplicationData:698588762"
+        }
       ]
     },
     {
@@ -1664,6 +2182,28 @@ window.BITMAP_CATALOG = {
         "The device with MAX version supports lens focusing and light source control, which are sold separately.",
         "Adopts GigE interface and max. transmission distance of 100 meters without relay.",
         "Compatible with GigE Vision V2.0 Protocol, GenlCam Standard, and third-party software based on the protocol and standard."
+      ],
+      "docs": [
+        {
+          "label": "Drawing (ZIP)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:606414801&appId=OR:wt.content.ApplicationData:606414814"
+        },
+        {
+          "label": "Drawing (ZIP)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:603210077&appId=OR:wt.content.ApplicationData:603210095"
+        },
+        {
+          "label": "Data Sheet (PDF)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:606414742&appId=OR:wt.content.ApplicationData:606414755"
+        },
+        {
+          "label": "Data Sheet (PDF)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:698588745&appId=OR:wt.content.ApplicationData:698588762"
+        },
+        {
+          "label": "User Manual (PDF)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:704373125&appId=OR:wt.content.ApplicationData:704373142"
+        }
       ]
     },
     {
@@ -1697,6 +2237,20 @@ window.BITMAP_CATALOG = {
         "The device with MAX version supports lens focusing and light source control, which are sold separately.",
         "Adopts Type-C interface and supports higher transmission bandwidth.",
         "Compatible with USB3 Vision Protocol, GenlCam Standard, and the third-party software based on the protocol and standard."
+      ],
+      "docs": [
+        {
+          "label": "Drawing (ZIP)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:616336270&appId=OR:wt.content.ApplicationData:616336283"
+        },
+        {
+          "label": "Data Sheet (PDF)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:698586556&appId=OR:wt.content.ApplicationData:698586573"
+        },
+        {
+          "label": "User Manual (PDF)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:704373436&appId=OR:wt.content.ApplicationData:704373450"
+        }
       ]
     },
     {
@@ -1730,6 +2284,20 @@ window.BITMAP_CATALOG = {
         "The device with MAX version supports lens focusing and light source control, which are sold separately.",
         "Adopts Type-C interface and supports higher transmission bandwidth.",
         "Compatible with USB3 Vision Protocol, GenlCam Standard, and the third-party software based on the protocol and standard."
+      ],
+      "docs": [
+        {
+          "label": "Drawing (ZIP)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:616336270&appId=OR:wt.content.ApplicationData:616336283"
+        },
+        {
+          "label": "Data Sheet (PDF)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:698586556&appId=OR:wt.content.ApplicationData:698586573"
+        },
+        {
+          "label": "User Manual (PDF)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:704373436&appId=OR:wt.content.ApplicationData:704373450"
+        }
       ]
     },
     {
@@ -1763,6 +2331,28 @@ window.BITMAP_CATALOG = {
         "The device with MAX version supports lens focusing and light source control, which are sold separately.",
         "Adopts GigE interface and max. transmission distance of 100 meters without relay.",
         "Compatible with GigE Vision V2.0 Protocol, GenlCam Standard, and third-party software based on the protocol and standard."
+      ],
+      "docs": [
+        {
+          "label": "Drawing (ZIP)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:603210031&appId=OR:wt.content.ApplicationData:603210049"
+        },
+        {
+          "label": "Data Sheet (PDF)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:698588785&appId=OR:wt.content.ApplicationData:698589102"
+        },
+        {
+          "label": "Data Sheet (PDF)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:606414762&appId=OR:wt.content.ApplicationData:606414775"
+        },
+        {
+          "label": "User Manual (PDF)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:704373125&appId=OR:wt.content.ApplicationData:704373142"
+        },
+        {
+          "label": "Drawing (ZIP)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:606414821&appId=OR:wt.content.ApplicationData:606414834"
+        }
       ]
     },
     {
@@ -1796,6 +2386,28 @@ window.BITMAP_CATALOG = {
         "The device with MAX version supports lens focusing and light source control, which are sold separately.",
         "Adopts GigE interface and max. transmission distance of 100 meters without relay.",
         "Compatible with GigE Vision V2.0 Protocol, GenlCam Standard, and third-party software based on the protocol and standard."
+      ],
+      "docs": [
+        {
+          "label": "Drawing (ZIP)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:603210031&appId=OR:wt.content.ApplicationData:603210049"
+        },
+        {
+          "label": "Data Sheet (PDF)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:698588785&appId=OR:wt.content.ApplicationData:698589102"
+        },
+        {
+          "label": "Data Sheet (PDF)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:606414762&appId=OR:wt.content.ApplicationData:606414775"
+        },
+        {
+          "label": "User Manual (PDF)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:704373125&appId=OR:wt.content.ApplicationData:704373142"
+        },
+        {
+          "label": "Drawing (ZIP)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:606414821&appId=OR:wt.content.ApplicationData:606414834"
+        }
       ]
     },
     {
@@ -1829,6 +2441,28 @@ window.BITMAP_CATALOG = {
         "The device with MAX version supports lens focusing and light source control, which are sold separately.",
         "Adopts Type-C interface and supports higher transmission bandwidth.",
         "Compatible with USB3 Vision Protocol, GenlCam Standard, and the third-party software based on the protocol and standard."
+      ],
+      "docs": [
+        {
+          "label": "Drawing (ZIP)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:616336289&appId=OR:wt.content.ApplicationData:616336502"
+        },
+        {
+          "label": "Data Sheet (PDF)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:638368570&appId=OR:wt.content.ApplicationData:638368583"
+        },
+        {
+          "label": "User Manual (PDF)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:704373436&appId=OR:wt.content.ApplicationData:704373450"
+        },
+        {
+          "label": "Drawing (ZIP)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:638368532&appId=OR:wt.content.ApplicationData:638368545"
+        },
+        {
+          "label": "Data Sheet (PDF)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:698587316&appId=OR:wt.content.ApplicationData:698587333"
+        }
       ]
     },
     {
@@ -1862,6 +2496,28 @@ window.BITMAP_CATALOG = {
         "The device with MAX version supports lens focusing and light source control, which are sold separately.",
         "Adopts Type-C interface and supports higher transmission bandwidth.",
         "Compatible with USB3 Vision Protocol, GenlCam Standard, and the third-party software based on the protocol and standard."
+      ],
+      "docs": [
+        {
+          "label": "Drawing (ZIP)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:638368532&appId=OR:wt.content.ApplicationData:638368545"
+        },
+        {
+          "label": "Data Sheet (PDF)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:698587316&appId=OR:wt.content.ApplicationData:698587333"
+        },
+        {
+          "label": "Drawing (ZIP)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:616336289&appId=OR:wt.content.ApplicationData:616336502"
+        },
+        {
+          "label": "Data Sheet (PDF)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:638368570&appId=OR:wt.content.ApplicationData:638368583"
+        },
+        {
+          "label": "User Manual (PDF)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:704373436&appId=OR:wt.content.ApplicationData:704373450"
+        }
       ]
     },
     {
@@ -1895,6 +2551,28 @@ window.BITMAP_CATALOG = {
         "The device with MAX version supports lens focusing and light source control, which are sold separately.",
         "Adopts GigE interface and max. transmission distance of 100 meters without relay.",
         "Compatible with GigE Vision V2.0 Protocol, GenlCam Standard, and third-party software based on the protocol and standard."
+      ],
+      "docs": [
+        {
+          "label": "Drawing (ZIP)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:603210031&appId=OR:wt.content.ApplicationData:603210049"
+        },
+        {
+          "label": "Data Sheet (PDF)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:698588785&appId=OR:wt.content.ApplicationData:698589102"
+        },
+        {
+          "label": "Data Sheet (PDF)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:606414762&appId=OR:wt.content.ApplicationData:606414775"
+        },
+        {
+          "label": "User Manual (PDF)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:704373125&appId=OR:wt.content.ApplicationData:704373142"
+        },
+        {
+          "label": "Drawing (ZIP)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:606414821&appId=OR:wt.content.ApplicationData:606414834"
+        }
       ]
     },
     {
@@ -1928,6 +2606,28 @@ window.BITMAP_CATALOG = {
         "The device with MAX version supports lens focusing and light source control, which are sold separately.",
         "Adopts GigE interface and max. transmission distance of 100 meters without relay.",
         "Compatible with GigE Vision V2.0 Protocol, GenlCam Standard, and third-party software based on the protocol and standard."
+      ],
+      "docs": [
+        {
+          "label": "Drawing (ZIP)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:603210031&appId=OR:wt.content.ApplicationData:603210049"
+        },
+        {
+          "label": "Data Sheet (PDF)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:698588785&appId=OR:wt.content.ApplicationData:698589102"
+        },
+        {
+          "label": "Data Sheet (PDF)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:606414762&appId=OR:wt.content.ApplicationData:606414775"
+        },
+        {
+          "label": "User Manual (PDF)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:704373125&appId=OR:wt.content.ApplicationData:704373142"
+        },
+        {
+          "label": "Drawing (ZIP)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:606414821&appId=OR:wt.content.ApplicationData:606414834"
+        }
       ]
     },
     {
@@ -1961,6 +2661,28 @@ window.BITMAP_CATALOG = {
         "The device with MAX version supports lens focusing and light source control, which are sold separately.",
         "Adopts Type-C interface and supports higher transmission bandwidth.",
         "Compatible with USB3 Vision Protocol, GenlCam Standard, and the third-party software based on the protocol and standard."
+      ],
+      "docs": [
+        {
+          "label": "Drawing (ZIP)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:638368532&appId=OR:wt.content.ApplicationData:638368545"
+        },
+        {
+          "label": "Data Sheet (PDF)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:698587316&appId=OR:wt.content.ApplicationData:698587333"
+        },
+        {
+          "label": "Drawing (ZIP)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:616336289&appId=OR:wt.content.ApplicationData:616336502"
+        },
+        {
+          "label": "Data Sheet (PDF)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:638368570&appId=OR:wt.content.ApplicationData:638368583"
+        },
+        {
+          "label": "User Manual (PDF)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:704373436&appId=OR:wt.content.ApplicationData:704373450"
+        }
       ]
     },
     {
@@ -1994,6 +2716,28 @@ window.BITMAP_CATALOG = {
         "The device with MAX version supports lens focusing and light source control, which are sold separately.",
         "Adopts Type-C interface and supports higher transmission bandwidth.",
         "Compatible with USB3 Vision Protocol, GenlCam Standard, and the third-party software based on the protocol and standard."
+      ],
+      "docs": [
+        {
+          "label": "Drawing (ZIP)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:638368532&appId=OR:wt.content.ApplicationData:638368545"
+        },
+        {
+          "label": "Data Sheet (PDF)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:698587316&appId=OR:wt.content.ApplicationData:698587333"
+        },
+        {
+          "label": "Drawing (ZIP)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:616336289&appId=OR:wt.content.ApplicationData:616336502"
+        },
+        {
+          "label": "Data Sheet (PDF)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:638368570&appId=OR:wt.content.ApplicationData:638368583"
+        },
+        {
+          "label": "User Manual (PDF)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:704373436&appId=OR:wt.content.ApplicationData:704373450"
+        }
       ]
     },
     {
@@ -2027,6 +2771,28 @@ window.BITMAP_CATALOG = {
         "The device with MAX version supports lens focusing and light source control, which are sold separately.",
         "Adopts GigE interface and max. transmission distance of 100 meters without relay.",
         "Compatible with GigE Vision V2.0 Protocol, GenlCam Standard, and third-party software based on the protocol and standard."
+      ],
+      "docs": [
+        {
+          "label": "Drawing (ZIP)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:603210031&appId=OR:wt.content.ApplicationData:603210049"
+        },
+        {
+          "label": "Data Sheet (PDF)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:698588785&appId=OR:wt.content.ApplicationData:698589102"
+        },
+        {
+          "label": "Data Sheet (PDF)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:606414762&appId=OR:wt.content.ApplicationData:606414775"
+        },
+        {
+          "label": "User Manual (PDF)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:704373125&appId=OR:wt.content.ApplicationData:704373142"
+        },
+        {
+          "label": "Drawing (ZIP)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:606414821&appId=OR:wt.content.ApplicationData:606414834"
+        }
       ]
     },
     {
@@ -2060,6 +2826,28 @@ window.BITMAP_CATALOG = {
         "The device with MAX version supports lens focusing and light source control, which are sold separately.",
         "Adopts GigE interface and max. transmission distance of 100 meters without relay.",
         "Compatible with GigE Vision V2.0 Protocol, GenlCam Standard, and third-party software based on the protocol and standard."
+      ],
+      "docs": [
+        {
+          "label": "Drawing (ZIP)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:603210031&appId=OR:wt.content.ApplicationData:603210049"
+        },
+        {
+          "label": "Data Sheet (PDF)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:698588785&appId=OR:wt.content.ApplicationData:698589102"
+        },
+        {
+          "label": "Data Sheet (PDF)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:606414762&appId=OR:wt.content.ApplicationData:606414775"
+        },
+        {
+          "label": "User Manual (PDF)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:704373125&appId=OR:wt.content.ApplicationData:704373142"
+        },
+        {
+          "label": "Drawing (ZIP)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:606414821&appId=OR:wt.content.ApplicationData:606414834"
+        }
       ]
     },
     {
@@ -2093,6 +2881,28 @@ window.BITMAP_CATALOG = {
         "The device with MAX version supports lens focusing and light source control, which are sold separately.",
         "Adopts GigE interface and max. transmission distance of 100 meters without relay.",
         "Compatible with GigE Vision V2.0 Protocol, GenlCam Standard, and third-party software based on the protocol and standard."
+      ],
+      "docs": [
+        {
+          "label": "Drawing (ZIP)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:603210031&appId=OR:wt.content.ApplicationData:603210049"
+        },
+        {
+          "label": "Data Sheet (PDF)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:698588785&appId=OR:wt.content.ApplicationData:698589102"
+        },
+        {
+          "label": "Data Sheet (PDF)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:606414762&appId=OR:wt.content.ApplicationData:606414775"
+        },
+        {
+          "label": "User Manual (PDF)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:704373125&appId=OR:wt.content.ApplicationData:704373142"
+        },
+        {
+          "label": "Drawing (ZIP)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:606414821&appId=OR:wt.content.ApplicationData:606414834"
+        }
       ]
     },
     {
@@ -2126,6 +2936,28 @@ window.BITMAP_CATALOG = {
         "The device with MAX version supports lens focusing and light source control, which are sold separately.",
         "Adopts GigE interface and max. transmission distance of 100 meters without relay.",
         "Compatible with GigE Vision V2.0 Protocol, GenlCam Standard, and third-party software based on the protocol and standard."
+      ],
+      "docs": [
+        {
+          "label": "Drawing (ZIP)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:603210031&appId=OR:wt.content.ApplicationData:603210049"
+        },
+        {
+          "label": "Data Sheet (PDF)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:698588785&appId=OR:wt.content.ApplicationData:698589102"
+        },
+        {
+          "label": "Data Sheet (PDF)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:606414762&appId=OR:wt.content.ApplicationData:606414775"
+        },
+        {
+          "label": "User Manual (PDF)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:704373125&appId=OR:wt.content.ApplicationData:704373142"
+        },
+        {
+          "label": "Drawing (ZIP)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:606414821&appId=OR:wt.content.ApplicationData:606414834"
+        }
       ]
     },
     {
@@ -2159,6 +2991,28 @@ window.BITMAP_CATALOG = {
         "The device with MAX version supports lens focusing and light source control, which are sold separately.",
         "Adopts Type-C interface and supports higher transmission bandwidth.",
         "Compatible with USB3 Vision Protocol, GenlCam Standard, and the third-party software based on the protocol and standard."
+      ],
+      "docs": [
+        {
+          "label": "Drawing (ZIP)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:638368532&appId=OR:wt.content.ApplicationData:638368545"
+        },
+        {
+          "label": "Data Sheet (PDF)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:698587316&appId=OR:wt.content.ApplicationData:698587333"
+        },
+        {
+          "label": "Drawing (ZIP)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:616336289&appId=OR:wt.content.ApplicationData:616336502"
+        },
+        {
+          "label": "Data Sheet (PDF)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:638368570&appId=OR:wt.content.ApplicationData:638368583"
+        },
+        {
+          "label": "User Manual (PDF)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:704373436&appId=OR:wt.content.ApplicationData:704373450"
+        }
       ]
     },
     {
@@ -2192,6 +3046,28 @@ window.BITMAP_CATALOG = {
         "The device with MAX version supports lens focusing and light source control, which are sold separately.",
         "Adopts Type-C interface and supports higher transmission bandwidth.",
         "Compatible with USB3 Vision Protocol, GenlCam Standard, and the third-party software based on the protocol and standard."
+      ],
+      "docs": [
+        {
+          "label": "Drawing (ZIP)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:638368532&appId=OR:wt.content.ApplicationData:638368545"
+        },
+        {
+          "label": "Data Sheet (PDF)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:698587316&appId=OR:wt.content.ApplicationData:698587333"
+        },
+        {
+          "label": "Drawing (ZIP)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:616336289&appId=OR:wt.content.ApplicationData:616336502"
+        },
+        {
+          "label": "Data Sheet (PDF)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:638368570&appId=OR:wt.content.ApplicationData:638368583"
+        },
+        {
+          "label": "User Manual (PDF)",
+          "url": "https://itapi.hikvision.com/api/?objId=OR:wt.doc.WTDocument:704373436&appId=OR:wt.content.ApplicationData:704373450"
+        }
       ]
     }
   ]

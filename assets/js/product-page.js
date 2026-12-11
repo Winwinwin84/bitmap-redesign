@@ -52,6 +52,14 @@
   }
   var hasFeatures = !!featHTML;
 
+  /* Downloads: real document links; mailto fallback when none are known */
+  var docsList = (p.docs || []).filter(function (d) { return d && d.url; });
+  var docsHTML = docsList.length
+    ? '<ul class="pdp-docs">' + docsList.map(function (d) {
+        return '<li><a href="' + esc(d.url) + '" target="_blank" rel="noopener">' + esc(d.label) + ' <span class="arrow">↗</span></a></li>';
+      }).join("") + "</ul>"
+    : '<p><a class="btn btn--primary" href="mailto:sales@bitmap.com.my?subject=' + encodeURIComponent("Documentation request: " + p.name) + '">Request documentation <span class="arrow">→</span></a></p>';
+
   var imgs = window.CatalogStore.imagesOf(p);
 
   var visualHTML = "";
@@ -103,12 +111,7 @@
       : "") +
     '<div class="pdp-panel" id="pdp-panel-docs" role="tabpanel" aria-labelledby="pdp-tab-docs" hidden>' +
     '<h2 class="visually-hidden">Downloads &amp; Documentation</h2>' +
-    '<p class="lead pdp-docs__intro">Datasheets, user manuals, dimensional drawings and declarations of conformity for <strong>' + esc(p.name) + "</strong> are supplied directly by our engineers — usually the same day, together with sizing advice for lenses, cables and lighting.</p>" +
-    '<ul class="pdp-docs">' +
-    ["Datasheet (PDF)", "User manual", "Dimensional / CAD drawings", "Declaration of conformity"]
-      .map(function (d) { return "<li>" + d + "</li>"; }).join("") +
-    "</ul>" +
-    '<p style="margin-top:var(--s-6)"><a class="btn btn--primary" href="mailto:sales@bitmap.com.my?subject=' + encodeURIComponent("Documentation request: " + p.name) + '">Request documentation <span class="arrow">→</span></a></p>' +
+    docsHTML +
     "</div>";
 
   /* Tab switching */
