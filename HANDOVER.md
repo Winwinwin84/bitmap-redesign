@@ -40,6 +40,28 @@ if that tab's products carry the attribute (Cameras → Interface; Lighting → 
 Type/Colour; Lenses → Mount). Sample products are realistic placeholders — verify
 specs/prices before launch.
 
+### Shop categories = Hikrobot taxonomy (restructured 2026-12-11)
+
+- The shop now has **15 category tabs** mirroring Hikrobot's product taxonomy plus
+  two Bitmap-specific tabs: Area Scan Camera · Line Scan Camera · Smart Camera ·
+  Fixed Code Reader · Handheld Code Reader · Binocular Structured Light Stereo
+  Camera · 3D Laser Profile Sensor · 3D Cameras for Logistics · AI Training &
+  Inference System · Vision Controller · Vision Components · Lens · Light Source ·
+  **Software** · **Accessories** (Bitmap distributes non-Hikrobot brands too).
+- The mega menu (all pages) and the shop tab bar list all 15; the tab bar
+  horizontally scrolls on narrow screens.
+- **5 models per category** were harvested as a pilot (temp script
+  `harvest-cats.js` — iterates each category's series via
+  `VisionProductContent?firstModuleId=<top>&secondaryModuleId=<series>`, pulls
+  specs/features/docs per model, downloads images to `assets/img/hikrobot/`).
+  **Full harvest awaits client management approval** — re-run the script with a
+  larger `size`/page loop when approved.
+- AI Training & Inference System has only **2 entries** (VAC3000 / VAC5000
+  Series): Hikrobot's API exposes no model-level records for that category —
+  the series pages carry the info. Their PDPs show description only (no spec table).
+- Existing products were remapped: old cameras → Area Scan Camera, lenses → Lens,
+  lighting → Light Source, acquisition cards → Vision Components.
+
 ### Hikrobot area-scan catalogue (added 2026-12-11)
 
 - 50 real Hikrobot 3rd-gen area-scan models (MV-CT… series) harvested from
