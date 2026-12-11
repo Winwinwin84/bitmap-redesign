@@ -1113,20 +1113,20 @@ body.nav-open .nav-toggle .icon-close { display: block; }
 .shop-head h1 { font-size: var(--t-display-m); }
 .shop-head .lead { margin-top: var(--s-3); max-width: none; }
 
+.cat-tabs-bar {
+  position: sticky;
+  top: var(--nav-h);
+  z-index: 60;
+  background: var(--c-white);
+  border-bottom: 1px solid var(--c-mist-200);
+}
 .cat-tabs {
   display: flex;
   gap: clamp(1rem, 2.6vw, 2.25rem);
   overflow-x: auto;
   scrollbar-width: none;
-  border-bottom: 1px solid var(--c-mist-200);
-  background: var(--c-white);
 }
 .cat-tabs::-webkit-scrollbar { display: none; }
-.cat-tabs--sticky {
-  position: sticky;
-  top: var(--nav-h);
-  z-index: 60;
-}
 .cat-tab {
   position: relative;
   flex: none;
