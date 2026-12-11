@@ -123,6 +123,10 @@ specs/prices before launch.
 
 ## QA performed (and results)
 
+- **WhatsApp bubble**: nav icon beside "Contact" links to `https://wa.me/60173319898`
+  (TENTATIVE number supplied by client — to change, search `wa.me` across the 6
+  HTML pages and replace the number).
+
 - **Lighthouse on all 7 pages: 100 / 100 / 100** (a11y / best-practices / SEO), re-verified
   after the v3 light pivot (two light-theme contrast regressions found and fixed:
   footer `#86868b`→`#5f5f64`, badge `#0f766e`→`#0b5f58`) and after the v4 colour
