@@ -1,8 +1,9 @@
 /* ==========================================================================
-   Bitmap Engineering — Design Tokens (v3, light-first)
+   Bitmap Engineering — Design Tokens (v4, light-first)
    Apple-inspired light aesthetic: white / #f5f5f7 surfaces, near-black ink,
-   one deep teal accent, generous whitespace. Dark is reserved for the hero
-   "device screen" and the single deep-teal closing band.
+   vermilion (#E55437) primary accent with blue (#3097BF) + sand (#E1CF79)
+   secondaries and #B4B4B4 grey borders. Dark is reserved for the hero
+   "device screen" and the single deep closing band.
    ========================================================================== */
 
 :root {
@@ -11,7 +12,7 @@
   --c-mist-50:  #f5f5f7;  /* Apple's signature section grey */
   --c-mist-100: #ececf0;
   --c-mist-200: #e8e8ed;  /* card borders */
-  --c-mist-300: #d2d2d7;  /* stronger borders / inputs */
+  --c-mist-300: #b4b4b4;  /* stronger borders / inputs — palette grey */
   --c-mist-400: #a1a1a6;
   --c-mist-500: #6e6e73;  /* secondary text */
   --c-mist-700: #404045;  /* body text */
@@ -25,16 +26,20 @@
   --c-ink-700: #1c2634;
   --c-ink-600: #2a3648;
 
-  /* ---- Color: accent — deep teal (AA on white) + bright scan cyan for dark surfaces ---- */
-  --c-scan-300: #7dfff2;
-  --c-scan-400: #3dfce8;
-  --c-scan-500: #14e3cf;
-  --c-scan-600: #0d9488;   /* graphic accent on light (icons, frames) */
-  --c-scan-700: #0f766e;   /* text/CTA accent on light — AA safe */
-  --c-scan-800: #0b5f58;   /* hover */
-  --c-teal-950: #134e4a;   /* deep band gradient end */
+  /* ---- Color: accent — vermilion (brand #E55437) + blue + sand ---- */
+  --c-scan-300: #ffd7c2;   /* bright warm on dark surfaces */
+  --c-scan-400: #ffb493;
+  --c-scan-500: #ff8f66;
+  --c-scan-600: #e55437;   /* graphic accent on light (icons, frames) — brand */
+  --c-scan-700: #c13a1b;   /* text/CTA accent on light — AA safe */
+  --c-scan-800: #a63115;   /* hover */
+  --c-deep-950: #3a1a12;   /* deep band gradient end (burnt umber) */
 
-  --c-link-on-light: #0f766e;
+  --c-blue-600: #3097bf;   /* secondary accent — graphics, focus rings */
+  --c-blue-700: #1c6f92;   /* blue text on light — AA safe */
+  --c-sand-500: #e1cf79;   /* warm highlight — dark surfaces & soft tints */
+
+  --c-link-on-light: #1c6f92;  /* inline links blue; CTAs stay vermilion */
 
   /* ---- Typography ---- */
   --f-display: "Space Grotesk", "Inter", "Segoe UI", system-ui, sans-serif;
@@ -93,7 +98,7 @@
   --shadow-card: 0 1px 2px rgba(29, 29, 31, 0.04), 0 6px 20px rgba(29, 29, 31, 0.06);
   --shadow-card-hover: 0 2px 6px rgba(29, 29, 31, 0.06), 0 18px 44px rgba(29, 29, 31, 0.12);
   --shadow-pop: 0 30px 70px rgba(29, 29, 31, 0.22);
-  --glow-scan: 0 0 0 1px rgba(15, 118, 110, 0.3), 0 8px 24px rgba(15, 118, 110, 0.18);
+  --glow-scan: 0 0 0 1px rgba(193, 58, 27, 0.3), 0 8px 24px rgba(193, 58, 27, 0.18);
 
   /* ---- Motion ---- */
   --ease-out: cubic-bezier(0.22, 1, 0.36, 1);

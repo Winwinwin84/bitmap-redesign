@@ -89,10 +89,21 @@ specs/prices before launch.
 0. **v3 light pivot (per client feedback).** The original dark "instrument panel"
    direction was judged "too dark"; the client asked for a light, Apple-like feel.
    I measured apple.com/my subpages live and re-skinned the site: white + `#f5f5f7`
-   section tiles, `#1d1d1f` ink, 17px body, deep-teal accent (`#0f766e` text /
-   `#0d9488` graphics, AA-safe), light translucent nav, light grey footer. Dark
-   survives only as the hero "device screen" and one deep-teal closing band per page.
+   section tiles, `#1d1d1f` ink, 17px body, light translucent nav, light grey
+   footer. Dark survives only as the hero "device screen" and one deep closing
+   band per page.
    Full token table in `research/benchmark-analysis.md`; rationale in `DESIGN-NOTES.md`.
+0b. **v4 colour theme (per client swatches).** Client supplied a 4-colour palette:
+   vermilion `#E55437`, sand `#E1CF79`, grey `#B4B4B4`, blue `#3097BF`. Applied
+   site-wide via the token layer (`assets/css/tokens.css`): vermilion is the
+   primary accent (CTAs, kickers, icons, card hover frames, filter chips, the
+   closing CTA band — gradient ends at burnt-umber `#3a1a12`); blue is the
+   secondary (inline links, focus rings, "New" badges, PDP gallery dots); sand
+   provides warm glows/tints on dark surfaces; `#B4B4B4` replaced `#d2d2d7` for
+   strong borders. Raw swatches are too light for small text, so AA-safe derived
+   shades carry text: `--c-scan-700 #c13a1b` (vermilion text/CTA),
+   `--c-blue-700 #1c6f92` (blue link text), bright warm `--c-scan-300/400/500`
+   for HUD text on dark. All inline SVGs recolored `#0d9488`→`#e55437`.
 1. **"Instrument panel" concept (structure retained).** Monospace HUD micro-labels +
    camera-reticle corner brackets remain the brand motif (logo, hero viewport, card
    hover frames, section kickers); the hero "inspection viewport" is now a dark
@@ -112,10 +123,12 @@ specs/prices before launch.
 
 ## QA performed (and results)
 
-- **Lighthouse on all 5 pages: 100 / 100 / 100** (a11y / best-practices / SEO), re-verified
+- **Lighthouse on all 7 pages: 100 / 100 / 100** (a11y / best-practices / SEO), re-verified
   after the v3 light pivot (two light-theme contrast regressions found and fixed:
-  footer `#86868b`→`#5f5f64`, badge `#0f766e`→`#0b5f58`). Earlier fixes: AA-safe teal
-  `#0f766e` for small text on light; footer h4→h3; button specificity vs nav links.
+  footer `#86868b`→`#5f5f64`, badge `#0f766e`→`#0b5f58`) and after the v4 colour
+  theme (blue text `#1f7aa0` failed AA on tinted backgrounds → darkened to
+  `#1c6f92`). Earlier fixes: AA-safe accent for small text on light; footer
+  h4→h3; button specificity vs nav links.
 - **Responsive:** verified programmatically at 375/768/1024/1440 — zero horizontal
   overflow on every page; grids collapse 4→2→1; nav switches to hamburger ≤900px.
 - **Interactions verified in-browser:** mobile menu open/close + aria state, contact

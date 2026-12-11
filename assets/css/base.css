@@ -51,7 +51,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 ::selection { background: var(--c-scan-600); color: #fff; }
 
 :focus-visible {
-  outline: 2px solid var(--c-scan-700);
+  outline: 2px solid var(--c-blue-600);
   outline-offset: 3px;
   border-radius: 2px;
 }
@@ -215,8 +215,8 @@ html.js [data-reveal].is-visible {
   inset: 0;
   pointer-events: none;
   background:
-    radial-gradient(640px 360px at 80% 8%, rgba(13, 148, 136, 0.07), transparent 65%),
-    radial-gradient(720px 420px at 8% 92%, rgba(13, 148, 136, 0.05), transparent 65%);
+    radial-gradient(640px 360px at 80% 8%, rgba(229, 84, 55, 0.06), transparent 65%),
+    radial-gradient(720px 420px at 8% 92%, rgba(48, 151, 191, 0.05), transparent 65%);
 }
 
 /* Reticle corner-brackets — the core Bitmap motif (camera focus frame) */
