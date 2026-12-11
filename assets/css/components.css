@@ -452,7 +452,7 @@ body.nav-open .nav-toggle .icon-close { display: block; }
 }
 .hero h1 .accent, .hero .accent { color: var(--c-scan-700); }
 .hero .kicker { margin-bottom: var(--s-5); display: flex; }
-.hero__lead { margin-top: var(--s-5); max-width: none; } /* full column width, no hanging indent */
+.hero__lead { margin-top: var(--s-5); max-width: none; text-align: justify; } /* full column width, justified */
 .hero__actions {
   display: flex;
   flex-wrap: wrap;
