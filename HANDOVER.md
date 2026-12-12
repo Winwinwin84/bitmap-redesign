@@ -543,3 +543,12 @@ Verified: all 10 pages 0 JS errors, 0 broken images, Lighthouse 100/100/100; all
 
 Open items: replace Basler showcase photos before launch; add sitemap.xml/robots.txt/canonical/og:image at launch (URLs must match final location); whatsapp.js has the same number for KL/Penang/SG; admin.html + image-manager.html are publicly reachable.
 
+
+## Launch pack 2026-12-13 (#2 SEO, #3 RFQ, #5 categories + 404)
+
+- SEO: canonical + og:url/og:image/twitter:card on the 8 public pages; og-image.png (1200x630) in assets/img; sitemap.xml + robots.txt (URLs assume launch at root bitmap.com.my - regenerate sitemap/canonicals if the path changes). admin.html + image-manager.html are robots-noindex and Disallowed in robots.txt.
+- RFQ: contact form composes a pre-filled mailto (name/company/email/phone/type/message) + separate 'Send via WhatsApp' button; contact.html?product=<name> from product pages prefills the message and sets type=components. Still no server-side backend (static site).
+- Telecentric Lens tab populated: 27 CST models (24-model standard object-side series WD 110/65 mm from cstmv show/1650 + 3 large-format singles show/1932/1933/1962), spec tables translated to English, 4 hero images localised to assets/img/cst/. Catalogue now 3,374 products.
+- 404: branded 404.html + home02/.htaccess ErrorDocument. The WordPress root .htaccess got one added RewriteCond (RewriteCond %{REQUEST_URI} !^/home02/) so missing /home02/* URLs reach the static 404 instead of WP; original root .htaccess backed up at %TEMP%\opencode\root-htaccess.txt. At launch move ErrorDocument to /404.html in the root config.
+- Verified live: 27 telecentric products + detail files 200, og-image/sitemap/robots live, custom 404 returns 404 + branded page, WP root unaffected (200), all changed pages Lighthouse 100/100/100.
+
