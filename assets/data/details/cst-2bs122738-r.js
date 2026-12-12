@@ -1,0 +1,1 @@
+window.BITMAP_DETAILS=window.BITMAP_DETAILS||{};window.BITMAP_DETAILS["cst-2bs122738-r"]={"specs":[{"group":"Specifications","name":"Light Colour","value":"red"},{"group":"Specifications","name":"Power","value":"65 W"},{"group":"Specifications","name":"Warranty","value":"1-year warranty from date of shipment: free repair or replacement for faults not caused by misuse"}]};

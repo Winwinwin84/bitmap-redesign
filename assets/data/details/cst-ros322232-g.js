@@ -1,0 +1,1 @@
+window.BITMAP_DETAILS=window.BITMAP_DETAILS||{};window.BITMAP_DETAILS["cst-ros322232-g"]={"specs":[{"group":"Specifications","name":"Light Colour","value":"green"},{"group":"Specifications","name":"Power","value":"39 W"},{"group":"Specifications","name":"Warranty","value":"1-year warranty from date of shipment: free repair or replacement for faults not caused by misuse"}]};
