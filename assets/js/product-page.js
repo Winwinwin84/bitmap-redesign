@@ -14,6 +14,10 @@
 
   var p = db.products.find(function (x) { return x.id === id; });
 
+  /* sub-category dimension attributes (shown on cards and appended to
+     harvested spec sheets when the vendor table omits them) */
+  var DIM_ATTRS = ["Outer Diameter", "Inner Diameter", "Height"];
+
   if (!p) {
     root.innerHTML = '<div class="pdp-missing">' +
       "<h1>Product not found</h1>" +
@@ -62,6 +66,19 @@
           }).join("") +
           "</tbody></table>";
       }).join("");
+      /* card attributes the vendor spec sheet omits (e.g. ring-light
+         outer/inner diameter & height from the vendor list columns) */
+      var extra = DIM_ATTRS.filter(function (k) {
+        return p.attributes && p.attributes[k] &&
+          !d.specs.some(function (s) { return s.name.toLowerCase() === k.toLowerCase(); });
+      });
+      if (extra.length) {
+        specTableHTML += '<h3 class="spec-group-title">Physical</h3>' +
+          '<table class="spec-table"><caption class="visually-hidden">Physical specifications</caption><tbody>' +
+          extra.map(function (k) {
+            return '<tr><th scope="row">' + esc(k) + "</th><td>" + esc(p.attributes[k]) + "</td></tr>";
+          }).join("") + "</tbody></table>";
+      }
     } else {
       specTableHTML = '<table class="spec-table"><caption class="visually-hidden">Specifications</caption><tbody>' + Object.keys(p.attributes || {}).map(function (k) {
         return '<tr><th scope="row">' + esc(k) + "</th><td>" + esc(p.attributes[k]) + "</td></tr>";

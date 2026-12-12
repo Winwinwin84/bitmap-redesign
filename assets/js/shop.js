@@ -19,6 +19,11 @@
   /* tabs that carry a second-level sub-category strip (light sources span
      ring/bar/coaxial/dome/... families that need narrowing down) */
   var SUB_TABS = { "light-source": true };
+  /* per-sub-category card attribute order (strip tabs only, first 4 shown);
+     falls back to the default order when fewer than 2 exist on a product */
+  var SUB_CARD_ATTRS = {
+    "Ring Lights": ["Outer Diameter", "Inner Diameter", "Height", "Colour", "Power", "Wavelength"]
+  };
   var SUB_ORDER = [
     "Ring Lights", "Bar Lights", "Coaxial Lights", "Area & Backlight Lights",
     "Dome & Shadowless Lights", "Line Lights", "Point Lights", "Arch Lights",
@@ -373,10 +378,22 @@
   /* ---------------- Product grid ---------------- */
   function cardHTML(p) {
     var ptUniform = productTypeUniform();
-    var attrs = (db.cardAttributes || [])
-      .map(function (k) { return p.attributes && p.attributes[k] ? { k: k, v: p.attributes[k] } : null; })
-      .filter(function (a) { return a && !(a.k === "Product Type" && ptUniform); }) // drop type redundant with the tab
-      .slice(0, 4);
+    var attrs;
+    /* sub-category chips get their own attribute order (e.g. ring lights
+       show outer/inner diameter + height); fall back to default if sparse */
+    var order = SUB_TABS[state.tab] ? SUB_CARD_ATTRS[state.sub] : null;
+    if (order) {
+      var subAttrs = order
+        .map(function (k) { return p.attributes && p.attributes[k] ? { k: k, v: p.attributes[k] } : null; })
+        .filter(function (a) { return a; });
+      attrs = subAttrs.length >= 2 ? subAttrs.slice(0, 4) : null;
+    }
+    if (!attrs) {
+      attrs = (db.cardAttributes || [])
+        .map(function (k) { return p.attributes && p.attributes[k] ? { k: k, v: p.attributes[k] } : null; })
+        .filter(function (a) { return a && !(a.k === "Product Type" && ptUniform); }) // drop type redundant with the tab
+        .slice(0, 4);
+    }
     var price = p.price ? '<span class="pcard__price">' + esc(p.price) + "</span>" : "";
     var pimg = window.CatalogStore.firstImage(p);
     var visual = pimg

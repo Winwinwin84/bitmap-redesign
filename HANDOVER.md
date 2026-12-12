@@ -293,6 +293,33 @@ the blue gradient.
   moved from `index.html` to `about.html` (inserted after the page hero, before
   the story section). Markup unchanged; homepage now flows showcase → CTA.
 
+### Ring Light per-sub-category attributes (2026-12-12)
+
+- First pass at giving each light-source sub-category its own card attributes,
+  starting with **Ring Lights** (more sub-categories to follow one by one).
+- `cst-harvest.js`: `parseListPage` now also returns the CST list column
+  headers (`ul.cp-list-top`); `headerToAttr()` maps 长(外径)/宽(内径)/高/发光面/
+  功率/波长 to Outer Diameter / Inner Diameter / Height / Emitting Area /
+  Power / Wavelength; `dimAttrs()` aligns each pick's cells with its headers.
+  The merge backfills dims onto already-shipped products (existing-id path)
+  and adds the three dim keys to `db.cardAttributes` after Wavelength.
+- Hikrobot ring lights (`MV-LRSS-H-<N>-W`) get `Outer Diameter: N mm` derived
+  from the model code (their only dimension source).
+- `shop.js`: `SUB_CARD_ATTRS` maps sub-category → card attribute order
+  (Ring Lights: Outer Diameter, Inner Diameter, Height, Colour, Power,
+  Wavelength). Applied in `cardHTML` when a strip chip is active; falls back
+  to the default order when a product carries fewer than 2 of those keys
+  (e.g. Hikrobot rings show Product Type + Outer Diameter). List view picks
+  the new columns up automatically via `cardAttributes`.
+- `product-page.js`: when a harvested vendor spec sheet exists it wins, but
+  `DIM_ATTRS` (Outer/Inner Diameter, Height) missing from it are appended as a
+  "Physical" table so PDPs show the dims too.
+- Fixed a latent 404 bug: 29 CST products referenced `-dim.png` drawings that
+  were never downloaded (vendor page had none, but state marked done). Merge
+  now checks the file exists; a cleanup pass stripped the dead refs.
+- Ring chip = 10 products (5 Hikrobot + 5 CST). CST cards show
+  OD/ID/Height/Colour, e.g. CST-RS3475-W: 34 mm / 10 mm / 19 mm / White.
+
 ### Moritex + Bitmap Select models removed (2026-12-12)
 
 - All 11 remaining Moritex (2) and Bitmap Select (9) products were removed from
