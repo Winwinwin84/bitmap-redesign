@@ -672,6 +672,9 @@ body.nav-open .nav-toggle .icon-close { display: block; }
    Family bar (product strip under hero) — light
    -------------------------------------------------------------------------- */
 
+/* anchor targets clear the fixed header (footer links, in-page jumps) */
+section[id] { scroll-margin-top: calc(var(--nav-h) + var(--s-4)); }
+
 .family-bar {
   border-block: 1px solid var(--c-mist-200);
   background: var(--c-white);
