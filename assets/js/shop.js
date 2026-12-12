@@ -151,7 +151,7 @@
     ["comp-imaging"],
     ["fixed-code", "handheld-code"],
     ["binocular-3d", "3d-laser", "3d-logistics"],
-    ["fa-lens", "lens"],
+    ["fa-lens", "lens", "telecentric-lens", "objective-lens"],
     ["ai-system", "ai-inference-card", "vision-controller", "frame-grabber"],
     ["vision-software", "logistic-code-platform", "microscope-software"],
     ["light-source", "light-controller"],
