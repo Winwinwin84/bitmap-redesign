@@ -16,7 +16,7 @@
     series: "",           // series chip selection (third row, when the sub has >1 series)
     page: 1               // current page of the paginated result list
   };
-  var PAGE_SIZE = 90;
+  var PAGE_SIZE = 60;
   /* tabs that carry a second-level sub-category strip (light sources span
      ring/bar/coaxial/dome/... families that need narrowing down) */
   var SUB_TABS = { "light-source": true };
