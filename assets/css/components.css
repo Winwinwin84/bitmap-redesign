@@ -1064,6 +1064,11 @@ section[id] { scroll-margin-top: calc(var(--nav-h) + var(--s-4)); }
   transition: border-color var(--dur-fast) var(--ease-out), box-shadow var(--dur-fast) var(--ease-out);
 }
 .field textarea { min-height: 130px; resize: vertical; }
+.field input.is-invalid, .field select.is-invalid, .field textarea.is-invalid {
+  border-color: var(--c-scan-600);
+  box-shadow: 0 0 0 1px var(--c-scan-600);
+}
+
 .field input:focus, .field select:focus, .field textarea:focus {
   outline: none;
   border-color: var(--c-scan-600);

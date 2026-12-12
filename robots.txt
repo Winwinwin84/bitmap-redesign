@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /admin.html
+Disallow: /image-manager.html
+
+Sitemap: https://bitmap.com.my/sitemap.xml

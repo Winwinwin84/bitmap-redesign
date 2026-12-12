@@ -100,19 +100,62 @@
     el.textContent = new Date().getFullYear();
   });
 
-  /* ---- Contact form stub ---- */
+  /* ---- Contact / RFQ form: composes a pre-filled email or WhatsApp message ---- */
   var form = document.querySelector("[data-contact-form]");
   if (form) {
+    var WA = window.BITMAP_WHATSAPP || {};
+    var waNum = WA.kl || "60173319898";
+    var qProd = new URLSearchParams(location.search).get("product");
+    var msgEl = document.getElementById("f-msg");
+    var typeEl = document.getElementById("f-type");
+    if (qProd && msgEl && !msgEl.value) {
+      msgEl.value = "I would like a quote for:\n" + qProd +
+        "\n\nQuantity:\nRequired by:\nDelivery location:";
+      if (typeEl) typeEl.value = "components";
+    }
+    var fieldVal = function (id) {
+      var el = document.getElementById(id);
+      return el ? el.value.trim() : "";
+    };
+    var buildBody = function () {
+      return [
+        "Name: " + fieldVal("f-name"),
+        "Company: " + fieldVal("f-company"),
+        "Email: " + fieldVal("f-email"),
+        "Phone: " + fieldVal("f-phone"),
+        "Enquiry type: " + (typeEl ? typeEl.value : ""),
+        "",
+        fieldVal("f-msg")
+      ].join("\n");
+    };
+    var validate = function () {
+      var ok = true;
+      form.querySelectorAll("[required]").forEach(function (el) {
+        var bad = !el.value.trim() ||
+          (el.type === "email" && !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(el.value.trim()));
+        el.classList.toggle("is-invalid", bad);
+        if (bad) ok = false;
+      });
+      return ok;
+    };
+    var showStatus = function (text) {
+      var status = form.querySelector(".form__status");
+      if (status) { status.classList.add("is-visible"); status.textContent = text; }
+    };
     form.addEventListener("submit", function (ev) {
       ev.preventDefault();
-      var status = form.querySelector(".form__status");
-      if (status) {
-        status.classList.add("is-visible");
-        status.textContent =
-          "Thanks — this demo form is not wired to email yet. In production this submits to " +
-          "sales@bitmap.com.my. Please email us directly for now.";
-      }
-      form.reset();
+      if (!validate()) { showStatus("Please complete the highlighted fields."); return; }
+      var subject = qProd ? "Quote request: " + qProd
+        : "Website enquiry: " + (typeEl ? typeEl.value : "General");
+      showStatus("Opening your email app with the enquiry pre-filled — just press send. " +
+        "No email app on this device? Use the WhatsApp button instead.");
+      location.href = "mailto:sales@bitmap.com.my?subject=" + encodeURIComponent(subject) +
+        "&body=" + encodeURIComponent(buildBody());
+    });
+    var waBtn = form.querySelector("[data-wa-send]");
+    if (waBtn) waBtn.addEventListener("click", function () {
+      if (!validate()) { showStatus("Please complete the highlighted fields."); return; }
+      location.href = "https://wa.me/" + waNum + "?text=" + encodeURIComponent(buildBody());
     });
   }
 
