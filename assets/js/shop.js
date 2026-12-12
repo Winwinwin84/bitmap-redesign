@@ -262,6 +262,7 @@
     state.series = "";
     state.page = 1;
     renderSubStrip(); renderSeriesStrip(); renderFilters(); renderGrid();
+    keepResultsInView();
   });
 
   /* ---------------- Series strip (third row, e.g. CST bar 2BS/2BD/2HBS/ROS) --- */
@@ -324,6 +325,7 @@
     state.series = state.series === b.dataset.series ? "" : b.dataset.series; // toggle off = all series
     state.page = 1;
     renderSeriesStrip(); renderGrid();
+    keepResultsInView();
   });
 
   /* mouse drag-to-pan on the series row (touch keeps native scrolling) */
@@ -618,6 +620,17 @@
 
   function renderAll() { renderTabs(); renderSubStrip(); renderSeriesStrip(); renderFilters(); renderGrid(); }
 
+  /* When a filter/chip shrinks the result list, the viewport can be left
+     below the new (shorter) results — pull it back to the grid top. */
+  function keepResultsInView() {
+    var barEl = document.querySelector(".cat-tabs-bar");
+    var barBottom = barEl ? barEl.getBoundingClientRect().bottom : 66;
+    var gridTop = gridEl.getBoundingClientRect().top;
+    if (gridTop < barBottom - 8) {
+      window.scrollTo({ top: Math.max(0, window.scrollY + gridTop - barBottom - 16), behavior: "smooth" });
+    }
+  }
+
   /* ---------------- Events ---------------- */
   tabsEl.addEventListener("click", function (e) {
     var b = e.target.closest(".cat-tab");
@@ -662,6 +675,7 @@
       state.series = "";
       state.page = 1;
       renderSubStrip(); renderSeriesStrip(); renderFilters(); renderGrid();
+      keepResultsInView();
     }
   });
 
@@ -680,6 +694,7 @@
     state.range[r.dataset.range] = r.value.trim();
     state.page = 1;
     renderSubStrip(); renderFilters(); renderGrid();
+    keepResultsInView();
   });
 
   filtersEl.addEventListener("change", function (e) {
@@ -689,6 +704,7 @@
     if (cb.checked) set.add(cb.dataset.v); else set.delete(cb.dataset.v);
     state.page = 1;
     renderSubStrip(); renderFilters(); renderGrid();
+    keepResultsInView();
   });
 
   filtersEl.addEventListener("input", function (e) {
