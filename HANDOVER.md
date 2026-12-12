@@ -293,6 +293,23 @@ the blue gradient.
   moved from `index.html` to `about.html` (inserted after the page hero, before
   the story section). Markup unchanged; homepage now flows showcase → CTA.
 
+### Series filter row (third row, 2026-12-12)
+
+- CST sub-categories that span multiple series (e.g. Bar Lights = 2BS/2BD/
+  2HBS/ROS) get a **third chip row under the sub-category strip**, shown only
+  when the active sub has ≥2 series among the current results.
+- `cst-harvest.js` now stores `series` (the vendor series code, e.g. "2BS")
+  on every CST catalogue entry; Hikrobot products have none.
+- `shop.js`: `state.series` + `matches(..., ignoreSeries)`; `renderSeriesStrip`
+  counts per series (respecting other filters, ignoring series itself), chips
+  in catalogue (= vendor) order. `SERIES_LABELS` adds English names for the
+  bar series (2BS Standard, 2BD High-Uniformity, 2HBS High-Brightness,
+  ROS Array); other series show the bare code (recognisable from the part
+  number). Chips **toggle**: click to filter, click again to clear (no "All"
+  chip). Resets on tab switch, sub switch, clear-filters, hash change.
+- Markup: `#series-strip-row` inside the sticky `.cat-tabs-bar` (row 3);
+  reuses `.sub-strip`/`.sub-chip` styles with a smaller `.sub-chip--series`.
+
 ### Ring Light per-sub-category attributes (2026-12-12)
 
 - **"All" chip removed** from the sub-category strip: entering Light Source

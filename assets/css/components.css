@@ -1221,6 +1221,10 @@ body.nav-open .nav-toggle .icon-close { display: block; }
    narrow the broad light-source range down to one product family */
 .sub-strip-row { padding-bottom: var(--s-3); }
 .sub-strip-row[hidden] { display: none; }
+.series-strip-row { padding-bottom: var(--s-3); }
+.series-strip-row[hidden] { display: none; }
+.series-strip { padding-left: 1.25rem; }
+.sub-chip--series { font-size: 0.78rem; padding: 0.25rem 0.7rem; }
 .sub-strip {
   flex: 1 1 auto;
   min-width: 0;

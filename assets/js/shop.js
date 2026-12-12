@@ -13,6 +13,7 @@
     view: "grid",         // "grid" | "list" layout for the result cards
     range: { min: "", max: "" },   // numeric range on the Resolution attribute (MP)
     sub: "",              // sub-category chip selection (tabs in SUB_TABS only)
+    series: "",           // series chip selection (third row, when the sub has >1 series)
     page: 1               // current page of the paginated result list
   };
   var PAGE_SIZE = 90;
@@ -50,6 +51,8 @@
   var searchEl = document.getElementById("product-search");
   var stripEl = document.getElementById("sub-strip");
   var stripRowEl = document.getElementById("sub-strip-row");
+  var seriesStripEl = document.getElementById("series-strip");
+  var seriesRowEl = document.getElementById("series-strip-row");
   var subPrevBtn = document.getElementById("sub-prev");
   var subNextBtn = document.getElementById("sub-next");
 
@@ -76,9 +79,10 @@
   }
 
   /* Products matching filters + free-text search, optionally ignoring one group (for counts) */
-  function matches(products, ignoreGroup, ignoreSub) {
+  function matches(products, ignoreGroup, ignoreSub, ignoreSeries) {
     return products.filter(function (p) {
       if (SUB_TABS[state.tab] && state.sub && !ignoreSub && (p.sub || "") !== state.sub) return false;
+      if (SUB_TABS[state.tab] && state.series && !ignoreSeries && (p.series || "") !== state.series) return false;
       for (var key in state.filters) {
         if (key === ignoreGroup) continue;
         var sel = state.filters[key];
@@ -250,8 +254,54 @@
     var b = e.target.closest(".sub-chip");
     if (!b) return;
     state.sub = b.dataset.sub;
+    state.series = "";
     state.page = 1;
-    renderSubStrip(); renderFilters(); renderGrid();
+    renderSubStrip(); renderSeriesStrip(); renderFilters(); renderGrid();
+  });
+
+  /* ---------------- Series strip (third row, e.g. CST bar 2BS/2BD/2HBS/ROS) --- */
+  /* English names for series we can translate from the vendor's own series
+     titles; others show the bare code (recognisable from the part number) */
+  var SERIES_LABELS = {
+    "2BS": "2BS Standard", "2BD": "2BD High-Uniformity",
+    "2HBS": "2HBS High-Brightness", "ROS": "ROS Array"
+  };
+  function renderSeriesStrip() {
+    if (!seriesStripEl) return;
+    if (!SUB_TABS[state.tab] || !state.sub) {
+      if (seriesRowEl) seriesRowEl.hidden = true;
+      seriesStripEl.innerHTML = "";
+      return;
+    }
+    var counts = {};
+    matches(tabProducts(), null, false, true).forEach(function (p) {
+      var s = p.series || "";
+      if (!s) return; // products without a series (e.g. Hikrobot) get no chip
+      counts[s] = (counts[s] || 0) + 1;
+    });
+    var keys = Object.keys(counts); // catalogue order = vendor series order
+    if (keys.length < 2) { // single series (or none) -> nothing to narrow
+      if (seriesRowEl) seriesRowEl.hidden = true;
+      seriesStripEl.innerHTML = "";
+      return;
+    }
+    var html = "";
+    keys.forEach(function (k) {
+      html += '<button type="button" class="sub-chip sub-chip--series' +
+        (state.series === k ? " is-active" : "") + '" data-series="' + esc(k) +
+        '" aria-pressed="' + (state.series === k) + '">' +
+        esc(SERIES_LABELS[k] || k) + "<em>" + counts[k] + "</em></button>";
+    });
+    seriesStripEl.innerHTML = html;
+    if (seriesRowEl) seriesRowEl.hidden = false;
+  }
+
+  if (seriesStripEl) seriesStripEl.addEventListener("click", function (e) {
+    var b = e.target.closest(".sub-chip");
+    if (!b) return;
+    state.series = state.series === b.dataset.series ? "" : b.dataset.series; // toggle off = all series
+    state.page = 1;
+    renderSeriesStrip(); renderGrid();
   });
 
   /* mouse drag-to-pan on the strip (touch keeps native scrolling) */
@@ -515,7 +565,7 @@
     if (b) b.addEventListener("click", function () { state.view = v; applyView(); renderGrid(); });
   });
 
-  function renderAll() { renderTabs(); renderSubStrip(); renderFilters(); renderGrid(); }
+  function renderAll() { renderTabs(); renderSubStrip(); renderSeriesStrip(); renderFilters(); renderGrid(); }
 
   /* ---------------- Events ---------------- */
   tabsEl.addEventListener("click", function (e) {
@@ -525,6 +575,7 @@
     state.filters = {};
     state.range = { min: "", max: "" };
     state.sub = "";
+    state.series = "";
     state.q = "";
     state.page = 1;
     if (searchEl) searchEl.value = "";
@@ -536,6 +587,7 @@
     state.q = searchEl.value.trim().toLowerCase();
     state.page = 1;
     renderSubStrip();
+    renderSeriesStrip();
     renderFilters();
     renderGrid();
   });
@@ -556,8 +608,9 @@
       for (var k in state.filters) state.filters[k].clear();
       state.range = { min: "", max: "" };
       state.sub = "";
+      state.series = "";
       state.page = 1;
-      renderSubStrip(); renderFilters(); renderGrid();
+      renderSubStrip(); renderSeriesStrip(); renderFilters(); renderGrid();
     }
   });
 
@@ -604,7 +657,7 @@
     var h = decodeURIComponent(location.hash.replace("#", ""));
     state.tab = db.tabs.some(function (t) { return t.id === h; }) ? h : (db.tabs.length ? db.tabs[0].id : null);
   }
-  window.addEventListener("hashchange", function () { applyHash(); state.filters = {}; state.range = { min: "", max: "" }; state.sub = ""; state.page = 1; renderAll(); });
+  window.addEventListener("hashchange", function () { applyHash(); state.filters = {}; state.range = { min: "", max: "" }; state.sub = ""; state.series = ""; state.page = 1; renderAll(); });
 
   applyHash();
   renderAll();
