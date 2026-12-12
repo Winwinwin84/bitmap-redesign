@@ -26,6 +26,19 @@
 
   /* filter groups hidden on specific tabs (covered elsewhere or not useful) */
   var HIDDEN_GROUPS = { "fixed-code": ["Mount"] };
+
+  /* Virtual tabs mirror products from other tabs by model-name keyword —
+     the products stay in their original categories (nothing is moved). */
+  var VIRTUAL_TABS = {
+    "nir-swir-area-scan": { tabs: ["area-scan", "line-scan"], re: /NIR|SWIR/i }
+  };
+  function poolFor(tabId) {
+    var v = VIRTUAL_TABS[tabId];
+    if (!v) return db.products.filter(function (p) { return p.tab === tabId; });
+    return db.products.filter(function (p) {
+      return v.tabs.indexOf(p.tab) !== -1 && v.re.test(p.name);
+    });
+  }
   /* per-sub-category card attribute order (strip tabs only, first 4 shown);
      falls back to the default order when fewer than 2 exist on a product */
   var SUB_CARD_ATTRS = {
@@ -71,7 +84,7 @@
   }
 
   function tabProducts() {
-    return db.products.filter(function (p) { return p.tab === state.tab; });
+    return poolFor(state.tab);
   }
 
   function attrVal(p, key) {
@@ -129,7 +142,7 @@
   function renderTabs() {
     var html = "";
     db.tabs.forEach(function (t) {
-      var n = db.products.filter(function (p) { return p.tab === t.id; }).length;
+      var n = poolFor(t.id).length;
       html += '<button class="cat-tab' + (state.tab === t.id ? " is-active" : "") + '" data-tab="' + esc(t.id) + '" aria-pressed="' + (state.tab === t.id) + '">' +
         esc(t.label) + '<span class="cat-tab__n">' + n + "</span></button>";
     });
