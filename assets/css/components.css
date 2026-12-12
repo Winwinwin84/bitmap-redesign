@@ -1219,14 +1219,17 @@ body.nav-open .nav-toggle .icon-close { display: block; }
 
 /* Sub-category strip (Light Source tab): horizontal scrollable chips that
    narrow the broad light-source range down to one product family */
+.sub-strip-row { padding-bottom: var(--s-3); }
+.sub-strip-row[hidden] { display: none; }
 .sub-strip {
+  flex: 1 1 auto;
+  min-width: 0;
   display: flex;
   align-items: center;
   gap: 0.5rem;
   overflow-x: auto;
   scrollbar-width: none;
   cursor: grab;
-  padding: 0 0 var(--s-3);
   -webkit-overflow-scrolling: touch;
 }
 .sub-strip[hidden] { display: none; }

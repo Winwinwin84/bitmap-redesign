@@ -44,6 +44,9 @@
   var sortEl = document.getElementById("sort-select");
   var searchEl = document.getElementById("product-search");
   var stripEl = document.getElementById("sub-strip");
+  var stripRowEl = document.getElementById("sub-strip-row");
+  var subPrevBtn = document.getElementById("sub-prev");
+  var subNextBtn = document.getElementById("sub-next");
 
   function esc(s) {
     return String(s == null ? "" : s).replace(/[&<>"]/g, function (c) {
@@ -181,7 +184,11 @@
   /* ---------------- Sub-category strip (light sources) ---------------- */
   function renderSubStrip() {
     if (!stripEl) return;
-    if (!SUB_TABS[state.tab]) { stripEl.hidden = true; stripEl.innerHTML = ""; return; }
+    if (!SUB_TABS[state.tab]) {
+      if (stripRowEl) stripRowEl.hidden = true;
+      stripEl.innerHTML = "";
+      return;
+    }
     var counts = {}, total = 0;
     /* counts respect the other filters but ignore the sub selection itself */
     matches(tabProducts(), null, true).forEach(function (p) {
@@ -204,7 +211,7 @@
         "<em>" + counts[k] + "</em></button>";
     });
     stripEl.innerHTML = html;
-    stripEl.hidden = false;
+    if (stripRowEl) stripRowEl.hidden = false;
     /* keep the active chip visible in the strip */
     var active = stripEl.querySelector(".sub-chip.is-active");
     if (active) {
@@ -212,7 +219,25 @@
       if (ar.left < pr.left) stripEl.scrollLeft -= (pr.left - ar.left + 16);
       else if (ar.right > pr.right) stripEl.scrollLeft += (ar.right - pr.right + 16);
     }
+    updateSubArrows();
   }
+
+  function updateSubArrows() {
+    if (!subPrevBtn || !subNextBtn) return;
+    if (!stripRowEl || stripRowEl.hidden) return;
+    var max = stripEl.scrollWidth - stripEl.clientWidth;
+    subPrevBtn.hidden = stripEl.scrollLeft <= 2;
+    subNextBtn.hidden = stripEl.scrollLeft >= max - 2;
+  }
+
+  if (subPrevBtn) subPrevBtn.addEventListener("click", function () {
+    stripEl.scrollBy({ left: -Math.max(240, stripEl.clientWidth * 0.7), behavior: "smooth" });
+  });
+  if (subNextBtn) subNextBtn.addEventListener("click", function () {
+    stripEl.scrollBy({ left: Math.max(240, stripEl.clientWidth * 0.7), behavior: "smooth" });
+  });
+  stripEl.addEventListener("scroll", updateSubArrows, { passive: true });
+  window.addEventListener("resize", updateSubArrows);
 
   stripEl.addEventListener("click", function (e) {
     if (stripEl.dataset.justDragged) return;
@@ -277,7 +302,8 @@
       });
       var values = Object.keys(counts).sort(function (a, b) { return counts[b] - counts[a] || a.localeCompare(b); });
       if (!values.length) return; // group not relevant to this tab
-      if (key === "Product Type" && values.length === 1) { // redundant with the category itself
+      if (key === "Product Type" && (values.length === 1 || SUB_TABS[state.tab])) {
+        // redundant with the category itself, or with the sub-category chip strip
         if (state.filters[key]) state.filters[key].clear();
         return;
       }
