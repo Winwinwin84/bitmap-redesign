@@ -162,6 +162,21 @@
   }, true);
 
   /* ---------------- Filter sidebar ---------------- */
+  /* attribute keys where every product in the tab shares one value (e.g.
+     "Product Type: Area Scan Camera" inside the Area Scan tab) — redundant */
+  var _uniformCache = { tab: null, keys: null };
+  function uniformAttrKeys() {
+    if (_uniformCache.tab === state.tab) return _uniformCache.keys;
+    var pool = tabProducts(), keys = {};
+    (db.cardAttributes || []).forEach(function (k) {
+      var seen = {};
+      pool.forEach(function (p) { var v = (p.attributes || {})[k]; if (v) seen[v] = 1; });
+      keys[k] = Object.keys(seen).length <= 1;
+    });
+    _uniformCache = { tab: state.tab, keys: keys };
+    return keys;
+  }
+
   function renderFilters() {
     var pool = tabProducts();
     var html = "";
@@ -175,7 +190,10 @@
         if (v) counts[v] = (counts[v] || 0) + 1;
       });
       var values = Object.keys(counts).sort(function (a, b) { return counts[b] - counts[a] || a.localeCompare(b); });
-      if (!values.length) return; // group not relevant to this tab
+      if (values.length <= 1) { // group not relevant, or a single value = redundant with the category
+        if (state.filters[key]) state.filters[key].clear();
+        return;
+      }
 
       var sel = state.filters[key] || (state.filters[key] = new Set());
       if (sel.size) anyActive = true;
@@ -235,9 +253,11 @@
 
   /* ---------------- Product grid ---------------- */
   function cardHTML(p) {
+    var uniform = uniformAttrKeys();
     var attrs = (db.cardAttributes || [])
       .map(function (k) { return p.attributes && p.attributes[k] ? { k: k, v: p.attributes[k] } : null; })
-      .filter(Boolean).slice(0, 4);
+      .filter(function (a) { return a && !uniform[a.k]; }) // drop values shared by the whole tab
+      .slice(0, 4);
     var price = p.price ? '<span class="pcard__price">' + esc(p.price) + "</span>" : "";
     var pimg = window.CatalogStore.firstImage(p);
     var visual = pimg
