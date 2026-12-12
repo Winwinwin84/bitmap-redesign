@@ -490,12 +490,13 @@ body.nav-open .nav-toggle .icon-close { display: block; }
   gap: clamp(1.5rem, 2.5vw, 2.25rem);
   align-items: center;
 }
-/* image column: centred against the text column; the frame keeps a real
-   picture ratio so nothing is half-cropped on any monitor */
-.hero__visual { align-self: center; width: 100%; }
+/* image column: frame spans the full text column — top edge level with the
+   kicker, bottom edge level with the Est. line; the picture fits inside,
+   centred, so it is never cropped */
+.hero__visual { align-self: stretch; width: 100%; }
 @media (max-width: 980px) {
   .hero__grid { grid-template-columns: 1fr; }
-  .hero__visual { max-width: 640px; margin-inline: auto; }
+  .hero__visual { max-width: 640px; margin-inline: auto; align-self: center; }
   .showcase { aspect-ratio: 16 / 10; height: auto; }
 }
 @media (max-width: 640px) {
@@ -506,8 +507,7 @@ body.nav-open .nav-toggle .icon-close { display: block; }
 .showcase {
   position: relative;
   margin: 0;
-  aspect-ratio: 16 / 9; /* whole slide always visible; frame no longer stretched by text height */
-  height: auto;
+  height: 100%; /* frame follows the text column height */
   border: 1px solid var(--c-ink-700);
   border-radius: var(--r-lg);
   background: linear-gradient(180deg, var(--c-ink-850), var(--c-ink-900));
@@ -525,7 +525,8 @@ body.nav-open .nav-toggle .icon-close { display: block; }
 .showcase__slide img {
   width: 100%;
   height: 100%;
-  object-fit: contain; /* show the complete image — never a cropped halfway view */
+  object-fit: contain; /* whole image always visible */
+  object-position: center; /* centred inside the frame */
   display: block;
 }
 /* gentle pull-back drift on the active slide (shrinks inside the frame, so no crop) */
