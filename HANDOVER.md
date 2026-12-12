@@ -295,6 +295,21 @@ the blue gradient.
 
 ### Series filter row (third row, 2026-12-12)
 
+- **Area Scan Camera** also gets the series row (`SERIES_TABS` in shop.js =
+  light-source + area-scan). Series codes derived from model prefixes by a
+  one-off script (`area-scan-series.js` in the harvest temp dir):
+  Hikrobot `MV-C<T|A|B|E|H|I|M|S|U>` → "CT Series" etc.; Daheng
+  MER2+ME2S → Mercury2 (132), ME2P → Mercury2 Plus, MER3 → Mercury3,
+  MER → Mercury, VEN → Venus, VEN2+VE2S → Venus2, MARS → Mars.
+  930/934 assigned; the 4 without a vendor series (MVAC ×2, MV-DV, HK)
+  get no chip and appear in every series-filtered view only when no chip
+  is active.
+- On area-scan the row filters the whole tab (no sub-category strip there);
+  on light-source it still narrows within the selected sub-category chip.
+- `db.seriesNames` is the single place to rename any series chip.
+
+### Series filter row (third row, 2026-12-12) — original (light source)
+
 - CST sub-categories that span multiple series (e.g. Bar Lights = 2BS/2BD/
   2HBS/ROS) get a **third chip row under the sub-category strip**, shown only
   when the active sub has ≥2 series among the current results.

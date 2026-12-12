@@ -20,6 +20,9 @@
   /* tabs that carry a second-level sub-category strip (light sources span
      ring/bar/coaxial/dome/... families that need narrowing down) */
   var SUB_TABS = { "light-source": true };
+  /* tabs that offer the series filter row (light-source narrows it per
+     sub-category; area-scan filters the whole tab by camera series) */
+  var SERIES_TABS = { "light-source": true, "area-scan": true };
   /* per-sub-category card attribute order (strip tabs only, first 4 shown);
      falls back to the default order when fewer than 2 exist on a product */
   var SUB_CARD_ATTRS = {
@@ -82,7 +85,7 @@
   function matches(products, ignoreGroup, ignoreSub, ignoreSeries) {
     return products.filter(function (p) {
       if (SUB_TABS[state.tab] && state.sub && !ignoreSub && (p.sub || "") !== state.sub) return false;
-      if (SUB_TABS[state.tab] && state.series && !ignoreSeries && (p.series || "") !== state.series) return false;
+      if (SERIES_TABS[state.tab] && state.series && !ignoreSeries && (p.series || "") !== state.series) return false;
       for (var key in state.filters) {
         if (key === ignoreGroup) continue;
         var sel = state.filters[key];
@@ -266,7 +269,7 @@
   var SERIES_LABELS = db.seriesNames || {};
   function renderSeriesStrip() {
     if (!seriesStripEl) return;
-    if (!SUB_TABS[state.tab] || !state.sub) {
+    if (!SERIES_TABS[state.tab] || (SUB_TABS[state.tab] && !state.sub)) {
       if (seriesRowEl) seriesRowEl.hidden = true;
       seriesStripEl.innerHTML = "";
       return;
