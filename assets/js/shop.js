@@ -294,7 +294,7 @@
       html += '<button type="button" class="sub-chip sub-chip--series' +
         (state.series === k ? " is-active" : "") + '" data-series="' + esc(k) +
         '" aria-pressed="' + (state.series === k) + '">' +
-        esc(SERIES_LABELS[k] || k) + "<em>" + counts[k] + "</em></button>";
+        esc((SERIES_LABELS[k] || k).replace(/\s*Series$/i, "")) + "<em>" + counts[k] + "</em></button>";
     });
     seriesStripEl.innerHTML = html;
     if (seriesRowEl) seriesRowEl.hidden = false;
