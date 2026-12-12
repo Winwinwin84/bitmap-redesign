@@ -1203,7 +1203,8 @@ section[id] { scroll-margin-top: calc(var(--nav-h) + var(--s-4)); }
 .cat-tab {
   position: relative;
   flex: none;
-  padding: 1.05em 0.2em;
+  padding: 1.05em 0.2em 0.4em;
+  margin-bottom: 0.55em; /* keeps row height while hugging the underline to the label */
   font-family: var(--f-display);
   font-size: var(--t-body);
   font-weight: 600;
@@ -1222,9 +1223,9 @@ section[id] { scroll-margin-top: calc(var(--nav-h) + var(--s-4)); }
 
 /* Sub-category strip (Light Source tab): horizontal scrollable chips that
    narrow the broad light-source range down to one product family */
-.sub-strip-row { padding-bottom: var(--s-3); }
+.sub-strip-row { padding-bottom: var(--s-4); }
 .sub-strip-row[hidden] { display: none; }
-.series-strip-row { padding-bottom: var(--s-3); display: flex; align-items: center; gap: var(--s-4); }
+.series-strip-row { padding-bottom: var(--s-4); display: flex; align-items: center; gap: var(--s-4); }
 .series-strip-row[hidden] { display: none; }
 .series-strip-label {
   flex: 0 0 auto;
