@@ -523,7 +523,10 @@
     if (state.range.min !== "" || state.range.max !== "") activeCount++;
     if (activeCount) html = '<button class="filters__clear" id="clear-filters">Clear all filters (' + activeCount + ")</button>" + html;
 
-    filtersEl.innerHTML = html || '<p class="text-dim" style="font-size:var(--t-sm)">No filters available for this category yet.</p>';
+    /* no filters for this tab -> collapse the sidebar column entirely */
+    var layout = filtersEl.parentElement;
+    if (layout) layout.classList.toggle("shop__layout--no-filters", !html);
+    filtersEl.innerHTML = html;
   }
 
   /* ---------------- Product grid ---------------- */

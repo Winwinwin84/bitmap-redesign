@@ -1306,6 +1306,10 @@ section[id] { scroll-margin-top: calc(var(--nav-h) + var(--s-4)); }
 @media (max-width: 900px) {
   .shop__layout { grid-template-columns: 1fr; }
 }
+/* tabs with no applicable filters (e.g. single-vendor software) drop the
+   sidebar entirely so the grid uses the full width */
+.shop__layout--no-filters { grid-template-columns: minmax(0, 1fr); }
+.shop__layout--no-filters .filters { display: none; }
 
 /* Filter sidebar */
 .filters { position: sticky; top: calc(var(--nav-h) + 4.5rem); }
