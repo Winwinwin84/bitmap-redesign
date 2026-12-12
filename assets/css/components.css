@@ -491,8 +491,8 @@ body.nav-open .nav-toggle .icon-close { display: block; }
   align-items: center;
 }
 /* image column: frame spans the full text column — top edge level with the
-   kicker, bottom edge level with the Est. line; the picture fits inside,
-   centred, so it is never cropped */
+   kicker, bottom edge level with the Est. line; the photo fills the frame's
+   height and is centred horizontally */
 .hero__visual { align-self: stretch; width: 100%; }
 @media (max-width: 980px) {
   .hero__grid { grid-template-columns: 1fr; }
@@ -525,15 +525,15 @@ body.nav-open .nav-toggle .icon-close { display: block; }
 .showcase__slide img {
   width: 100%;
   height: 100%;
-  object-fit: contain; /* whole image always visible */
-  object-position: center; /* centred inside the frame */
+  object-fit: cover; /* scaled to fill the frame's height, centred horizontally */
+  object-position: center;
   display: block;
 }
-/* gentle pull-back drift on the active slide (shrinks inside the frame, so no crop) */
+/* gentle push-in drift on the active slide (always >= 1, so the frame never shows gaps) */
 .showcase__slide.is-active img { animation: showcase-kb 7.2s var(--ease-out) both; }
 @keyframes showcase-kb {
   from { transform: scale(1); }
-  to   { transform: scale(0.965); }
+  to   { transform: scale(1.04); }
 }
 /* caption chip — transparent box, text stands out with a soft blurred glow */
 .showcase__caption {
