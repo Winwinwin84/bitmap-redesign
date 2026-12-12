@@ -972,8 +972,10 @@ section[id] { scroll-margin-top: calc(var(--nav-h) + var(--s-4)); }
   background: var(--c-mist-50);
   color: var(--on-light);
   padding-top: calc(var(--nav-h) + 8px); /* +6px inline strut on the kicker = 14px visual gap */
-  padding-bottom: clamp(2rem, 4vw, 3rem);
+  padding-bottom: 0;
 }
+/* hero -> first content section: tight 14px gap */
+.page-hero + .section { padding-top: 14px; }
 .page-hero h1 { color: var(--c-mist-900); max-width: 20ch; }
 .page-hero .kicker { margin-bottom: var(--s-4); }
 .page-hero .lead { margin-top: var(--s-5); max-width: none; }
