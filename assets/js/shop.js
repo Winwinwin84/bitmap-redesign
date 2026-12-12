@@ -318,12 +318,42 @@
   window.addEventListener("resize", updateSeriesArrows);
 
   if (seriesStripEl) seriesStripEl.addEventListener("click", function (e) {
+    if (seriesStripEl.dataset.justDragged) return;
     var b = e.target.closest(".sub-chip");
     if (!b) return;
     state.series = state.series === b.dataset.series ? "" : b.dataset.series; // toggle off = all series
     state.page = 1;
     renderSeriesStrip(); renderGrid();
   });
+
+  /* mouse drag-to-pan on the series row (touch keeps native scrolling) */
+  if (seriesStripEl) {
+    var serDrag = null;
+    seriesStripEl.addEventListener("pointerdown", function (e) {
+      if (e.pointerType !== "mouse" || e.button !== 0) return;
+      serDrag = { x: e.clientX, left: seriesStripEl.scrollLeft, moved: false };
+    });
+    seriesStripEl.addEventListener("pointermove", function (e) {
+      if (!serDrag) return;
+      var dx = e.clientX - serDrag.x;
+      if (Math.abs(dx) > 4) {
+        serDrag.moved = true;
+        seriesStripEl.classList.add("is-dragging");
+        seriesStripEl.scrollLeft = serDrag.left - dx;
+      }
+    });
+    function serEndDrag() {
+      if (serDrag && serDrag.moved) {
+        seriesStripEl.dataset.justDragged = "1";
+        setTimeout(function () { delete seriesStripEl.dataset.justDragged; }, 50);
+      }
+      serDrag = null;
+      seriesStripEl.classList.remove("is-dragging");
+    }
+    seriesStripEl.addEventListener("pointerup", serEndDrag);
+    seriesStripEl.addEventListener("pointercancel", serEndDrag);
+    seriesStripEl.addEventListener("pointerleave", serEndDrag);
+  }
 
   /* mouse drag-to-pan on the strip (touch keeps native scrolling) */
   var stripDrag = null;
