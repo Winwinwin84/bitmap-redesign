@@ -47,8 +47,64 @@
   var detailHost = document.createElement("div");
   detailHost.id = "pdp-detail";
 
+  /* Software products get a long-form layout instead of the hardware
+     spec/features/downloads tabs — sections mirror the vendor product page. */
+  function renderSoftware(d) {
+    var sec = "";
+    sec += '<section class="sw-sec"><h2>Overview</h2><p class="sw-lead">' + esc(d.intro) + "</p></section>";
+    if (d.modes && d.modes.length) {
+      sec += '<section class="sw-sec"><h2>Multiple development modes</h2><div class="sw-cards">' +
+        d.modes.map(function (m) {
+          return '<div class="sw-card"><h3>' + esc(m.title) + "</h3><p>" + esc(m.text) + "</p></div>";
+        }).join("") + "</div></section>";
+    }
+    if (d.operators) {
+      sec += '<section class="sw-sec"><h2>' + esc(d.operators.title) + "</h2><p>" + esc(d.operators.text) + "</p>" +
+        d.operators.items.map(function (it, i) {
+          return '<div class="sw-duo' + (i % 2 ? " sw-duo--flip" : "") + '">' +
+            '<div class="sw-duo__txt"><h3>' + esc(it.name) + "</h3><p>" + esc(it.text) + "</p></div>" +
+            (it.image ? '<div class="sw-duo__img"><img src="' + esc(it.image) + '" alt="' + esc(p.name + " " + it.name + " example") + '" loading="lazy"></div>' : "") +
+            "</div>";
+        }).join("") + "</section>";
+    }
+    if (d.dl) {
+      sec += '<section class="sw-sec"><h2>' + esc(d.dl.title) + "</h2><p>" + esc(d.dl.text) + '</p><div class="sw-grid">' +
+        d.dl.items.map(function (it) {
+          return '<figure class="sw-tile"><img src="' + esc(it.image) + '" alt="' + esc(p.name + " deep learning example") + '" loading="lazy"><figcaption>' + esc(it.text) + "</figcaption></figure>";
+        }).join("") + "</div></section>";
+    }
+    if (d.perf) {
+      sec += '<section class="sw-sec"><h2>' + esc(d.perf.title) + "</h2><p>" + esc(d.perf.text) + "</p><ul class=\"sw-list\">" +
+        d.perf.points.map(function (t) { return "<li>" + esc(t) + "</li>"; }).join("") + "</ul>" +
+        (d.perf.image ? '<p class="sw-figure"><img src="' + esc(d.perf.image) + '" alt="' + esc(p.name + " efficiency optimization chart") + '" loading="lazy"></p>' : "") +
+        "</section>";
+    }
+    if (d.ui) {
+      sec += '<section class="sw-sec"><h2>' + esc(d.ui.title) + "</h2><p>" + esc(d.ui.text) + "</p></section>";
+    }
+    if (d.devices) {
+      sec += '<section class="sw-sec"><h2>' + esc(d.devices.title) + "</h2><p>" + esc(d.devices.text) + '</p><ul class="sw-list">' +
+        d.devices.points.map(function (t) { return "<li>" + esc(t) + "</li>"; }).join("") + "</ul>" +
+        (d.devices.image ? '<p class="sw-figure"><img src="' + esc(d.devices.image) + '" alt="' + esc(p.name + " device management interface") + '" loading="lazy"></p>' : "") +
+        "</section>";
+    }
+    if (d.industry && d.industry.image) {
+      sec += '<section class="sw-sec"><h2>' + esc(d.industry.title) + '</h2><p class="sw-figure"><img src="' + esc(d.industry.image) + '" alt="' + esc(p.name + " industry applications") + '" loading="lazy"></p></section>';
+    }
+    if (d.support) {
+      sec += '<section class="sw-sec"><h2>' + esc(d.support.title) + "</h2><p>" + esc(d.support.text) + "</p></section>";
+    }
+    var docsList = (d.docs || []).filter(function (doc) { return doc && doc.url; });
+    sec += '<section class="sw-sec"><h2>Downloads &amp; documentation</h2><ul class="pdp-docs">' +
+      docsList.map(function (doc) {
+        return '<li><a href="' + esc(doc.url) + '" target="_blank" rel="noopener">' + esc(doc.label) + ' <span class="arrow">↗</span></a></li>';
+      }).join("") + "</ul></section>";
+    detailHost.innerHTML = '<div class="sw">' + sec + "</div>";
+  }
+
   function renderDetail(d) {
     d = d || {};
+    if (d.kind === "software") { renderSoftware(d); return; }
     /* Full harvested spec sheet (grouped) when available, curated attributes otherwise */
     var specTableHTML;
     if (d.specs && d.specs.length) {

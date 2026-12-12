@@ -2004,3 +2004,32 @@ body.lb-open { overflow: hidden; }
   object-fit: contain;
   z-index: 1;
 }
+
+/* ==========================================================================
+   Software product detail template (long-form, vendor-page style)
+   ========================================================================== */
+.sw { max-width: var(--container); margin: 0 auto; padding: var(--s-8) var(--gutter) var(--s-9); }
+.sw-sec { margin-bottom: var(--s-8); }
+.sw-sec h2 { font-family: var(--f-display); font-size: var(--t-h2); letter-spacing: var(--tracking-display); color: var(--c-mist-900); margin-bottom: var(--s-4); }
+.sw-sec h3 { font-family: var(--f-display); font-size: var(--t-h3); color: var(--c-mist-900); margin-bottom: var(--s-2); }
+.sw-sec p { color: var(--on-light); font-size: var(--t-body); line-height: var(--lh-body); max-width: 62rem; }
+.sw-lead { font-size: var(--t-lead); color: var(--c-mist-700); }
+.sw-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: var(--s-4); margin-top: var(--s-5); }
+.sw-card { background: var(--c-white); border: var(--border-light); border-radius: var(--r-lg); padding: var(--s-5); box-shadow: var(--shadow-card); }
+.sw-card h3 { color: var(--c-scan-700); }
+.sw-card p { font-size: var(--t-sm); }
+.sw-duo { display: grid; grid-template-columns: 1fr 1fr; gap: var(--s-6); align-items: center; margin-top: var(--s-6); }
+.sw-duo--flip .sw-duo__img { order: -1; }
+.sw-duo__img img { width: 100%; height: auto; border: var(--border-light); border-radius: var(--r-lg); box-shadow: var(--shadow-card); }
+.sw-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); gap: var(--s-4); margin-top: var(--s-5); }
+.sw-tile { background: var(--c-mist-50); border: var(--border-light); border-radius: var(--r-lg); padding: var(--s-4); margin: 0; }
+.sw-tile img { width: 100%; height: auto; border-radius: var(--r-md); }
+.sw-tile figcaption { font-size: var(--t-sm); color: var(--on-light); line-height: var(--lh-body); margin-top: var(--s-3); }
+.sw-list { margin: var(--s-4) 0 0; padding-left: 1.25rem; color: var(--on-light); font-size: var(--t-body); line-height: var(--lh-body); }
+.sw-list li { margin-bottom: var(--s-2); }
+.sw-figure { margin-top: var(--s-5); }
+.sw-figure img { max-width: 100%; height: auto; border: var(--border-light); border-radius: var(--r-lg); box-shadow: var(--shadow-card); }
+@media (max-width: 48rem) {
+  .sw-duo { grid-template-columns: 1fr; }
+  .sw-duo--flip .sw-duo__img { order: 0; }
+}
