@@ -194,12 +194,11 @@
       stripEl.innerHTML = "";
       return;
     }
-    var counts = {}, total = 0;
+    var counts = {};
     /* counts respect the other filters but ignore the sub selection itself */
     matches(tabProducts(), null, true).forEach(function (p) {
       var s = p.sub || "Other";
       counts[s] = (counts[s] || 0) + 1;
-      total++;
     });
     var keys = Object.keys(counts).sort(function (a, b) {
       var ia = SUB_ORDER.indexOf(a), ib = SUB_ORDER.indexOf(b);
@@ -208,8 +207,10 @@
       if (ib !== -1) return 1;
       return a.localeCompare(b);
     });
-    var html = '<button type="button" class="sub-chip' + (state.sub === "" ? " is-active" : "") +
-      '" data-sub="" aria-pressed="' + (state.sub === "") + '">All<em>' + total + "</em></button>";
+    /* no "All" chip: always land on a concrete sub-category so the cards
+       never mix attribute sets */
+    if (!state.sub) state.sub = keys[0] || "";
+    var html = "";
     keys.forEach(function (k) {
       html += '<button type="button" class="sub-chip' + (state.sub === k ? " is-active" : "") +
         '" data-sub="' + esc(k) + '" aria-pressed="' + (state.sub === k) + '">' + esc(k) +

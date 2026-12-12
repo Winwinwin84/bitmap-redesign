@@ -295,6 +295,12 @@ the blue gradient.
 
 ### Ring Light per-sub-category attributes (2026-12-12)
 
+- **"All" chip removed** from the sub-category strip: entering Light Source
+  (or clearing filters) now auto-selects the first sub-category (Ring Lights),
+  so cards never mix attribute sets. `renderSubStrip` normalizes an empty
+  `state.sub` to the first key; a chip whose count dropped to 0 under other
+  filters can still be selected (shows "0 products" instead of jumping).
+
 - First pass at giving each light-source sub-category its own card attributes,
   starting with **Ring Lights** (more sub-categories to follow one by one).
 - `cst-harvest.js`: `parseListPage` now also returns the CST list column
