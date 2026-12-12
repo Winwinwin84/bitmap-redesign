@@ -307,6 +307,12 @@
         if (state.filters[key]) state.filters[key].clear();
         return;
       }
+      if (key === "Light Type" && SUB_TABS[state.tab]) {
+        // on light sources "Light Type" just repeats the product family —
+        // the chip strip covers it (elsewhere it means illumination colour)
+        if (state.filters[key]) state.filters[key].clear();
+        return;
+      }
 
       var sel = state.filters[key] || (state.filters[key] = new Set());
       if (sel.size) anyActive = true;
