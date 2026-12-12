@@ -440,7 +440,9 @@
     if (!b || b.disabled) return;
     state.page = parseInt(b.dataset.page, 10);
     renderGrid();
-    var top = gridEl.getBoundingClientRect().top + window.scrollY - 90;
+    var barEl = document.querySelector(".cat-tabs-bar");
+    var clearance = barEl ? barEl.getBoundingClientRect().bottom + 16 : 90;
+    var top = gridEl.getBoundingClientRect().top + window.scrollY - clearance;
     window.scrollTo({ top: top, behavior: "smooth" });
   });
 
