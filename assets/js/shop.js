@@ -23,6 +23,9 @@
   /* tabs that offer the series filter row (light-source narrows it per
      sub-category; area-scan filters the whole tab by camera series) */
   var SERIES_TABS = { "light-source": true, "area-scan": true };
+
+  /* filter groups hidden on specific tabs (covered elsewhere or not useful) */
+  var HIDDEN_GROUPS = { "fixed-code": ["Mount"] };
   /* per-sub-category card attribute order (strip tabs only, first 4 shown);
      falls back to the default order when fewer than 2 exist on a product */
   var SUB_CARD_ATTRS = {
@@ -419,6 +422,10 @@
       if (key === "Light Type" && SUB_TABS[state.tab]) {
         // on light sources "Light Type" just repeats the product family —
         // the chip strip covers it (elsewhere it means illumination colour)
+        if (state.filters[key]) state.filters[key].clear();
+        return;
+      }
+      if ((HIDDEN_GROUPS[state.tab] || []).indexOf(key) !== -1) {
         if (state.filters[key]) state.filters[key].clear();
         return;
       }
