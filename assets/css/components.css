@@ -1217,6 +1217,45 @@ body.nav-open .nav-toggle .icon-close { display: block; }
   color: var(--c-blue-700);
 }
 
+/* Sub-category strip (Light Source tab): horizontal scrollable chips that
+   narrow the broad light-source range down to one product family */
+.sub-strip {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  overflow-x: auto;
+  scrollbar-width: none;
+  cursor: grab;
+  padding: var(--s-4) 0 var(--s-1);
+  -webkit-overflow-scrolling: touch;
+}
+.sub-strip[hidden] { display: none; }
+.sub-strip.is-dragging { cursor: grabbing; scroll-behavior: auto; user-select: none; }
+.sub-strip::-webkit-scrollbar { display: none; }
+.sub-chip {
+  flex: none;
+  padding: 0.42em 1em;
+  border: 1px solid var(--c-mist-200);
+  border-radius: 999px;
+  background: var(--c-white);
+  font-family: var(--f-display);
+  font-size: var(--t-sm);
+  font-weight: 600;
+  color: var(--c-mist-700);
+  white-space: nowrap;
+  cursor: pointer;
+  transition: border-color var(--dur-fast) var(--ease-out), color var(--dur-fast) var(--ease-out),
+    background var(--dur-fast) var(--ease-out);
+}
+.sub-chip:hover { border-color: var(--c-mist-300); color: var(--c-mist-900); }
+.sub-chip.is-active { background: var(--c-scan-700); border-color: var(--c-scan-700); color: var(--c-white); }
+.sub-chip em {
+  font-style: normal;
+  font-family: var(--f-mono);
+  font-size: var(--t-xs);
+  margin-left: 0.45em;
+}
+
 #tab-blurb {
   padding-block: var(--s-4);
   font-size: var(--t-sm);
@@ -1589,6 +1628,17 @@ body.nav-open .nav-toggle .icon-close { display: block; }
   z-index: 2;
 }
 .pdp-gallery__dot {
+  /* 24x24 touch target with a small visual dot (axe target-size) */
+  width: 24px;
+  height: 24px;
+  display: grid;
+  place-items: center;
+  background: transparent;
+  border: 0;
+  cursor: pointer;
+}
+.pdp-gallery__dot::before {
+  content: "";
   width: 9px;
   height: 9px;
   border-radius: 50%;
@@ -1596,7 +1646,7 @@ body.nav-open .nav-toggle .icon-close { display: block; }
   border: 1px solid var(--c-mist-700);
   transition: background var(--dur-fast) var(--ease-out), transform var(--dur-fast) var(--ease-out);
 }
-.pdp-gallery__dot.is-active { background: var(--c-scan-600); border-color: var(--c-scan-700); transform: scale(1.25); }
+.pdp-gallery__dot.is-active::before { background: var(--c-scan-600); border-color: var(--c-scan-700); transform: scale(1.25); }
 .pdp-gallery__dot:focus-visible { outline: 2px solid var(--c-scan-600); outline-offset: 2px; }
 
 /* Lightbox image viewer */

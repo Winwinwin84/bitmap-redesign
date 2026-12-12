@@ -251,6 +251,48 @@ the blue gradient.
   (same pattern as `harvest-hik-all.js`; re-run to refresh, merge rebuilds all
   `fixed-code` products + detail files from scratch).
 
+### CST light-source harvest + sub-category strip (2026-12-12)
+
+- **92 CST models** (partner brand, cstmv.com — image use explicitly approved)
+  added to the Light Source tab: **5 models from each of 19 sub-categories**
+  (Ring / Bar / Coaxial / Area & Backlight / Dome & Shadowless / Line / Point /
+  Arch / Light Box / AOI / Polarized / Structured / Pin Inspection / UV / IR /
+  RGB / Burst / Time-Division Line-Scan / Multi-Channel Sequential). A few
+  categories only list 4 models on the vendor site. Catalogue total: **1,159**.
+- Vendor pages are Mandarin; spec labels + values are translated by a phrase
+  dictionary in the harvest script (`cst-harvest.js`, temp) — colours,
+  environments, service-life and warranty boilerplate have dedicated sentence
+  patterns. Terminology follows CCS/TMSlite conventions; **review the English
+  terms and correct the dictionary if needed**, then re-run the script.
+- Some vendor pages carry no spec table (only a dimension drawing); for those
+  the colour/wavelength is derived from the model code (-W/-R/-B/-G, UV365,
+  IR850, RGB). 77/92 have detail files with the translated spec table; the
+  rest fall back to the card attributes.
+- Photos + dimension drawings downloaded to `assets/img/cst/<id>.png` /
+  `<id>-dim.png`; products with both get a 2-image PDP gallery.
+- **Sub-category strip**: `products.html` has a `#sub-strip` nav above the
+  grid; `shop.js` renders it only for tabs in `SUB_TABS` (currently
+  light-source). Horizontal scroll + mouse drag-to-pan, chips show live counts
+  (respect other filters, ignore themselves), "All" resets. `state.sub` filters
+  in `matches()`; reset on tab switch / hash change / Clear-all. CSS `.sub-strip`
+  / `.sub-chip` in components.css. Existing light products' `sub` values were
+  normalised (Hikrobot MV-LRSS → "Ring Lights", Moritex dome → "Dome &
+  Shadowless Lights") so chips are clean.
+- `cardAttributes` gained **Power** and **Wavelength** (after Colour) for the
+  CST cards; other tabs unaffected (they don't carry those attributes).
+- Fixed an old latent a11y bug found during QA: PDP gallery dots were 9px touch
+  targets (only flagged once 2-image products existed) — now 24×24 hit areas
+  with the small visual dot via `::before`.
+- Resumable pipeline: temp script `cst-harvest.js` + `cst-state.json` (same
+  pattern as the Hikrobot harvests; re-run refreshes list order + rebuilds all
+  `cst-*` products and detail files).
+
+### Homepage stats block moved to About (2026-12-12)
+
+- The "A decade of vision work in the region" stats + trust-chip section was
+  moved from `index.html` to `about.html` (inserted after the page hero, before
+  the story section). Markup unchanged; homepage now flows showcase → CTA.
+
 ### Shop pagination (90 per page)
 
 - `PAGE_SIZE = 90` in `shop.js`; pager nav (`← 1 2 3 … n →`) under the grid with

@@ -12,9 +12,21 @@
     q: "",                // free-text search within the tab
     view: "grid",         // "grid" | "list" layout for the result cards
     range: { min: "", max: "" },   // numeric range on the Resolution attribute (MP)
+    sub: "",              // sub-category chip selection (tabs in SUB_TABS only)
     page: 1               // current page of the paginated result list
   };
   var PAGE_SIZE = 90;
+  /* tabs that carry a second-level sub-category strip (light sources span
+     ring/bar/coaxial/dome/... families that need narrowing down) */
+  var SUB_TABS = { "light-source": true };
+  var SUB_ORDER = [
+    "Ring Lights", "Bar Lights", "Coaxial Lights", "Area & Backlight Lights",
+    "Dome & Shadowless Lights", "Line Lights", "Point Lights", "Arch Lights",
+    "Light Boxes", "AOI Lights", "Polarized Lights", "Structured Lights",
+    "Pin Inspection Lights", "UV Lights", "IR Lights", "RGB Lights",
+    "Burst Lights", "Time-Division Line-Scan Lights",
+    "Multi-Channel Sequential Lights", "Controllers & Power"
+  ];
   try {
     var savedView = localStorage.getItem("bitmap-shop-view");
     if (savedView === "list" || savedView === "grid") state.view = savedView;
@@ -31,6 +43,7 @@
   var DEFAULT_LEAD = leadEl ? leadEl.textContent : "";
   var sortEl = document.getElementById("sort-select");
   var searchEl = document.getElementById("product-search");
+  var stripEl = document.getElementById("sub-strip");
 
   function esc(s) {
     return String(s == null ? "" : s).replace(/[&<>"]/g, function (c) {
@@ -55,8 +68,9 @@
   }
 
   /* Products matching filters + free-text search, optionally ignoring one group (for counts) */
-  function matches(products, ignoreGroup) {
+  function matches(products, ignoreGroup, ignoreSub) {
     return products.filter(function (p) {
+      if (SUB_TABS[state.tab] && state.sub && !ignoreSub && (p.sub || "") !== state.sub) return false;
       for (var key in state.filters) {
         if (key === ignoreGroup) continue;
         var sel = state.filters[key];
@@ -163,6 +177,78 @@
   tabsEl.addEventListener("click", function (e) {
     if (tabsEl.dataset.justDragged) { e.stopPropagation(); e.preventDefault(); delete tabsEl.dataset.justDragged; }
   }, true);
+
+  /* ---------------- Sub-category strip (light sources) ---------------- */
+  function renderSubStrip() {
+    if (!stripEl) return;
+    if (!SUB_TABS[state.tab]) { stripEl.hidden = true; stripEl.innerHTML = ""; return; }
+    var counts = {}, total = 0;
+    /* counts respect the other filters but ignore the sub selection itself */
+    matches(tabProducts(), null, true).forEach(function (p) {
+      var s = p.sub || "Other";
+      counts[s] = (counts[s] || 0) + 1;
+      total++;
+    });
+    var keys = Object.keys(counts).sort(function (a, b) {
+      var ia = SUB_ORDER.indexOf(a), ib = SUB_ORDER.indexOf(b);
+      if (ia !== -1 && ib !== -1) return ia - ib;
+      if (ia !== -1) return -1;
+      if (ib !== -1) return 1;
+      return a.localeCompare(b);
+    });
+    var html = '<button type="button" class="sub-chip' + (state.sub === "" ? " is-active" : "") +
+      '" data-sub="" aria-pressed="' + (state.sub === "") + '">All<em>' + total + "</em></button>";
+    keys.forEach(function (k) {
+      html += '<button type="button" class="sub-chip' + (state.sub === k ? " is-active" : "") +
+        '" data-sub="' + esc(k) + '" aria-pressed="' + (state.sub === k) + '">' + esc(k) +
+        "<em>" + counts[k] + "</em></button>";
+    });
+    stripEl.innerHTML = html;
+    stripEl.hidden = false;
+    /* keep the active chip visible in the strip */
+    var active = stripEl.querySelector(".sub-chip.is-active");
+    if (active) {
+      var ar = active.getBoundingClientRect(), pr = stripEl.getBoundingClientRect();
+      if (ar.left < pr.left) stripEl.scrollLeft -= (pr.left - ar.left + 16);
+      else if (ar.right > pr.right) stripEl.scrollLeft += (ar.right - pr.right + 16);
+    }
+  }
+
+  stripEl.addEventListener("click", function (e) {
+    if (stripEl.dataset.justDragged) return;
+    var b = e.target.closest(".sub-chip");
+    if (!b) return;
+    state.sub = b.dataset.sub;
+    state.page = 1;
+    renderSubStrip(); renderFilters(); renderGrid();
+  });
+
+  /* mouse drag-to-pan on the strip (touch keeps native scrolling) */
+  var stripDrag = null;
+  stripEl.addEventListener("pointerdown", function (e) {
+    if (e.pointerType !== "mouse" || e.button !== 0) return;
+    stripDrag = { x: e.clientX, left: stripEl.scrollLeft, moved: false };
+  });
+  stripEl.addEventListener("pointermove", function (e) {
+    if (!stripDrag) return;
+    var dx = e.clientX - stripDrag.x;
+    if (Math.abs(dx) > 4) {
+      stripDrag.moved = true;
+      stripEl.classList.add("is-dragging");
+      stripEl.scrollLeft = stripDrag.left - dx;
+    }
+  });
+  function stripEndDrag() {
+    if (stripDrag && stripDrag.moved) {
+      stripEl.dataset.justDragged = "1";
+      setTimeout(function () { delete stripEl.dataset.justDragged; }, 50);
+    }
+    stripDrag = null;
+    stripEl.classList.remove("is-dragging");
+  }
+  stripEl.addEventListener("pointerup", stripEndDrag);
+  stripEl.addEventListener("pointercancel", stripEndDrag);
+  stripEl.addEventListener("pointerleave", stripEndDrag);
 
   /* ---------------- Filter sidebar ---------------- */
   /* "Product Type" is redundant when every product in the tab shares one value
@@ -377,7 +463,7 @@
     if (b) b.addEventListener("click", function () { state.view = v; applyView(); renderGrid(); });
   });
 
-  function renderAll() { renderTabs(); renderFilters(); renderGrid(); }
+  function renderAll() { renderTabs(); renderSubStrip(); renderFilters(); renderGrid(); }
 
   /* ---------------- Events ---------------- */
   tabsEl.addEventListener("click", function (e) {
@@ -386,6 +472,7 @@
     state.tab = b.dataset.tab;
     state.filters = {};
     state.range = { min: "", max: "" };
+    state.sub = "";
     state.q = "";
     state.page = 1;
     if (searchEl) searchEl.value = "";
@@ -396,6 +483,7 @@
   if (searchEl) searchEl.addEventListener("input", function () {
     state.q = searchEl.value.trim().toLowerCase();
     state.page = 1;
+    renderSubStrip();
     renderFilters();
     renderGrid();
   });
@@ -415,8 +503,9 @@
     if (e.target.id === "clear-filters") {
       for (var k in state.filters) state.filters[k].clear();
       state.range = { min: "", max: "" };
+      state.sub = "";
       state.page = 1;
-      renderFilters(); renderGrid();
+      renderSubStrip(); renderFilters(); renderGrid();
     }
   });
 
@@ -434,7 +523,7 @@
     if (!r) return;
     state.range[r.dataset.range] = r.value.trim();
     state.page = 1;
-    renderFilters(); renderGrid();
+    renderSubStrip(); renderFilters(); renderGrid();
   });
 
   filtersEl.addEventListener("change", function (e) {
@@ -443,7 +532,7 @@
     var set = state.filters[cb.dataset.g] || (state.filters[cb.dataset.g] = new Set());
     if (cb.checked) set.add(cb.dataset.v); else set.delete(cb.dataset.v);
     state.page = 1;
-    renderFilters(); renderGrid();
+    renderSubStrip(); renderFilters(); renderGrid();
   });
 
   filtersEl.addEventListener("input", function (e) {
@@ -463,7 +552,7 @@
     var h = decodeURIComponent(location.hash.replace("#", ""));
     state.tab = db.tabs.some(function (t) { return t.id === h; }) ? h : (db.tabs.length ? db.tabs[0].id : null);
   }
-  window.addEventListener("hashchange", function () { applyHash(); state.filters = {}; state.range = { min: "", max: "" }; state.page = 1; renderAll(); });
+  window.addEventListener("hashchange", function () { applyHash(); state.filters = {}; state.range = { min: "", max: "" }; state.sub = ""; state.page = 1; renderAll(); });
 
   applyHash();
   renderAll();
