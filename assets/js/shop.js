@@ -143,9 +143,30 @@
   }
 
   /* ---------------- Tabs ---------------- */
+  /* Mega-menu groups: when a category is opened, the tab strip shows only
+     the categories belonging to that group (mirrors the Components menu). */
+  var TAB_GROUPS = [
+    ["area-scan", "nir-swir-area-scan", "hdmi-camera", "thermal-area-scan", "line-scan", "smart-camera"],
+    ["fixed-code", "handheld-code"],
+    ["binocular-3d", "3d-laser", "3d-logistics"],
+    ["fa-lens", "lens"],
+    ["ai-system", "vision-controller", "frame-grabber"],
+    ["light-source", "light-controller"],
+    ["cables", "photoelectric-sensor"],
+    ["static-dws"]
+  ];
+  function tabsForState() {
+    for (var i = 0; i < TAB_GROUPS.length; i++) {
+      var g = TAB_GROUPS[i];
+      if (g.indexOf(state.tab) >= 0) {
+        return db.tabs.filter(function (t) { return g.indexOf(t.id) >= 0; });
+      }
+    }
+    return db.tabs;
+  }
   function renderTabs() {
     var html = "";
-    db.tabs.forEach(function (t) {
+    tabsForState().forEach(function (t) {
       var n = poolFor(t.id).length;
       html += '<button class="cat-tab' + (state.tab === t.id ? " is-active" : "") + '" data-tab="' + esc(t.id) + '" aria-pressed="' + (state.tab === t.id) + '">' +
         esc(t.label) + '<span class="cat-tab__n">' + n + "</span></button>";
