@@ -150,7 +150,7 @@
     ["fixed-code", "handheld-code"],
     ["binocular-3d", "3d-laser", "3d-logistics"],
     ["fa-lens", "lens"],
-    ["ai-system", "vision-controller", "frame-grabber"],
+    ["ai-system", "ai-inference-card", "vision-controller", "frame-grabber"],
     ["light-source", "light-controller"],
     ["cables", "photoelectric-sensor"],
     ["static-dws"]
