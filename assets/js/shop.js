@@ -146,11 +146,13 @@
   /* Mega-menu groups: when a category is opened, the tab strip shows only
      the categories belonging to that group (mirrors the Components menu). */
   var TAB_GROUPS = [
-    ["area-scan", "nir-swir-area-scan", "hdmi-camera", "thermal-area-scan", "line-scan", "smart-camera"],
+    ["area-scan", "nir-swir-area-scan", "hdmi-camera", "thermal-area-scan", "line-scan"],
+    ["smart-camera"],
     ["fixed-code", "handheld-code"],
     ["binocular-3d", "3d-laser", "3d-logistics"],
     ["fa-lens", "lens"],
     ["ai-system", "ai-inference-card", "vision-controller", "frame-grabber"],
+    ["vision-software", "logistic-code-platform", "microscope-software"],
     ["light-source", "light-controller"],
     ["cables", "photoelectric-sensor"],
     ["static-dws"]
