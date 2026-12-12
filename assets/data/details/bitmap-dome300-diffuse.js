@@ -1,1 +1,0 @@
-window.BITMAP_DETAILS=window.BITMAP_DETAILS||{};window.BITMAP_DETAILS["bitmap-dome300-diffuse"]={"pros":["Kills specular glare on curved parts","Even illumination for OCR on shiny packaging"],"cons":["Bulkier than a ring light in tight heads"]};

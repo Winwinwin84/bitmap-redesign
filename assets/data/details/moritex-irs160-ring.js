@@ -1,1 +1,0 @@
-window.BITMAP_DETAILS=window.BITMAP_DETAILS||{};window.BITMAP_DETAILS["moritex-irs160-ring"]={"pros":["Quadrant control shapes shadows on demand","Fits standard C-mount filter rings"],"cons":["On-axis lighting washes out glossy defects — pair with a dome for those"]};

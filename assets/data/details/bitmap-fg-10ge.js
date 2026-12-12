@@ -1,1 +1,0 @@
-window.BITMAP_DETAILS=window.BITMAP_DETAILS||{};window.BITMAP_DETAILS["bitmap-fg-10ge"]={"pros":["Full 10Gbps per port, two cameras per card","On-card filtering keeps CPU free for algorithms"],"cons":["Needs an open PCIe x4 slot in the IPC"]};

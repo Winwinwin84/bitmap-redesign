@@ -293,6 +293,22 @@ the blue gradient.
   moved from `index.html` to `about.html` (inserted after the page hero, before
   the story section). Markup unchanged; homepage now flows showcase → CTA.
 
+### Moritex + Bitmap Select models removed (2026-12-12)
+
+- All 11 remaining Moritex (2) and Bitmap Select (9) products were removed from
+  the library per request: light-source bar/ring/dome/controller, vision-component
+  grabbers/hubs, software licences, and accessories. Detail files deleted too.
+- The **Software** and **Accessories** tabs became empty and were removed from
+  `db.tabs`; their nav-dropdown + footer links were stripped from all 8 pages
+  (the footer "Software Development" link to `services.html` stays — that is a
+  service, not a product tab). Catalogue now: **1,148 products, 13 tabs**
+  (Hikrobot 702, Daheng 354, CST 92).
+- Light Source tab is now pure CST + Hikrobot (97 products); the "Controllers &
+  Power" sub chip disappeared with the Bitmap Select controller.
+- `admin.html` brand placeholder updated to current brands. `admin.js` still
+  defaults new products to brand "Bitmap Select" — change there if you want a
+  different default.
+
 ### Shop pagination (90 per page)
 
 - `PAGE_SIZE = 90` in `shop.js`; pager nav (`← 1 2 3 … n →`) under the grid with

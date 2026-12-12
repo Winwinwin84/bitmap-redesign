@@ -1,1 +1,0 @@
-window.BITMAP_DETAILS=window.BITMAP_DETAILS||{};window.BITMAP_DETAILS["bitmap-stand-cs60"]={"pros":["Holds alignment under conveyor vibration","Quick-release plate for lens swaps"],"cons":["Bench footprint larger than profile-friction arm mounts"]};

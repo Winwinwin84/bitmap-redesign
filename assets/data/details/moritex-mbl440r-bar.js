@@ -1,1 +1,0 @@
-window.BITMAP_DETAILS=window.BITMAP_DETAILS||{};window.BITMAP_DETAILS["moritex-mbl440r-bar"]={"pros":["Uniform output across the full 440 mm","IP65 survives washdown lines","Red wavelength cuts through ambient light with filters"],"cons":["Needs a controller and diffuser for specular parts"]};
