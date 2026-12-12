@@ -25,7 +25,7 @@
   var SERIES_TABS = { "light-source": true, "area-scan": true, "handheld-code": true, "smart-camera": true, "fixed-code": true, "binocular-3d": true, "3d-laser": true, "3d-logistics": true, "vision-controller": true, "cables": true, "fa-lens": true };
 
   /* filter groups hidden on specific tabs (covered elsewhere or not useful) */
-  var HIDDEN_GROUPS = { "fixed-code": ["Mount"] };
+  var HIDDEN_GROUPS = { "fixed-code": ["Mount"], "vision-software": ["Brand"] };
 
   /* Virtual tabs mirror products from other tabs by keyword —
      the products stay in their original categories (nothing is moved). */
