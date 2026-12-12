@@ -46,9 +46,12 @@
     return key === "Brand" ? p.brand : (p.attributes || {})[key];
   }
 
-  /* Numeric MP value of a product's Resolution attribute ("0.4 MP" -> 0.4), NaN if absent */
+  /* Numeric MP value of a product's Resolution attribute ("0.4 MP" -> 0.4), NaN if absent.
+     Only "*.* MP" values count — line-scan "2048 px" resolutions are not megapixels. */
   function mpVal(p) {
-    return parseFloat(String(attrVal(p, "Resolution") || ""));
+    var v = String(attrVal(p, "Resolution") || "");
+    if (!/MP/i.test(v)) return NaN;
+    return parseFloat(v);
   }
 
   /* Products matching filters + free-text search, optionally ignoring one group (for counts) */
@@ -162,19 +165,16 @@
   }, true);
 
   /* ---------------- Filter sidebar ---------------- */
-  /* attribute keys where every product in the tab shares one value (e.g.
-     "Product Type: Area Scan Camera" inside the Area Scan tab) — redundant */
-  var _uniformCache = { tab: null, keys: null };
-  function uniformAttrKeys() {
-    if (_uniformCache.tab === state.tab) return _uniformCache.keys;
-    var pool = tabProducts(), keys = {};
-    (db.cardAttributes || []).forEach(function (k) {
-      var seen = {};
-      pool.forEach(function (p) { var v = (p.attributes || {})[k]; if (v) seen[v] = 1; });
-      keys[k] = Object.keys(seen).length <= 1;
-    });
-    _uniformCache = { tab: state.tab, keys: keys };
-    return keys;
+  /* "Product Type" is redundant when every product in the tab shares one value
+     (e.g. "Area Scan Camera" inside the Area Scan tab); other attributes stay
+     visible even when uniform — Interface etc. is still useful on the card */
+  var _uniformCache = { tab: null, pt: null };
+  function productTypeUniform() {
+    if (_uniformCache.tab === state.tab) return _uniformCache.pt;
+    var seen = {};
+    tabProducts().forEach(function (p) { var v = (p.attributes || {})["Product Type"]; if (v) seen[v] = 1; });
+    _uniformCache = { tab: state.tab, pt: Object.keys(seen).length <= 1 };
+    return _uniformCache.pt;
   }
 
   function renderFilters() {
@@ -190,7 +190,8 @@
         if (v) counts[v] = (counts[v] || 0) + 1;
       });
       var values = Object.keys(counts).sort(function (a, b) { return counts[b] - counts[a] || a.localeCompare(b); });
-      if (values.length <= 1) { // group not relevant, or a single value = redundant with the category
+      if (!values.length) return; // group not relevant to this tab
+      if (key === "Product Type" && values.length === 1) { // redundant with the category itself
         if (state.filters[key]) state.filters[key].clear();
         return;
       }
@@ -253,10 +254,10 @@
 
   /* ---------------- Product grid ---------------- */
   function cardHTML(p) {
-    var uniform = uniformAttrKeys();
+    var ptUniform = productTypeUniform();
     var attrs = (db.cardAttributes || [])
       .map(function (k) { return p.attributes && p.attributes[k] ? { k: k, v: p.attributes[k] } : null; })
-      .filter(function (a) { return a && !uniform[a.k]; }) // drop values shared by the whole tab
+      .filter(function (a) { return a && !(a.k === "Product Type" && ptUniform); }) // drop type redundant with the tab
       .slice(0, 4);
     var price = p.price ? '<span class="pcard__price">' + esc(p.price) + "</span>" : "";
     var pimg = window.CatalogStore.firstImage(p);
@@ -286,8 +287,9 @@
     var keys = (db.cardAttributes || []).filter(function (k) {
       return list.some(function (p) { return p.attributes && p.attributes[k]; });
     });
-    /* drop columns where every row has the same value (redundant with the tab) */
+    /* drop the Product Type column when it repeats the tab name (redundant) */
     var useful = keys.filter(function (k) {
+      if (k !== "Product Type") return true;
       var seen = {};
       list.forEach(function (p) { seen[(p.attributes || {})[k] || ""] = 1; });
       return Object.keys(seen).length > 1;
