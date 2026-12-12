@@ -56,6 +56,8 @@
   var stripRowEl = document.getElementById("sub-strip-row");
   var seriesStripEl = document.getElementById("series-strip");
   var seriesRowEl = document.getElementById("series-strip-row");
+  var seriesPrevBtn = document.getElementById("series-prev");
+  var seriesNextBtn = document.getElementById("series-next");
   var subPrevBtn = document.getElementById("sub-prev");
   var subNextBtn = document.getElementById("sub-next");
 
@@ -295,7 +297,25 @@
     });
     seriesStripEl.innerHTML = html;
     if (seriesRowEl) seriesRowEl.hidden = false;
+    updateSeriesArrows();
   }
+
+  function updateSeriesArrows() {
+    if (!seriesPrevBtn || !seriesNextBtn) return;
+    if (!seriesRowEl || seriesRowEl.hidden) return;
+    var max = seriesStripEl.scrollWidth - seriesStripEl.clientWidth;
+    seriesPrevBtn.hidden = seriesStripEl.scrollLeft <= 2;
+    seriesNextBtn.hidden = seriesStripEl.scrollLeft >= max - 2;
+  }
+
+  if (seriesPrevBtn) seriesPrevBtn.addEventListener("click", function () {
+    seriesStripEl.scrollBy({ left: -Math.max(240, seriesStripEl.clientWidth * 0.7), behavior: "smooth" });
+  });
+  if (seriesNextBtn) seriesNextBtn.addEventListener("click", function () {
+    seriesStripEl.scrollBy({ left: Math.max(240, seriesStripEl.clientWidth * 0.7), behavior: "smooth" });
+  });
+  if (seriesStripEl) seriesStripEl.addEventListener("scroll", updateSeriesArrows, { passive: true });
+  window.addEventListener("resize", updateSeriesArrows);
 
   if (seriesStripEl) seriesStripEl.addEventListener("click", function (e) {
     var b = e.target.closest(".sub-chip");
