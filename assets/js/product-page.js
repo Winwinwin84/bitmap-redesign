@@ -52,6 +52,18 @@
   function renderSoftware(d) {
     var sec = "";
     sec += '<section class="sw-sec"><h2>Overview</h2><p class="sw-lead">' + esc(d.intro) + "</p></section>";
+    /* generic long-form sections: {title, blocks:[{p}|{ul}|{img}] } */
+    if (d.sections && d.sections.length) {
+      d.sections.forEach(function (s) {
+        sec += '<section class="sw-sec">' + (s.title ? "<h2>" + esc(s.title) + "</h2>" : "") +
+          s.blocks.map(function (b) {
+            if (b.p) return "<p>" + esc(b.p) + "</p>";
+            if (b.ul) return '<ul class="sw-list">' + b.ul.map(function (t) { return "<li>" + esc(t) + "</li>"; }).join("") + "</ul>";
+            if (b.img) return '<p class="sw-figure"><img src="' + esc(b.img) + '" alt="' + esc(b.alt || s.title) + '" loading="lazy"></p>';
+            return "";
+          }).join("") + "</section>";
+      });
+    }
     if (d.modes && d.modes.length) {
       sec += '<section class="sw-sec"><h2>Multiple development modes</h2><div class="sw-cards">' +
         d.modes.map(function (m) {

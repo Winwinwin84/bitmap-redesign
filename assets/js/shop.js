@@ -148,6 +148,7 @@
   var TAB_GROUPS = [
     ["area-scan", "nir-swir-area-scan", "hdmi-camera", "thermal-area-scan", "line-scan"],
     ["smart-camera"],
+    ["comp-imaging"],
     ["fixed-code", "handheld-code"],
     ["binocular-3d", "3d-laser", "3d-logistics"],
     ["fa-lens", "lens"],
