@@ -302,11 +302,13 @@ the blue gradient.
   on every CST catalogue entry; Hikrobot products have none.
 - `shop.js`: `state.series` + `matches(..., ignoreSeries)`; `renderSeriesStrip`
   counts per series (respecting other filters, ignoring series itself), chips
-  in catalogue (= vendor) order. `SERIES_LABELS` adds English names for the
-  bar series (2BS Standard, 2BD High-Uniformity, 2HBS High-Brightness,
-  ROS Array); other series show the bare code (recognisable from the part
-  number). Chips **toggle**: click to filter, click again to clear (no "All"
-  chip). Resets on tab switch, sub switch, clear-filters, hash change.
+  in catalogue (= vendor) order. Display names live in the catalogue data as
+  `db.seriesNames` (2BS Standard Bar Light, 2BD High Uniformity Bar Light,
+  2HBS High Intensity Bar Light, ROS Quad Bar Light); other series show the
+  bare code (recognisable from the part number). Chips **toggle**: click to
+  filter, click again to clear (no "All" chip). Resets on tab switch, sub
+  switch, clear-filters, hash change. A "SERIES" caption sits at the left of
+  the row.
 - Markup: `#series-strip-row` inside the sticky `.cat-tabs-bar` (row 3);
   reuses `.sub-strip`/`.sub-chip` styles with a smaller `.sub-chip--series`.
 

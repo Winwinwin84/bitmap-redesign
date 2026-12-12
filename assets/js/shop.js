@@ -260,12 +260,10 @@
   });
 
   /* ---------------- Series strip (third row, e.g. CST bar 2BS/2BD/2HBS/ROS) --- */
-  /* English names for series we can translate from the vendor's own series
-     titles; others show the bare code (recognisable from the part number) */
-  var SERIES_LABELS = {
-    "2BS": "2BS Standard", "2BD": "2BD High-Uniformity",
-    "2HBS": "2HBS High-Brightness", "ROS": "ROS Array"
-  };
+  /* display names live in the catalogue data (db.seriesNames), keyed by the
+     vendor series code; unknown series show the bare code (recognisable
+     from the part number) */
+  var SERIES_LABELS = db.seriesNames || {};
   function renderSeriesStrip() {
     if (!seriesStripEl) return;
     if (!SUB_TABS[state.tab] || !state.sub) {
