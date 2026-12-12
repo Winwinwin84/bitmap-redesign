@@ -526,3 +526,20 @@ the blue gradient.
 
 Commit-per-iteration as requested: research → design system → v1 pages → a11y fixes →
 motion/polish passes → docs. `git log --oneline` tells the story.
+
+## Audit 2026-12-13 (overnight, autonomous)
+
+Full audit of all 10 pages + catalogue (3,347 products / 28 tabs). Fixed:
+
+- Optics mega-menu: 'Telecentric Lens' and 'Objective Lens System' wrongly pointed at the generic #lens tab; new empty tabs telecentric-lens + objective-lens created and linked (products to harvest later).
+- Footer 'Lenses' + applications 'Precision lenses' now point to #fa-lens (main lens catalogue) instead of the 3-product generic #lens.
+- CI system detail files referenced .png after the jpg conversion; refs rewritten, 241 unreferenced cst-ci-* files deleted.
+- 3 lens products (MML2-HD125-12MP, MML3-HD162-5MP, HF-H2824-12MP) had no detail page; created from catalogue attributes.
+- MV-DV4024-50GM hotlinked a dead hikrobotics.com image; downloaded locally to assets/img/hikrobot/.
+- Doc label '技术规格书' translated to 'Technical Specifications' (remaining CJK is only inside real hikrobot download URLs).
+- 273 light images missing on server (diff-based upload skipped unchanged files); re-uploaded.
+
+Verified: all 10 pages 0 JS errors, 0 broken images, Lighthouse 100/100/100; all 28 tabs + one product per tab render; admin.html and image-manager.html CRUD works; live sweep 3,267 images + 3,347 detail files all 200; external refs sampled OK; WhatsApp/mailto formats valid.
+
+Open items: replace Basler showcase photos before launch; add sitemap.xml/robots.txt/canonical/og:image at launch (URLs must match final location); whatsapp.js has the same number for KL/Penang/SG; admin.html + image-manager.html are publicly reachable.
+
