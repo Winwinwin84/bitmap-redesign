@@ -22,7 +22,7 @@
   var SUB_TABS = { "light-source": true };
   /* tabs that offer the series filter row (light-source narrows it per
      sub-category; area-scan filters the whole tab by camera series) */
-  var SERIES_TABS = { "light-source": true, "area-scan": true };
+  var SERIES_TABS = { "light-source": true, "area-scan": true, "handheld-code": true };
 
   /* filter groups hidden on specific tabs (covered elsewhere or not useful) */
   var HIDDEN_GROUPS = { "fixed-code": ["Mount"] };
