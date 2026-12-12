@@ -29,7 +29,7 @@
     "Ring Lights": ["Outer Diameter", "Inner Diameter", "Height", "Colour", "Power", "Wavelength"]
   };
   var SUB_ORDER = [
-    "Ring Lights", "Bar Lights", "Coaxial Lights", "Area & Backlight Lights",
+    "Ring Lights", "Bar Lights", "Coaxial Lights", "Back Lights",
     "Dome & Shadowless Lights", "Line Lights", "Point Lights", "Arch Lights",
     "Light Boxes", "AOI Lights", "Polarized Lights", "Structured Lights",
     "Pin Inspection Lights", "UV Lights", "IR Lights", "RGB Lights",

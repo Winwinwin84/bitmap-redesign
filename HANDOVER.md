@@ -295,6 +295,11 @@ the blue gradient.
 
 ### Series filter row (third row, 2026-12-12)
 
+- **Back Lights**: sub-category "Area & Backlight Lights" renamed to
+  **"Back Lights"** (chip + harvest config). Series names registered for the
+  six CST back-light families: HFS Standard / PHFS Parallel / KHFS Aperture
+  (bottom), 2FS Standard / 2PFS Parallel / 2KFS Aperture (side) Back Light.
+
 - **Area Scan Camera** also gets the series row (`SERIES_TABS` in shop.js =
   light-source + area-scan). Series codes derived from model prefixes by a
   one-off script (`area-scan-series.js` in the harvest temp dir):
