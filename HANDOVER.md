@@ -170,14 +170,19 @@ the blue gradient.
   uses; files live on itapi.hikvision.com). Products without docs show a single
   "Request documentation" mailto. Editable in admin as "Label | URL" lines —
   replace a harvested link with a local file (e.g. `Datasheet (PDF) |
-  assets/docs/x.pdf`) any time. Note: itapi links could not be click-verified
-  from our build environment — spot-check one; if blocked, host the PDF locally.
+  assets/docs/x.pdf`) any time.
 - `specs` field: the full vendor spec sheet, harvested per model from
   `VisionProductConfig?id=<ref id>` — array of `{group, name, value}` (groups:
   Model, Performance, Electrical feature, Mechanical, General). The Specifications
   tab renders it grouped with section headers; products without `specs` (non-Hikrobot,
   manual entries) fall back to the curated `attributes` table. `attributes`
   remain the source for shop filters/cards. Re-run: temp script `harvest-specs.js`.
+- **Doc URL fix (2026-12-12):** the harvested `downloadUrl` host `itapi.hikvision.com`
+  turned out to be NXDOMAIN (does not resolve publicly at all). The document API also
+  returns a relative `url` path (`/en2/source/vision/document/...`) that serves from
+  www.hikrobotics.com — all Hikrobot doc links now use that (verified: 200 + PDF).
+  Re-run pattern: temp script `hik-docs-fix.js` (re-fetches `VisionProductDocument`
+  and rewrites `docs` in the detail files; resumable).
 - `features` field: the 50 Hikrobot area-scan models carry their real "Key
   Feature" bullets harvested from the Hikrobot product API (`productIntroduction`
   of the VisionProductContent list API), rendered in the Features tab with a
@@ -224,6 +229,27 @@ the blue gradient.
      + `assets/data/details/<id>.js` (specs + datasheet link). Safe to re-run.
 - Daheng entries: brand "Daheng", tab "area-scan", `ref` = official detail page,
   datasheet PDFs linked from the series table (`/uploadfile/...pdf`).
+  (Spot-checked 2026-12-12: Daheng `/uploadfile/...pdf` links resolve, 200 + PDF.)
+
+### Hikrobot fixed code reader FULL harvest (2026-12-12)
+
+- **All 67 currently-available fixed-mount code readers** from the Hikrobot
+  machine-vision product API (`firstModuleId=111`, `secondaryModuleId=158`,
+  `showEol=false` on the site = API returns Available only) replaced the 5 thin
+  pilot entries in the Fixed Code Reader tab. Catalogue total: **1,067 products**.
+- Per model: full spec table (`VisionProductConfig`: symbologies, reading speed,
+  depth of field, I/O, optics, IP rating…), "Key Feature" bullets from
+  `productIntroduction`, datasheet/manual/drawing links (`VisionProductDocument`,
+  via the working `/en2/source/...` paths) and product photo in
+  `assets/img/hikrobot/<id>.png`. 67/67 have specs + docs + images, zero errors.
+- Card attributes: **Interface, Light Type, Mount, Resolution** (Max Frame Rate
+  is replaced by the reading-speed spec in the table). Facet values normalised
+  for the sidebar — Light Type → Red / Red (polarized) / White / White (polarized)
+  / Blue; Mount → M5.4/M5.5/M5.8/M10/M12/D14-mount; Interface → Fast Ethernet /
+  USB 2.0 / USB 3.0. Full original text stays in the spec table.
+- Resumable pipeline: temp script `hik-coder-harvest.js` + `hik-coder-state.json`
+  (same pattern as `harvest-hik-all.js`; re-run to refresh, merge rebuilds all
+  `fixed-code` products + detail files from scratch).
 
 ### Shop pagination (90 per page)
 
