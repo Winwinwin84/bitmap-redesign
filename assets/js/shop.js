@@ -27,16 +27,18 @@
   /* filter groups hidden on specific tabs (covered elsewhere or not useful) */
   var HIDDEN_GROUPS = { "fixed-code": ["Mount"] };
 
-  /* Virtual tabs mirror products from other tabs by model-name keyword —
+  /* Virtual tabs mirror products from other tabs by keyword —
      the products stay in their original categories (nothing is moved). */
   var VIRTUAL_TABS = {
-    "nir-swir-area-scan": { tabs: ["area-scan", "line-scan"], re: /NIR|SWIR/i }
+    /* NIR/SWIR: model name contains NIR/SWIR, or the sensor is a Sony IMX992/IMX993 SWIR chip */
+    "nir-swir-area-scan": { tabs: ["area-scan", "line-scan", "thermal-area-scan"], re: /NIR|SWIR|IMX99[23]/i }
   };
   function poolFor(tabId) {
     var v = VIRTUAL_TABS[tabId];
     if (!v) return db.products.filter(function (p) { return p.tab === tabId; });
     return db.products.filter(function (p) {
-      return v.tabs.indexOf(p.tab) !== -1 && v.re.test(p.name);
+      if (v.tabs.indexOf(p.tab) === -1) return false;
+      return v.re.test(p.name) || v.re.test((p.attributes || {}).Sensor || "");
     });
   }
   /* per-sub-category card attribute order (strip tabs only, first 4 shown);
