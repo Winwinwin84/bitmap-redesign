@@ -971,7 +971,7 @@ section[id] { scroll-margin-top: calc(var(--nav-h) + var(--s-4)); }
   overflow: hidden;
   background: var(--c-mist-50);
   color: var(--on-light);
-  padding-top: calc(var(--nav-h) + clamp(2.5rem, 5vw, 4rem));
+  padding-top: calc(var(--nav-h) + 8px); /* +6px inline strut on the kicker = 14px visual gap */
   padding-bottom: clamp(2rem, 4vw, 3rem);
 }
 .page-hero h1 { color: var(--c-mist-900); max-width: 20ch; }
