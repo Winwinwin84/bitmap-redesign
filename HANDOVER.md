@@ -564,3 +564,8 @@ Open items: replace Basler showcase photos before launch; add sitemap.xml/robots
 
 - First product in the logistic-code-platform tab: Hikrobot Code Platform (DMPT page, hikrobotics.com/en/machinevision/DMPT/). Structured like the VisionMaster entry: kind=software long-form detail page with the vendor's own sections (7 code-reading solution scenarios incl. six-sided reading, cross-belt sorter scanning, dynamic/static DWS, inbound parcel scanning; UI screenshots localised to assets/img/software/; output methods TCP/UDP/HTTP/serial/websocket/Python; integrated configuration list; PC + Android; logistics industry text cleaned to neutral English). Catalogue now 3,376 products.
 - Verified: tab renders 1 product, software detail layout renders all 8 sections + docs links, 0 JS errors, Lighthouse a11y/BP/SEO 100/100/100 on products.html + product.html.
+
+
+## 2026-12-13 - Basler showcase images removed (pre-launch item closed)
+
+- All 106 Basler photos deleted from assets/img/showcase/basler/ (they were Basler AG copyrighted material; Bitmap is not a Basler partner). The homepage hero (assets/data/hero.js) now cycles 12 Hikrobot application images only - the 3 existing ones plus 9 from the harvested Hikrobot pool (PCB/component appearance inspection, deep-learning OK/NG defect detection, vision-guided robotics, LCD AOI + display glass + display code-reading, component code ID, DWS + parcel scanning + logistics tracking). Captions written from the actual image content. The Hikrobot single-piece-separation photo (trade-show booth) was left out of the rotation. manifest.json basler section removed. The HANDOVER copyright warning above is now resolved.
