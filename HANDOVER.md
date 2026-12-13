@@ -707,3 +707,7 @@ Open items: replace Basler showcase photos before launch; add sitemap.xml/robots
 ## 2026-12-13 - Removed first gallery image from the RTX 5090 Ventus 3X OC
 
 - User disliked the first gallery image on the MSI GeForce RTX 5090 32G Ventus 3X OC (the box-and-card shot msi-rtx5090-ventus-3x-oc-1.webp). Dropped it from the product's images array so the gallery now starts at -2.webp (4 images), and deleted the webp locally and on the server. Card image follows automatically (uses images[0]). Verified locally: gallery and card render -2.webp first, no console errors.
+
+## 2026-12-13 - Bolded the mega-menu category headings
+
+- User asked to bold the major category headings (CAMERA, OPTICS, COMPUTING, etc.) in the Components mega menu. Changed .mega__group-head font-weight 500 -> 700 in components.css and added IBM Plex Mono 700 to the Google Fonts request on all 8 pages so it renders a true bold instead of a synthesised one. Verified locally: computed font-weight 700 on all 11 group headings, no console errors.
