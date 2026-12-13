@@ -691,3 +691,10 @@ Open items: replace Basler showcase photos before launch; add sitemap.xml/robots
 ## 2026-12-13 - Removed the 3 seeded dummy Lens-tab products
 
 - User asked whether MML2-HD125-12MP / MML3-HD162-5MP / HF-H2824-12MP were real. They were placeholders from the original seed commit b62c20c (no ref, no image, generic copy; the model numbers do not exist in Hikrobot's catalogue - real Hikrobot lenses are MVL-*). Removed all three products + detail sheets per user's choice; Lens tab now shows 0 products (like Objective Lens System) until real data is harvested. Catalog 3,691 products.
+
+
+## 2026-12-13 - New Line Scan Lens category tab (Canrill ZFL/GY/ZF harvested)
+
+- Added a "Line Scan Lens" tab between FA Lens and Telecentric Lens (order now: FA Lens, Line Scan Lens, Lens, Telecentric Lens, Objective Lens System) - new tab object in catalog.tabs after fa-lens, mega-menu link inserted on all 8 pages, "line-scan-lens" added to SERIES_TABS.
+- Harvested Canrill's Line Scan Lens category: 34 models - XF-ZFL 7 (ZFL Series for 82 mm Sensor), XF-GY 17 (GY Series for 67 mm Sensor), XF-ZF 10 (ZF Series for 62 mm Sensor). The vendor tables use rowspan-merged cells: each model spans 9 rows = 3 magnification/WD sub-rows (focus positions) x 3 F-number variants; the parser reassembles them, picks the sub-row whose magnification matches the model name as nominal, and the detail sheets carry the ranges plus per-F# DOF/MTF rows at nominal mag. Card attrs: Product Type/Magnification/Max Image Size (image circle)/F Number (all variants)/Working Distance/Focal Length. Shared image assets/img/canrill/canrill-ls-series.png. Catalog now 3,725 products.
+- Verified locally: tab strip order correct, 3 series chips (7/17/10), list-view table aligned (0 bad cells), product page renders 18-row spec sheet, no console errors, Lighthouse a11y/BP/SEO 100/100/100 on the tab and a line-scan product page. Deployed catalog.js, shop.js, 8 html pages, image + 34 details/xf-z*.js files.
