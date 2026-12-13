@@ -703,3 +703,7 @@ Open items: replace Basler showcase photos before launch; add sitemap.xml/robots
 ## 2026-12-13 - MicroMaster card image swapped to the official Hikrobot product image
 
 - User flagged the mm-logo.jpg card image as unsuitable. Replaced with the official MicroMaster product image (hikrobotics.com 2026/1/26 PNG, 256x256) saved as assets/img/software/mm-product.png; catalog image field updated, old mm-logo.jpg deleted locally and on the server. Detail-sheet screenshots unchanged.
+
+## 2026-12-13 - Removed first gallery image from the RTX 5090 Ventus 3X OC
+
+- User disliked the first gallery image on the MSI GeForce RTX 5090 32G Ventus 3X OC (the box-and-card shot msi-rtx5090-ventus-3x-oc-1.webp). Dropped it from the product's images array so the gallery now starts at -2.webp (4 images), and deleted the webp locally and on the server. Card image follows automatically (uses images[0]). Verified locally: gallery and card render -2.webp first, no console errors.
