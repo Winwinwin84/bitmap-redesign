@@ -130,6 +130,23 @@
     var specTableHTML;
     if (d.specs && d.specs.length) {
       var groups = [];
+      if (p.tab === "frame-grabber") {
+        /* Vendor sheets use "Interface" for the camera CONNECTOR (RJ45, DIN…);
+           customers read "Interface" as the camera interface standard
+           (CoaXPress, GigE, …), so relabel the connector row and lead with a
+           clean camera-support block from the curated attributes. */
+        d.specs.forEach(function (s) {
+          // only connector-style values ("RJ45 × 4"); Daheng sheets already
+          // use "Interface" for the standard itself ("CoaXPress") — leave those
+          if (s.name === "Interface" && !/CoaXPress|GigE|Camera Link|USB3|XoF/i.test(s.value)) s.name = "Camera connector";
+        });
+        if (p.attributes && p.attributes.Interface) {
+          groups.push(["Camera support", [
+            { name: "Interface", value: p.attributes.Interface },
+            { name: "Camera", value: p.attributes.Camera ? p.attributes.Camera + " camera(s) at most" : "" }
+          ]]);
+        }
+      }
       d.specs.forEach(function (s) {
         var g = s.group || "General";
         if (!groups.length || groups[groups.length - 1][0] !== g) groups.push([g, []]);
