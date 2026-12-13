@@ -711,3 +711,7 @@ Open items: replace Basler showcase photos before launch; add sitemap.xml/robots
 ## 2026-12-13 - Bolded the mega-menu category headings
 
 - User asked to bold the major category headings (CAMERA, OPTICS, COMPUTING, etc.) in the Components mega menu. Changed .mega__group-head font-weight 500 -> 700 in components.css and added IBM Plex Mono 700 to the Google Fonts request on all 8 pages so it renders a true bold instead of a synthesised one. Verified locally: computed font-weight 700 on all 11 group headings, no console errors.
+
+## 2026-12-13 - Contact form enquiry types: Vision Lab + Solution
+
+- Renamed the "Light Labs" enquiry type to "Vision Lab" (value light-labs -> vision-lab) and added a new "Solution" option directly under Engineering Services in the contact form dropdown (contact.html, only occurrence site-wide; the form body uses the raw select value so no JS change needed). Verified locally: options now Choose one / Engineering Services / Solution / Components / Vision Lab / Others, no console errors.
