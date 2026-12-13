@@ -804,3 +804,9 @@ Open items: replace Basler showcase photos before launch; add sitemap.xml/robots
 ## 2026-12-13 - Replaced Standard BF Imaging System hero image
 
 - Swapped assets/img/mvotem/mvotem-os-1122.jpg (was the wide dark banner where the product was tiny) for a full-res close-up of the system, cropped from the mvotem carousel source (2709px banner -> 1000x1190 crop, JPEG q90, 99.7KB). Same filename so catalogue + detail sheet references unchanged. Verified hero + card render locally.
+
+## 2026-12-13 - Swapped all 9 Optical System product images to mvotem card cutouts
+
+- Replaced all 9 mvotem-os hero/card images with the clean product cutouts from en.mvotem.com/list_119 card grid (transparent PNG, downscaled to max 1200px wide). Kept as PNG (transparency would flatten to black in JPEG). The 6 products that referenced .jpg now reference .png (catalog.js image fields + 6 detail-sheet hero refs updated); old .jpg files deleted locally and remotely.
+- Note: this also replaced the 1122 close-up crop from earlier — the new card cutout shows the same system on transparent background, consistent with the other 8.
+- Verified locally: all 9 cards + product pages render new images, Lighthouse 100/100/100.
