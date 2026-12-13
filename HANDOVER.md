@@ -800,3 +800,7 @@ Open items: replace Basler showcase photos before launch; add sitemap.xml/robots
 - Downloaded the 8 content images to assets/img/mvotem/mvotem-os-<id>-<n>.png and merged them into the 6 detail sheets (Key Features images appended to the Key features section; spec images added as their own titled sections).
 - Fix: removed loading="lazy" from .sw-figure block images in product-page.js — lazy images inside the initially-hidden detail panel never trigger loading (empirically confirmed: eager loads fine, lazy stays 1x1). This also fixes any other product sheet using block images.
 - Verified locally: all 6 sheets render their content images (naturalWidth > 0), no console errors, Lighthouse 100/100/100.
+
+## 2026-12-13 - Replaced Standard BF Imaging System hero image
+
+- Swapped assets/img/mvotem/mvotem-os-1122.jpg (was the wide dark banner where the product was tiny) for a full-res close-up of the system, cropped from the mvotem carousel source (2709px banner -> 1000x1190 crop, JPEG q90, 99.7KB). Same filename so catalogue + detail sheet references unchanged. Verified hero + card render locally.
