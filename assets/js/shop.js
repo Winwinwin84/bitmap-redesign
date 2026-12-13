@@ -151,11 +151,13 @@
     ["comp-imaging"],
     ["fixed-code", "handheld-code"],
     ["binocular-3d", "3d-laser", "3d-logistics"],
-    ["fa-lens", "lens", "telecentric-lens", "objective-lens"],
-    ["ai-system", "ai-inference-card", "vision-controller", "frame-grabber"],
     ["vision-software", "logistic-code-platform", "microscope-software"],
-    ["light-source", "light-controller"],
-    ["cables", "photoelectric-sensor"],
+    ["fa-lens", "macro-lens", "fixed-mag-wd-lens", "line-scan-lens", "telecentric-lens", "objective-lens"],
+    ["standard-bf-imaging", "laser-triangulation-focusing", "dof-fusion-imaging", "pzt-motion-imaging",
+      "multi-objective-imaging", "sr-microscopic-imaging", "nir-optical-imaging", "dic-imaging", "df-imaging"],
+    ["ai-system", "ai-inference-card", "vision-controller", "frame-grabber"],
+    ["light-source", "light-controller", "pcie-light-controller"],
+    ["optical-accessories", "cables", "photoelectric-sensor"],
     ["static-dws"]
   ];
   function tabsForState() {

@@ -814,3 +814,9 @@ Open items: replace Basler showcase photos before launch; add sitemap.xml/robots
 ## 2026-12-13 - Reordered Optical System tabs next to the optics group
 
 - The 9 Mvotem Optical System tabs had landed after Static DWS System (logistics end) in the shop category strip. Reordered catalog.tabs so they now sit right after the optics lens tabs (…Telecentric Lens, Objective Lens System, Standard BF Imaging System … DF Imaging System, Light Source…), matching the mega-menu Optics > Optical System adjacency. Verified tab order locally, Lighthouse 100/100/100.
+
+## 2026-12-13 - Scoped category strip to same-section tabs for Optical System
+
+- The shop tab strip already had a TAB_GROUPS mechanism (active category shows only its mega-menu group), but the 9 Optical System tabs were never added, so they fell through to the show-everything fallback — lens tabs appeared beside them. Added the Optical System group to TAB_GROUPS in shop.js.
+- Also fixed stale groups: Optics group was missing macro-lens/fixed-mag-wd-lens/line-scan-lens (and had a bogus "lens" id), Lighting was missing pcie-light-controller, Accessories was missing optical-accessories. Software group moved before Optics to mirror the mega menu.
+- Verified locally: Standard BF shows only the 9 OS tabs, FA Lens shows the 6 lens tabs, Light Source shows 3, Lighthouse 100/100/100.
