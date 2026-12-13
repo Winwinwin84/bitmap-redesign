@@ -719,3 +719,7 @@ Open items: replace Basler showcase photos before launch; add sitemap.xml/robots
 ## 2026-12-13 - Renamed the Applications section to Solutions
 
 - Per user request the top-nav item "Applications" is now "Solutions". Renamed every displayed label: main nav + footer links on all 9 pages (incl. 404.html), the knowledge-page card link, and on the page itself the title/og:title, hero kicker and breadcrumb. The URL stays applications.html (no file rename, so no broken links or redirects needed; sitemap unchanged). Verified locally: nav/footer/kicker/breadcrumb all read Solutions, zero stray "Applications" labels, Lighthouse 100/100/100 on applications.html and index.html.
+
+## 2026-12-13 - WhatsApp team numbers updated (KL / PG / SG)
+
+- New numbers: KL +60 18-388 9050 (60183889050), PG +60 18-311 9050 (60183119050), SG +65 9691 9954 (6596919954). Updated the source of truth assets/data/whatsapp.js, the hardcoded no-JS fallback hrefs on the nav chat bubbles of all 8 pages, the generic WhatsApp link on 404.html (points to KL), the main.js fallback constant, and the admin.html placeholder examples. Verified locally: nav bubbles resolve to the three new numbers, contact form WhatsApp-send button intact, no console errors.

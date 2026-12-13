@@ -104,7 +104,7 @@
   var form = document.querySelector("[data-contact-form]");
   if (form) {
     var WA = window.BITMAP_WHATSAPP || {};
-    var waNum = WA.kl || "60173319898";
+    var waNum = WA.kl || "60183889050";
     var qProd = new URLSearchParams(location.search).get("product");
     var msgEl = document.getElementById("f-msg");
     var typeEl = document.getElementById("f-type");
