@@ -552,3 +552,9 @@ Open items: replace Basler showcase photos before launch; add sitemap.xml/robots
 - 404: branded 404.html + home02/.htaccess ErrorDocument. The WordPress root .htaccess got one added RewriteCond (RewriteCond %{REQUEST_URI} !^/home02/) so missing /home02/* URLs reach the static 404 instead of WP; original root .htaccess backed up at %TEMP%\opencode\root-htaccess.txt. At launch move ErrorDocument to /404.html in the root config.
 - Verified live: 27 telecentric products + detail files 200, og-image/sitemap/robots live, custom 404 returns 404 + branded page, WP root unaffected (200), all changed pages Lighthouse 100/100/100.
 
+
+
+## 2026-12-13 - MSI RTX 5090 added to AI Inferencing Card tab
+
+- First product in the ai-inference-card tab: MSI GeForce RTX 5090 32G Ventus 3X OC (model G5090-32V3C). Data harvested from the MSI Malaysia e-store (my-store.msi.com product JSON + official spec sheet): 21760 CUDA cores, 32GB GDDR7 28 Gbps 512-bit, PCIe Gen 5, 575 W, DP 2.1b x3 + HDMI 2.1b x1. 2 product images localised to assets/img/msi/. Detail file + full spec table added. No price shown on the card (MSI MY store list RM 16,499, sold out there - Bitmap pricing to be confirmed). Catalogue now 3,375 products.
+- Verified: tab renders 1 product with image, detail page 22 spec rows + gallery, 0 JS errors, Lighthouse a11y/BP/SEO 100/100/100 on products.html + product.html.
