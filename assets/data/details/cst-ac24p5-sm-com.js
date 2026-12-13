@@ -1,1 +1,1 @@
-window.BITMAP_DETAILS=window.BITMAP_DETAILS||{};window.BITMAP_DETAILS["cst-ac24p5-sm-com"]={"specs":[{"group":"General","name":"Cable Type","value":"Light Source Extension Cable"}]};
+window.BITMAP_DETAILS=window.BITMAP_DETAILS||{};window.BITMAP_DETAILS["cst-ac24p5-sm-com"]={"specs":[{"group":"General","name":"Cable Type","value":"Light Source Extension Cable"}],"docs":[{"url":"assets/docs/CST_Cables.pdf","label":"CST Light Source Cables datasheet (PDF)"}]};

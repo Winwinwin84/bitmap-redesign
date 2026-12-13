@@ -760,3 +760,8 @@ Open items: replace Basler showcase photos before launch; add sitemap.xml/robots
 
 - Scraped cstmv.com show/1746 (光源延长线): 14 cable models in a new "Light Source Cables" series (display name "Light Source Extension Cables") — SM24-LX, LZ-SM24-LX, AC10P3-LX, LZ-AC10P3-LX, AC10P4-LX, AC16P6-LX, AC24P6-LX, AC16P9-LX, AC24P5-LX, LZ-AC10P4-L5 and four CST-*-COM variants. Length options (1/3/5 or 1/3/5/10 m) and controller-compat notes captured per model; the four -COM models publish no length data so none was invented. Cable photo saved as assets/img/cst/cst-cables.png via the browser download pipeline.
 - Cables tab 219 -> 233, site total 4,016 -> 4,030. Verified locally: series chips Data 166 / Power+IO 38 / Power Adapter 15 / Light Source Extension 14, product pages load, Lighthouse 100/100/100.
+
+## 2026-12-13 - Added CST Cables datasheet PDF download to all 14 CST light source cable pages
+
+- Copied user-provided CST_Cables.pdf (476 KB) into the site as assets/docs/CST_Cables.pdf (new docs directory).
+- Patched the 14 CST Light Source Cables detail sheets (sm24-lx, lz-sm24-lx, ac10p3-lx, lz-ac10p3-lx, ac10p4-lx, ac16p6-lx, ac24p6-lx, ac16p9-lx, ac24p5-lx, lz-ac10p4-l5, cst-ac24p5-5ac-com, cst-ac24p5-3ac-com, cst-ac24p5-sm-com, cst-sm24-10sm-com) with a docs array so every page shows "CST Light Source Cables datasheet (PDF)" under Downloads & Documentation, replacing the mailto request fallback. Verified locally: link renders on both ends of the range, PDF serves 200, no console errors, Lighthouse 100/100/100.

@@ -1,1 +1,1 @@
-window.BITMAP_DETAILS=window.BITMAP_DETAILS||{};window.BITMAP_DETAILS["lz-ac10p4-l5"]={"specs":[{"group":"General","name":"Cable Type","value":"High-Flex Extension Cable"},{"group":"General","name":"Length Options","value":"5 m"}]};
+window.BITMAP_DETAILS=window.BITMAP_DETAILS||{};window.BITMAP_DETAILS["lz-ac10p4-l5"]={"specs":[{"group":"General","name":"Cable Type","value":"High-Flex Extension Cable"},{"group":"General","name":"Length Options","value":"5 m"}],"docs":[{"url":"assets/docs/CST_Cables.pdf","label":"CST Light Source Cables datasheet (PDF)"}]};
