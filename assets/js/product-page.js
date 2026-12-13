@@ -68,7 +68,7 @@
           s.blocks.map(function (b) {
             if (b.p) return "<p>" + esc(b.p) + "</p>";
             if (b.ul) return '<ul class="sw-list">' + b.ul.map(function (t) { return "<li>" + esc(t) + "</li>"; }).join("") + "</ul>";
-            if (b.img) return '<p class="sw-figure"><img src="' + esc(b.img) + '" alt="' + esc(b.alt || s.title) + '" loading="lazy"></p>';
+            if (b.img) return '<p class="sw-figure"><img src="' + esc(b.img) + '" alt="' + esc(b.alt || s.title) + '"></p>';
             return "";
           }).join("") + "</section>";
       });
