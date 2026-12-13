@@ -1451,6 +1451,9 @@ section[id] { scroll-margin-top: calc(var(--nav-h) + var(--s-4)); }
 }
 .plist th:first-child, .plist td:first-child { text-align: left; }
 .plist td { padding: 0.7rem 0.85rem; border-top: 1px solid var(--c-mist-100); color: var(--on-light); white-space: nowrap; text-align: center; }
+/* long spec strings (e.g. vision-controller processor descriptions) wrap
+   instead of stretching the table past the viewport */
+.plist td:not(:first-child) { white-space: normal; max-width: 34ch; }
 .plist tbody tr:nth-child(even) { background: var(--c-mist-50); }
 .plist tbody tr:hover { background: var(--c-mist-100); }
 .plist__model a { color: var(--on-light); font-weight: 600; text-decoration: none; }

@@ -18,6 +18,15 @@
      harvested spec sheets when the vendor table omits them) */
   var DIM_ATTRS = ["Outer Diameter", "Inner Diameter", "Height"];
 
+  /* Friendlier spec labels (matches the shop table): CPU reads better as
+     Processor; "Memory" becomes RAM only on vision controllers — elsewhere
+     it can be GPU VRAM and stays "Memory". */
+  function specLabel(k) {
+    if (k === "CPU") return "Processor";
+    if (k === "Memory" && p.tab === "vision-controller") return "RAM";
+    return k;
+  }
+
   if (!p) {
     root.innerHTML = '<div class="pdp-missing">' +
       "<h1>Product not found</h1>" +
@@ -130,7 +139,7 @@
         return '<h3 class="spec-group-title">' + esc(g[0]) + "</h3>" +
           '<table class="spec-table"><caption class="visually-hidden">' + esc(g[0]) + " specifications</caption><tbody>" +
           g[1].map(function (s) {
-            return '<tr><th scope="row">' + esc(s.name) + "</th><td>" + esc(s.value) + "</td></tr>";
+            return '<tr><th scope="row">' + esc(specLabel(s.name)) + "</th><td>" + esc(s.value) + "</td></tr>";
           }).join("") +
           "</tbody></table>";
       }).join("");
@@ -149,7 +158,7 @@
       }
     } else {
       specTableHTML = '<table class="spec-table"><caption class="visually-hidden">Specifications</caption><tbody>' + Object.keys(p.attributes || {}).map(function (k) {
-        return '<tr><th scope="row">' + esc(k) + "</th><td>" + esc(p.attributes[k]) + "</td></tr>";
+        return '<tr><th scope="row">' + esc(specLabel(k)) + "</th><td>" + esc(p.attributes[k]) + "</td></tr>";
       }).join("") + "</tbody></table>";
     }
 

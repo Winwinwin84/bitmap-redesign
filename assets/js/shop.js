@@ -441,6 +441,15 @@
     return _uniformCache.pt;
   }
 
+  /* Friendlier labels for the vision-controller compute specs: the raw
+     attribute keys (CPU/Memory) read better as Processor/RAM in tables,
+     filters and cards. "Memory" stays "Memory" elsewhere (e.g. GPU VRAM). */
+  function attrLabel(k) {
+    if (k === "CPU") return "Processor";
+    if (k === "Memory" && state.tab === "vision-controller") return "RAM";
+    return k;
+  }
+
   function renderFilters() {
     var pool = tabProducts();
     var html = "";
@@ -481,10 +490,10 @@
 
       html += '<div class="fgroup">' +
         '<button class="fgroup__head" aria-expanded="true" data-group="' + esc(key) + '">' +
-        "<span>" + esc(key) + "</span><span class=\"fgroup__chev\">⌃</span></button>" +
+        "<span>" + esc(attrLabel(key)) + "</span><span class=\"fgroup__chev\">⌃</span></button>" +
         '<div class="fgroup__body">';
       if (values.length > 6) {
-        html += '<div class="fgroup__search"><input type="search" placeholder="Search ' + esc(key) + '" data-gsearch="' + esc(key) + '" value="' + esc(state.groupSearch[key] || "") + '"></div>';
+        html += '<div class="fgroup__search"><input type="search" placeholder="Search ' + esc(attrLabel(key)) + '" data-gsearch="' + esc(key) + '" value="' + esc(state.groupSearch[key] || "") + '"></div>';
       }
       visible.forEach(function (v) {
         // Filter count: how many would remain if this value were toggled on
@@ -566,7 +575,7 @@
       "</div>" +
       '<dl class="pcard__attrs">' +
       attrs.map(function (a) {
-        return "<div><dt>" + esc(a.k.toUpperCase()) + "</dt><dd>" + esc(a.v) + "</dd></div>";
+        return "<div><dt>" + esc(attrLabel(a.k)).toUpperCase() + "</dt><dd>" + esc(a.v) + "</dd></div>";
       }).join("") +
       "</dl>" +
       (p.price ? '<div class="pcard__foot">' + price + "</div>" : "") + "</article>";
@@ -586,7 +595,7 @@
     });
     if (useful.length) keys = useful;
     var head = "<tr><th>Product model</th>" + keys.map(function (k) {
-      return "<th>" + esc(k) + "</th>";
+      return "<th>" + esc(attrLabel(k)) + "</th>";
     }).join("") + "</tr>";
     var rows = list.map(function (p) {
       return "<tr><td class=\"plist__model\"><a href=\"product.html?id=" + encodeURIComponent(p.id) + "\">" +
