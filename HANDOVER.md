@@ -783,3 +783,7 @@ Open items: replace Basler showcase photos before launch; add sitemap.xml/robots
 ## 2026-12-13 - Updated services overview lead line
 
 - Lead changed to "Every service is delivered by our talented team, from consultations to a fully commissioned system." (user wording). Verified locally, Lighthouse 100/100/100.
+
+## 2026-12-13 - Stopped services overview lead wrapping to two lines
+
+- The .lead max-width (46ch) and .section-head max-width (62ch) forced the new lead sentence onto two lines. Added inline max-width:none on the lead paragraph and max-width:80ch on the services overview section-head so it renders on one line at desktop width (H1 still wraps as before). Verified locally: lead = 1 line box, Lighthouse 100/100/100.
