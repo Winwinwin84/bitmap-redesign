@@ -581,11 +581,22 @@
       (p.price ? '<div class="pcard__foot">' + price + "</div>" : "") + "</article>";
   }
 
-  /* List view: compact spec table, columns = the attributes this tab's products carry */
+  /* List view: compact spec table, columns = the attributes this tab's products carry.
+     On sub-strip tabs with a sub-category selected, follow the same per-sub
+     attribute order the cards use, so grid and list always show the same set. */
   function tableHTML(list) {
-    var keys = (db.cardAttributes || []).filter(function (k) {
-      return list.some(function (p) { return p.attributes && p.attributes[k]; });
-    });
+    var keys;
+    var subOrder = SUB_TABS[state.tab] && state.sub ? SUB_CARD_ATTRS[state.sub] : null;
+    if (subOrder) {
+      keys = subOrder.filter(function (k) {
+        return list.some(function (p) { return p.attributes && p.attributes[k]; });
+      });
+    }
+    if (!keys || keys.length < 2) {
+      keys = (db.cardAttributes || []).filter(function (k) {
+        return list.some(function (p) { return p.attributes && p.attributes[k]; });
+      });
+    }
     /* drop the Product Type column when it repeats the tab name (redundant) */
     var useful = keys.filter(function (k) {
       if (k !== "Product Type") return true;
