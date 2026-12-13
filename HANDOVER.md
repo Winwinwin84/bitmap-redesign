@@ -775,3 +775,7 @@ Open items: replace Basler showcase photos before launch; add sitemap.xml/robots
 ## 2026-12-13 - Rewrote services overview copy to stay precise
 
 - Rewrote the services.html overview lead and all six service card descriptions to be factual and avoid over-promising: dropped "fully commissioned inspection cell", "production-ready", "custom ... designed around", "talk to your PLC and MES", "engineers who build what they recommend" and the "SOPs for your line" promise; replaced with plain statements of what is delivered (installed and commissioned on your line, integrated with your PLC and MES, trials on your samples, training on your own equipment). Card titles, anchors and detail sections unchanged. Verified locally: all six cards render, no console errors, Lighthouse 100/100/100 on services.html and index.html.
+
+## 2026-12-13 - Changed services page H1 to "Six ways we serve our customers"
+
+- Replaced the services.html H1 "Six ways we put vision to work" with "Six ways we serve our customers" (user's wording, plural fixed). No other page carried the old phrase. Verified locally: H1 renders, no console errors, Lighthouse 100/100/100.
