@@ -731,3 +731,10 @@ Open items: replace Basler showcase photos before launch; add sitemap.xml/robots
 ## 2026-12-13 - Removed the empty Lens category tab
 
 - The "Lens" tab (0 products since the seed placeholders were removed) is gone: tab object deleted from catalog.tabs (29 -> 28) and the mega-menu "Lens" link removed from all 8 pages. No stranded products. Verified locally: optics tab strip now FA Lens | Line Scan Lens | Telecentric Lens | Objective Lens System, zero #lens links, no console errors.
+
+## 2026-12-13 - Harvested CST line scan lenses into the Line Scan Lens tab
+
+- Scraped all three CST line scan categories from cstmv.com (list/247 low magnification, 248 high magnification, 249 high magnification high resolution) — 31 models total with full spec tables (focal length, magnification, image circle, F#, distortion, WD, conjugate, FFD, mount).
+- New series codes CST-LS (10), CST-LS-H (7), CST-LS-HR (14) added to seriesNames; tab grew 34 -> 65 products, site total 3,725 -> 3,756. Detail sheets written for all 31.
+- Series banner image assets/img/cst/cst-ls-series.png pulled through the browser download pipeline (cstmv blocks direct fetches with 412). Note: the CST detail page for show/1577 mislabels its model as CST-LS02F100-D66; the list page and 116 mm focal length confirm it is CST-LS02F116-D66, which is what we ship.
+- Verified locally: tab shows 65, CST cards render with correct attributes, product page + detail sheet load clean, Lighthouse 100/100/100 on products.html and the new product page.
