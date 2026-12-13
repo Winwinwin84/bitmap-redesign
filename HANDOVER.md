@@ -820,3 +820,7 @@ Open items: replace Basler showcase photos before launch; add sitemap.xml/robots
 - The shop tab strip already had a TAB_GROUPS mechanism (active category shows only its mega-menu group), but the 9 Optical System tabs were never added, so they fell through to the show-everything fallback — lens tabs appeared beside them. Added the Optical System group to TAB_GROUPS in shop.js.
 - Also fixed stale groups: Optics group was missing macro-lens/fixed-mag-wd-lens/line-scan-lens (and had a bogus "lens" id), Lighting was missing pcie-light-controller, Accessories was missing optical-accessories. Software group moved before Optics to mirror the mega menu.
 - Verified locally: Standard BF shows only the 9 OS tabs, FA Lens shows the 6 lens tabs, Light Source shows 3, Lighthouse 100/100/100.
+
+## 2026-12-13 - Rebalanced mega-menu columns (Optical System made col3 too long)
+
+- Adding the 9-link Optical System group had stacked col3 to 19 links (Optics + Optical System + Computing) vs 7-8 elsewhere. Moved the 1D/2D Code Reader group to col1 and the Optics group to col2 on all 8 pages: col1 Camera/Smart Camera/Comp Imaging/Code Reader (9), col2 3D Camera/Software/Optics (12), col3 Optical System/Computing (13), col4 Lighting/Accessories/Logistics (7). Section order preserved; menu height 908px -> 676px with even columns. Lighthouse 100/100/100.
