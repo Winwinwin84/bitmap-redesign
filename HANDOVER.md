@@ -569,3 +569,8 @@ Open items: replace Basler showcase photos before launch; add sitemap.xml/robots
 ## 2026-12-13 - Basler showcase images removed (pre-launch item closed)
 
 - All 106 Basler photos deleted from assets/img/showcase/basler/ (they were Basler AG copyrighted material; Bitmap is not a Basler partner). The homepage hero (assets/data/hero.js) now cycles 12 Hikrobot application images only - the 3 existing ones plus 9 from the harvested Hikrobot pool (PCB/component appearance inspection, deep-learning OK/NG defect detection, vision-guided robotics, LCD AOI + display glass + display code-reading, component code ID, DWS + parcel scanning + logistics tracking). Captions written from the actual image content. The Hikrobot single-piece-separation photo (trade-show booth) was left out of the rotation. manifest.json basler section removed. The HANDOVER copyright warning above is now resolved.
+
+
+## 2026-12-13 - Colour theme applied consistently across pages
+
+- Swept every page for hardcoded colours outside the v4 token palette and tokenised the off-theme leftovers: components.css (.btn--white:hover mint -> --c-mist-50 + ink shadow, .card__visual gradient -> white/mist tokens, footer #5f5f64 x3 -> --c-mist-500, lightbox caption -> --on-dark, new .sw-list vermilion square markers matching .pdp-docs); contact.html map placeholder (slate greys -> mist tokens, pin SVG fill/stroke -> --c-ink-900 / --c-scan-600 via style attrs); services.html 6 inline SVGs (stroke #64748b -> --c-mist-500, 9 accent children #e55437 -> --c-scan-600 via style attrs). Intentional non-token colours kept: WhatsApp #25d366, status colours, theme-derived gradient shades. Verified: computed styles correct, Lighthouse a11y/BP/SEO 100/100/100 on contact + services + product pages.
