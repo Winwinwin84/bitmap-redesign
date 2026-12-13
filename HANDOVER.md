@@ -828,3 +828,7 @@ Open items: replace Basler showcase photos before launch; add sitemap.xml/robots
 ## 2026-12-13 - Replaced contact page map placeholder with live Google Maps embed
 
 - The stylised "embed Google Maps here" placeholder on contact.html is now a real Google Maps embed (keyless output=embed iframe, no API key/billing) with a Kuala Lumpur HQ / Penang Office toggle that swaps the iframe src + title and aria-pressed state. Queries: Emporis Persiaran Surian Kota Damansara / Setia Triangle Persiaran Kelicap Bayan Lepas. Iframe is lazy-loaded with descriptive title (Lighthouse stays 100/100/100). Verified locally: map tiles render, toggle switches offices, no console errors.
+
+## 2026-12-14 - Swapped site favicon to bitmap_logo.ico
+
+- Downloaded the new logo icon from bitmapvision.theworkpc.com:8624/bitmap_logo.ico (256x256 ICO, 101KB) and saved it in-site as assets/img/bitmap_logo.ico plus a root favicon.ico copy (handles default browser requests). Replaced the old favicon.svg/logo.png icon link on all 11 HTML pages with type=image/x-icon pointing at the new file. Verified locally: link present, ICO decodes, root favicon 200, Lighthouse 100/100/100.
