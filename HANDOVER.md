@@ -715,3 +715,7 @@ Open items: replace Basler showcase photos before launch; add sitemap.xml/robots
 ## 2026-12-13 - Contact form enquiry types: Vision Lab + Solution
 
 - Renamed the "Light Labs" enquiry type to "Vision Lab" (value light-labs -> vision-lab) and added a new "Solution" option directly under Engineering Services in the contact form dropdown (contact.html, only occurrence site-wide; the form body uses the raw select value so no JS change needed). Verified locally: options now Choose one / Engineering Services / Solution / Components / Vision Lab / Others, no console errors.
+
+## 2026-12-13 - Renamed the Applications section to Solutions
+
+- Per user request the top-nav item "Applications" is now "Solutions". Renamed every displayed label: main nav + footer links on all 9 pages (incl. 404.html), the knowledge-page card link, and on the page itself the title/og:title, hero kicker and breadcrumb. The URL stays applications.html (no file rename, so no broken links or redirects needed; sitemap unchanged). Verified locally: nav/footer/kicker/breadcrumb all read Solutions, zero stray "Applications" labels, Lighthouse 100/100/100 on applications.html and index.html.
