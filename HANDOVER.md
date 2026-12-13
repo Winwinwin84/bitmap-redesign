@@ -810,3 +810,7 @@ Open items: replace Basler showcase photos before launch; add sitemap.xml/robots
 - Replaced all 9 mvotem-os hero/card images with the clean product cutouts from en.mvotem.com/list_119 card grid (transparent PNG, downscaled to max 1200px wide). Kept as PNG (transparency would flatten to black in JPEG). The 6 products that referenced .jpg now reference .png (catalog.js image fields + 6 detail-sheet hero refs updated); old .jpg files deleted locally and remotely.
 - Note: this also replaced the 1122 close-up crop from earlier — the new card cutout shows the same system on transparent background, consistent with the other 8.
 - Verified locally: all 9 cards + product pages render new images, Lighthouse 100/100/100.
+
+## 2026-12-13 - Reordered Optical System tabs next to the optics group
+
+- The 9 Mvotem Optical System tabs had landed after Static DWS System (logistics end) in the shop category strip. Reordered catalog.tabs so they now sit right after the optics lens tabs (…Telecentric Lens, Objective Lens System, Standard BF Imaging System … DF Imaging System, Light Source…), matching the mega-menu Optics > Optical System adjacency. Verified tab order locally, Lighthouse 100/100/100.
