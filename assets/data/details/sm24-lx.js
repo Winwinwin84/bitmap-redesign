@@ -1,0 +1,1 @@
+window.BITMAP_DETAILS=window.BITMAP_DETAILS||{};window.BITMAP_DETAILS["sm24-lx"]={"specs":[{"group":"General","name":"Cable Type","value":"Standard Extension Cable"},{"group":"General","name":"Length Options","value":"1 / 3 / 5 m"},{"group":"General","name":"Notes","value":"X denotes length; 1, 3 or 5 m"}]};

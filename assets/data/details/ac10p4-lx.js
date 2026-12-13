@@ -1,0 +1,1 @@
+window.BITMAP_DETAILS=window.BITMAP_DETAILS||{};window.BITMAP_DETAILS["ac10p4-lx"]={"specs":[{"group":"General","name":"Cable Type","value":"10 W Point Light Extension Cable"},{"group":"General","name":"Length Options","value":"1 / 3 / 5 m"},{"group":"General","name":"Notes","value":"X denotes length; 1, 3 or 5 m"}]};

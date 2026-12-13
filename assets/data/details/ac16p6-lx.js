@@ -1,0 +1,1 @@
+window.BITMAP_DETAILS=window.BITMAP_DETAILS||{};window.BITMAP_DETAILS["ac16p6-lx"]={"specs":[{"group":"General","name":"Cable Type","value":"Line Light Source Extension Cable"},{"group":"General","name":"Length Options","value":"1 / 3 / 5 / 10 m"},{"group":"General","name":"Notes","value":"For light sources driven by the CST-CPL48320C-2T controller; X denotes length"}]};

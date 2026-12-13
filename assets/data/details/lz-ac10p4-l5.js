@@ -1,0 +1,1 @@
+window.BITMAP_DETAILS=window.BITMAP_DETAILS||{};window.BITMAP_DETAILS["lz-ac10p4-l5"]={"specs":[{"group":"General","name":"Cable Type","value":"High-Flex Extension Cable"},{"group":"General","name":"Length Options","value":"5 m"}]};

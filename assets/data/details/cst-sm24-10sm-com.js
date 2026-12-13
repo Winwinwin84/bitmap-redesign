@@ -1,0 +1,1 @@
+window.BITMAP_DETAILS=window.BITMAP_DETAILS||{};window.BITMAP_DETAILS["cst-sm24-10sm-com"]={"specs":[{"group":"General","name":"Cable Type","value":"Light Source Extension Cable"}]};

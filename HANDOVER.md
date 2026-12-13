@@ -755,3 +755,8 @@ Open items: replace Basler showcase photos before launch; add sitemap.xml/robots
 ## 2026-12-13 - Added Optical Accessories category before Cables
 
 - New empty "Optical Accessories" tab (id optical-accessories) inserted just before the cables tab in the catalogue (30 -> 31 tabs), in the ACCESSORIES mega menu section on all 8 pages (Optical Accessories > Cables > Photoelectric Sensor), and in SERIES_TABS, ready for a future product harvest. Empty by design like Objective Lens System. Verified locally: menu order correct, no console errors, Lighthouse 100/100/100 on products.html and index.html.
+
+## 2026-12-13 - Harvested 14 CST light source extension cables into the Cables tab
+
+- Scraped cstmv.com show/1746 (光源延长线): 14 cable models in a new "Light Source Cables" series (display name "Light Source Extension Cables") — SM24-LX, LZ-SM24-LX, AC10P3-LX, LZ-AC10P3-LX, AC10P4-LX, AC16P6-LX, AC24P6-LX, AC16P9-LX, AC24P5-LX, LZ-AC10P4-L5 and four CST-*-COM variants. Length options (1/3/5 or 1/3/5/10 m) and controller-compat notes captured per model; the four -COM models publish no length data so none was invented. Cable photo saved as assets/img/cst/cst-cables.png via the browser download pipeline.
+- Cables tab 219 -> 233, site total 4,016 -> 4,030. Verified locally: series chips Data 166 / Power+IO 38 / Power Adapter 15 / Light Source Extension 14, product pages load, Lighthouse 100/100/100.
