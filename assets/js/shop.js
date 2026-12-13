@@ -582,26 +582,29 @@
   }
 
   /* List view: compact spec table, columns = the attributes this tab's products carry.
-     On sub-strip tabs with a sub-category selected, follow the same per-sub
-     attribute order the cards use, so grid and list always show the same set. */
-  function tableHTML(list) {
+     Columns are derived from the full filtered list (not just the current page) so
+     the column set never shifts between pages. On sub-strip tabs with a sub-category
+     selected, follow the same per-sub attribute order the cards use, so grid and
+     list always show the same set. */
+  function tableHTML(list, scope) {
+    scope = scope || list;
     var keys;
     var subOrder = SUB_TABS[state.tab] && state.sub ? SUB_CARD_ATTRS[state.sub] : null;
     if (subOrder) {
       keys = subOrder.filter(function (k) {
-        return list.some(function (p) { return p.attributes && p.attributes[k]; });
+        return scope.some(function (p) { return p.attributes && p.attributes[k]; });
       });
     }
     if (!keys || keys.length < 2) {
       keys = (db.cardAttributes || []).filter(function (k) {
-        return list.some(function (p) { return p.attributes && p.attributes[k]; });
+        return scope.some(function (p) { return p.attributes && p.attributes[k]; });
       });
     }
     /* drop the Product Type column when it repeats the tab name (redundant) */
     var useful = keys.filter(function (k) {
       if (k !== "Product Type") return true;
       var seen = {};
-      list.forEach(function (p) { seen[(p.attributes || {})[k] || ""] = 1; });
+      scope.forEach(function (p) { seen[(p.attributes || {})[k] || ""] = 1; });
       return Object.keys(seen).length > 1;
     });
     if (useful.length) keys = useful;
@@ -628,7 +631,7 @@
     var pageList = list.slice(from, from + PAGE_SIZE);
     countEl.textContent = list.length + (list.length === 1 ? " product" : " products") +
       (pages > 1 ? " · page " + state.page + " of " + pages : "");
-    gridEl.innerHTML = state.view === "list" ? tableHTML(pageList) : pageList.map(cardHTML).join("");
+    gridEl.innerHTML = state.view === "list" ? tableHTML(pageList, list) : pageList.map(cardHTML).join("");
     emptyEl.hidden = list.length > 0;
     renderPager(pages);
   }
