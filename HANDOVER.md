@@ -738,3 +738,10 @@ Open items: replace Basler showcase photos before launch; add sitemap.xml/robots
 - New series codes CST-LS (10), CST-LS-H (7), CST-LS-HR (14) added to seriesNames; tab grew 34 -> 65 products, site total 3,725 -> 3,756. Detail sheets written for all 31.
 - Series banner image assets/img/cst/cst-ls-series.png pulled through the browser download pipeline (cstmv blocks direct fetches with 412). Note: the CST detail page for show/1577 mislabels its model as CST-LS02F100-D66; the list page and 116 mm focal length confirm it is CST-LS02F116-D66, which is what we ship.
 - Verified locally: tab shows 65, CST cards render with correct attributes, product page + detail sheet load clean, Lighthouse 100/100/100 on products.html and the new product page.
+
+## 2026-12-13 - Added Macro Lens category with 5 CST macro lenses
+
+- New "Macro Lens" tab (id macro-lens) inserted right after FA Lens in the catalogue tabs and in the OPTICS mega menu on all 8 pages; "macro-lens" added to SERIES_TABS in shop.js.
+- Harvested all 5 models from cstmv.com list/239 (微距镜头): series CST-M "High Resolution Macro" — CST-M7538, M5028, M3528, M2528 (full spec tables: focal length, F#, 1.1" format, magnification range, WD range, TV distortion, filter thread, C Mount) plus CST-M1628-20M, whose page has no spec table, so it ships with name-derived optics (16 mm F2.8) and the drawing's mechanical data (17.526 mm back focal, 48.56 mm length, M35.5×P0.5 filter, C Mount from the 1"-32UNF thread).
+- Banner reuses the CST banner as assets/img/cst/cst-macro-series.png. Tab 5 products, site total 3,756 -> 3,761.
+- Verified locally: mega menu shows Macro Lens under FA Lens, tab strip + 5 cards render, both product pages load with detail sheets, Lighthouse 100/100/100.
