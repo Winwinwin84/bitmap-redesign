@@ -779,3 +779,7 @@ Open items: replace Basler showcase photos before launch; add sitemap.xml/robots
 ## 2026-12-13 - Changed services page H1 to "Six ways we serve our customers"
 
 - Replaced the services.html H1 "Six ways we put vision to work" with "Six ways we serve our customers" (user's wording, plural fixed). No other page carried the old phrase. Verified locally: H1 renders, no console errors, Lighthouse 100/100/100.
+
+## 2026-12-13 - Updated services overview lead line
+
+- Lead changed to "Every service is delivered by our talented team, from consultations to a fully commissioned system." (user wording). Verified locally, Lighthouse 100/100/100.
