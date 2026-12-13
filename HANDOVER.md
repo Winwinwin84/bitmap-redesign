@@ -727,3 +727,7 @@ Open items: replace Basler showcase photos before launch; add sitemap.xml/robots
 ## 2026-12-13 - Renamed the Consultation service to Vision Lab
 
 - Per user request the Service 05 card "Consultation" on services.html is now "Vision Lab", along with its detail-section heading and the footer links on every page (and the applications-page card link "Vision Lab service"). The anchor stays #consultation so existing links keep working; prose like "Book a consultation" and the meta descriptions were left as-is. Verified locally: card, section and footer all read Vision Lab, no console errors.
+
+## 2026-12-13 - Removed the empty Lens category tab
+
+- The "Lens" tab (0 products since the seed placeholders were removed) is gone: tab object deleted from catalog.tabs (29 -> 28) and the mega-menu "Lens" link removed from all 8 pages. No stranded products. Verified locally: optics tab strip now FA Lens | Line Scan Lens | Telecentric Lens | Objective Lens System, zero #lens links, no console errors.
