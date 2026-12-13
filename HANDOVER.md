@@ -751,3 +751,7 @@ Open items: replace Basler showcase photos before launch; add sitemap.xml/robots
 - New "Fixed Mag & WD Lens" tab (id fixed-mag-wd-lens) inserted after Macro Lens in the catalogue tabs, mega menu (all 8 pages) and SERIES_TABS.
 - Harvested both MH series from canrilloptics.com non-telecentric-lens: XF-MH "MH Series for 2/3\" Sensor" (141 models, 0.1X-1X, WD 18-1405 mm) and XF-MH11 "MH Series for 1.1\" Sensor" (114 models, 0.1X-1X, WD 42-823 mm). Full spec tables per model: magnification, WD, object/image FOV, DOF, aperture, resolution um, MTF30, distortion, weight, C Mount. Detail sheets written for all 255; series images canrill-mh23-series.png / canrill-mh11-series.png pulled via the browser download pipeline (ecdn CDN needs the site referer).
 - Site total 3,761 -> 4,016 products. Verified locally: tab shows 255, series chips 141/114, menu order FA Lens > Macro Lens > Fixed Mag & WD Lens > Line Scan Lens, product pages load, Lighthouse 100/100/100.
+
+## 2026-12-13 - Added Optical Accessories category before Cables
+
+- New empty "Optical Accessories" tab (id optical-accessories) inserted just before the cables tab in the catalogue (30 -> 31 tabs), in the ACCESSORIES mega menu section on all 8 pages (Optical Accessories > Cables > Photoelectric Sensor), and in SERIES_TABS, ready for a future product harvest. Empty by design like Objective Lens System. Verified locally: menu order correct, no console errors, Lighthouse 100/100/100 on products.html and index.html.
