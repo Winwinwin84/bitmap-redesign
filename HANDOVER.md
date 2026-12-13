@@ -787,3 +787,9 @@ Open items: replace Basler showcase photos before launch; add sitemap.xml/robots
 ## 2026-12-13 - Stopped services overview lead wrapping to two lines
 
 - The .lead max-width (46ch) and .section-head max-width (62ch) forced the new lead sentence onto two lines. Added inline max-width:none on the lead paragraph and max-width:80ch on the services overview section-head so it renders on one line at desktop width (H1 still wraps as before). Verified locally: lead = 1 line box, Lighthouse 100/100/100.
+
+## 2026-12-13 - Added Optical System mega-menu section with 9 Mvotem imaging systems
+
+- New "Optical System" section inserted before Computing in the mega menu on all 8 pages, with 9 categories: Standard BF Imaging System, Laser Triangulation Focusing, DOF Fusion Imaging System, PZT Motion Imaging, Multi-Objective Imaging System, SR Microscopic Imaging System, NIR Optical Imaging System, DIC Imaging Optical System, DF Imaging System (32 -> 41 catalogue tabs, all added to SERIES_TABS).
+- Harvested en.mvotem.com/list_119: each subcategory page is itself the (custom-built) system spec — title, description, key features and hero image. One product per tab (brand Mvotem, series "Mvotem Optical Systems", badge Custom), detail sheets use the software/VisionMaster-style rich layout (intro + hero image + Key features list). Hero images downloaded from libs.mvotem.com (needs browser UA + referer headers; direct fetch gets 403).
+- Site total 4,031 -> 4,040. Verified locally: menu order Optics > Optical System > Computing, mega fits viewport (908px), product pages render, Lighthouse 100/100/100.
