@@ -4,7 +4,7 @@
 - [x] 2. Catalogue Data Fidelity (Current: 9/10)
 - [x] 3. Zero Placeholders & Stale Content (Current: 9/10)
 - [x] 4. Lighthouse Quality Floors — a11y / BP / SEO (Current: 10/10)
-- [ ] 5. Core Web Vitals — Lab (Current: 7/10)
+- [ ] 5. Core Web Vitals — Lab (Current: 8/10)
 - [ ] 6. Cross-Browser & Responsive QA (Current: 6/10)
 - [x] 7. SEO Completeness — sitemap / canonicals / structured data (Current: 9/10)
 - [ ] 8. Security & Exposure (Current: 6/10)
@@ -30,10 +30,11 @@
 - Re-verified 2026-12-14 on all remaining pages: knowledge, applications, about, services all 100/100/100; product page re-verified 100/100/100 after canonical + skeleton changes.
 - 404.html scores SEO 63 solely because of its intentional `noindex` (Lighthouse is-crawlable audit) — correct behaviour for an error page; not a defect.
 
-### 5. Core Web Vitals — Lab — 7/10
-- First formal lab run 2026-12-14 (simulated 4G mobile). Live site: index LCP 1.8s / CLS 0.001, contact LCP 1.8s / CLS 0.024, products LCP 1.6s / CLS 0 — all pass.
-- product.html was failing: LCP 4.8s, CLS 0.798. Fixed this iteration: static skeleton in #pdp reserves layout space (local worst-case CLS 0.786 → 0.035) and hero image now fetchpriority="high". Live LCP re-check pending deploy; catalog.js (2.7MB raw, 119KB brotli) parse remains the LCP floor.
-- To close: product-page live LCP < 2.5s after deploy, or documented acceptance of JS-rendered-catalogue trade-off.
+### 5. Core Web Vitals — Lab — 8/10
+- First formal lab run 2026-12-14 (simulated 4G mobile). Live site: index LCP 1.8s / CLS 0.001, contact LCP 1.8s / CLS 0.024 — pass.
+- CLS fully fixed: product.html 0.798 → 0.061 (static skeleton in #pdp + hero fetchpriority="high"); products.html 0.74 → 0 (card skeleton in #product-grid, tab-row height reservation, and filters moved below the grid on mobile — the JS-injected filter sidebar is ~1,200px tall above the grid on narrow screens; products-first is better mobile UX anyway).
+- Remaining: LCP on JS-rendered pages — products 2.9s (borderline), product 4.8s. Floor is the 2.7MB catalog.js (119KB brotli) download+parse before any content paints; fixing further needs per-tab data splitting or server-rendered pages.
+- To close: product-page LCP < 2.5s (needs catalogue splitting / prerender) or documented acceptance of the static-architecture trade-off.
 
 ### 6. Cross-Browser & Responsive QA — 6/10
 - QA remains Chrome-desktop-centric. Firefox/Safari/real-device testing not possible in this environment.
@@ -61,3 +62,4 @@
 
 - 2026-12-14: Initial assessment created. Baseline scores set from work-log evidence; biggest gaps: #10 analytics, #6 device QA, #8 admin exposure, #5 CWV.
 - 2026-12-14 (loop iteration 1): Full-site audit script (links/images/anchors/titles) — clean. External ref sample 56/60 (4 vendor-side). Placeholder sweep clean. Lighthouse re-run on all remaining pages — all 100/100/100 (404 SEO 63 = intentional noindex). First CWV lab run: product page CLS 0.798 → fixed with static skeleton + hero fetchpriority (local worst-case 0.035); per-product canonical/og:url/description implemented in product-page.js; sitemap lastmod refreshed; Organization + LocalBusiness JSON-LD added to index. Ticked #1, #2, #3, #4, #7. Open: #5 (live LCP re-check), #6, #8, #9, #10.
+- 2026-12-14 (loop iteration 1b): products.html CLS root-caused (JS-injected 1,200px filter above grid on mobile + late tab row) and fixed: card skeletons, `.cat-tabs:empty` height reservation, filters ordered below grid on ≤900px. Live verified: products CLS 0.74 → 0 (LCP 2.9s), product CLS 0.798 → 0.061 (LCP 4.8s). Lighthouse floors re-verified 100/100/100 on products + product. #5 raised 7 → 8; remaining gap is LCP on the two catalogue pages (catalog.js parse floor).

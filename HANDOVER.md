@@ -839,3 +839,9 @@ Open items: replace Basler showcase photos before launch; add sitemap.xml/robots
 - First CWV lab run: index/products/contact pass live; product.html failed (LCP 4.8s, CLS 0.798). Fixes: static skeleton in product.html #pdp reserving layout (worst-case CLS 0.786 → 0.035), hero image fetchpriority="high" + lazy for extra slides.
 - SEO: product-page.js now sets per-product canonical + og:url (product.html?id=…) and a per-product meta description (155-char cap); "not found" canonicals to products.html. sitemap.xml lastmod refreshed to 2026-12-14. Organization + LocalBusiness JSON-LD added to index.html (real addresses/numbers).
 - kpi-progress.md: ticked #1 #2 #3 #4 #7; #5 raised to 7 pending live LCP re-check; #6 #8 #9 #10 unchanged. Lighthouse 100/100/100 re-verified on index, products, product after changes.
+
+## 2026-12-14 - KPI loop iteration 1b: products-page CLS root-caused and fixed
+
+- products.html lab CLS was 0.74 (mobile simulated 4G): the JS-injected filter sidebar is ~1,200px tall and sat ABOVE the grid on narrow screens, and the empty category-tab row added ~119px late — everything below shifted when shop.js rendered after the 2.7MB catalog parsed.
+- Fixes: 8 skeleton cards in #product-grid (replaced on render), `.cat-tabs:empty { min-height: 64px }` reservation, and on ≤900px the filters now render BELOW the grid (order swap in CSS — products-first mobile UX). Product page also got its #pdp skeleton + hero fetchpriority in 1a.
+- Live verified: products CLS 0.74 → 0 (LCP 2.9s), product CLS 0.798 → 0.061 (LCP 4.8s). Lighthouse 100/100/100 on both. kpi-progress.md #5 raised to 8/10; remaining gap is LCP on catalogue pages (catalog.js download+parse floor — needs per-tab data splitting or prerender to close).

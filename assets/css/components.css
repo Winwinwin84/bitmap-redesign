@@ -1310,7 +1310,14 @@ section[id] { scroll-margin-top: calc(var(--nav-h) + var(--s-4)); }
 }
 @media (max-width: 900px) {
   .shop__layout { grid-template-columns: 1fr; }
+  /* Filters render below the grid on mobile: the JS-injected sidebar is
+     ~1,200px tall, and above the grid its late injection caused a huge CLS;
+     products-first is better mobile UX anyway. */
+  .shop__layout .filters { order: 2; }
+  .shop__layout .shop__main { order: 1; }
 }
+/* Reserve the JS-rendered tab row height while empty (CLS). */
+.cat-tabs:empty { min-height: 64px; }
 /* tabs with no applicable filters (e.g. single-vendor software) drop the
    sidebar entirely so the grid uses the full width */
 .shop__layout--no-filters { grid-template-columns: minmax(0, 1fr); }
@@ -1433,6 +1440,12 @@ section[id] { scroll-margin-top: calc(var(--nav-h) + var(--s-4)); }
   grid-template-columns: repeat(auto-fill, minmax(255px, 1fr));
   gap: var(--s-5);
 }
+/* Skeleton cards shown in the static HTML until shop.js renders; keeps the
+   page height stable so late grid injection doesn't shift the layout (CLS). */
+.pcard-sk { border: var(--border-light); border-radius: var(--r-lg); background: var(--c-white); overflow: hidden; }
+.pcard-sk__img { aspect-ratio: 16 / 9.5; background: var(--c-mist-100); }
+.pcard-sk__line { height: 14px; margin: 14px 16px 0; border-radius: 7px; background: var(--c-mist-100); }
+.pcard-sk__line--short { width: 55%; margin-bottom: 16px; }
 /* List layout: compact spec table (rendered by shop.js) */
 .shop__grid--list { grid-template-columns: 1fr; }
 .plist-wrap { overflow-x: auto; border: var(--border-light); border-radius: var(--r-lg); background: var(--c-white); }
