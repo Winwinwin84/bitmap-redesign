@@ -745,3 +745,9 @@ Open items: replace Basler showcase photos before launch; add sitemap.xml/robots
 - Harvested all 5 models from cstmv.com list/239 (微距镜头): series CST-M "High Resolution Macro" — CST-M7538, M5028, M3528, M2528 (full spec tables: focal length, F#, 1.1" format, magnification range, WD range, TV distortion, filter thread, C Mount) plus CST-M1628-20M, whose page has no spec table, so it ships with name-derived optics (16 mm F2.8) and the drawing's mechanical data (17.526 mm back focal, 48.56 mm length, M35.5×P0.5 filter, C Mount from the 1"-32UNF thread).
 - Banner reuses the CST banner as assets/img/cst/cst-macro-series.png. Tab 5 products, site total 3,756 -> 3,761.
 - Verified locally: mega menu shows Macro Lens under FA Lens, tab strip + 5 cards render, both product pages load with detail sheets, Lighthouse 100/100/100.
+
+## 2026-12-13 - Added Fixed Mag & WD Lens category with 255 Canrill MH series lenses
+
+- New "Fixed Mag & WD Lens" tab (id fixed-mag-wd-lens) inserted after Macro Lens in the catalogue tabs, mega menu (all 8 pages) and SERIES_TABS.
+- Harvested both MH series from canrilloptics.com non-telecentric-lens: XF-MH "MH Series for 2/3\" Sensor" (141 models, 0.1X-1X, WD 18-1405 mm) and XF-MH11 "MH Series for 1.1\" Sensor" (114 models, 0.1X-1X, WD 42-823 mm). Full spec tables per model: magnification, WD, object/image FOV, DOF, aperture, resolution um, MTF30, distortion, weight, C Mount. Detail sheets written for all 255; series images canrill-mh23-series.png / canrill-mh11-series.png pulled via the browser download pipeline (ecdn CDN needs the site referer).
+- Site total 3,761 -> 4,016 products. Verified locally: tab shows 255, series chips 141/114, menu order FA Lens > Macro Lens > Fixed Mag & WD Lens > Line Scan Lens, product pages load, Lighthouse 100/100/100.
