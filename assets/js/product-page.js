@@ -12,6 +12,21 @@
     });
   }
 
+  /* Point canonical (and og:url) at the exact product URL so each of the
+     4,040 detail pages is self-canonical instead of all pointing at the
+     generic product.html. */
+  function setCanonical(url) {
+    var link = document.querySelector('link[rel="canonical"]');
+    if (!link) {
+      link = document.createElement("link");
+      link.rel = "canonical";
+      document.head.appendChild(link);
+    }
+    link.href = url;
+    var og = document.querySelector('meta[property="og:url"]');
+    if (og) og.setAttribute("content", url);
+  }
+
   var p = db.products.find(function (x) { return x.id === id; });
 
   /* sub-category dimension attributes (shown on cards and appended to
@@ -33,11 +48,19 @@
       "<p class=\"lead\">This product isn't in the catalogue — it may have been renamed or removed. Browse the full range instead.</p>" +
       '<p style="margin-top:var(--s-6)"><a class="btn btn--primary" href="products.html">Browse all products</a></p></div>';
     document.title = "Product not found | Bitmap Engineering";
+    setCanonical("https://bitmap.com.my/products.html");
     return;
   }
 
   var tab = db.tabs.find(function (t) { return t.id === p.tab; }) || { label: "Products", id: "" };
   document.title = p.name + " — " + p.brand + " | Bitmap Engineering";
+  setCanonical("https://bitmap.com.my/product.html?id=" + encodeURIComponent(p.id));
+  var desc = document.querySelector('meta[name="description"]');
+  if (desc) {
+    var d = (p.description || (p.name + " by " + p.brand));
+    if (d.length > 155) d = d.slice(0, 152).replace(/\s+\S*$/, "") + "…";
+    desc.setAttribute("content", d + " " + tab.label + " by Bitmap Engineering, Malaysia.");
+  }
 
   var price = p.price
     ? '<p class="pdp__price">' + esc(p.price) + "</p>"
@@ -235,7 +258,8 @@
       return '<button type="button" class="pdp-gallery__slide' + (i === 0 ? " is-active" : "") + '" data-idx="' + i + '"' +
         ' aria-label="Open image viewer — image ' + (i + 1) + " of " + imgs.length + ": " + esc(p.name) + '"' +
         (i === 0 ? "" : ' aria-hidden="true" tabindex="-1"') + ">" +
-        '<img class="pdp__img" src="' + esc(src) + '" alt="' + esc(p.name) + (imgs.length > 1 ? " — image " + (i + 1) : "") + '">' +
+        '<img class="pdp__img" src="' + esc(src) + '" alt="' + esc(p.name) + (imgs.length > 1 ? " — image " + (i + 1) : "") + '"' +
+        (i === 0 ? ' fetchpriority="high" decoding="async"' : ' loading="lazy" decoding="async"') + ">" +
         "</button>";
     }).join("");
     var dots = imgs.length > 1

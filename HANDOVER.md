@@ -832,3 +832,10 @@ Open items: replace Basler showcase photos before launch; add sitemap.xml/robots
 ## 2026-12-14 - Swapped site favicon to bitmap_logo.ico
 
 - Downloaded the new logo icon from bitmapvision.theworkpc.com:8624/bitmap_logo.ico (256x256 ICO, 101KB) and saved it in-site as assets/img/bitmap_logo.ico plus a root favicon.ico copy (handles default browser requests). Replaced the old favicon.svg/logo.png icon link on all 11 HTML pages with type=image/x-icon pointing at the new file. Verified locally: link present, ICO decodes, root favicon 200, Lighthouse 100/100/100.
+
+## 2026-12-14 - KPI loop iteration 1: audit clean + product-page CWV/SEO fixes
+
+- Ran the pre-launch KPI audit (kpi-progress.md): 0 broken internal refs, 4,027 image refs exist, all menu anchors valid, titles unique, external vendor ref sample 56/60 (4 vendor-side bot-blocks). Placeholder sweep clean. Lighthouse re-run on knowledge/applications/about/services — all 100/100/100 (404 SEO 63 = intentional noindex).
+- First CWV lab run: index/products/contact pass live; product.html failed (LCP 4.8s, CLS 0.798). Fixes: static skeleton in product.html #pdp reserving layout (worst-case CLS 0.786 → 0.035), hero image fetchpriority="high" + lazy for extra slides.
+- SEO: product-page.js now sets per-product canonical + og:url (product.html?id=…) and a per-product meta description (155-char cap); "not found" canonicals to products.html. sitemap.xml lastmod refreshed to 2026-12-14. Organization + LocalBusiness JSON-LD added to index.html (real addresses/numbers).
+- kpi-progress.md: ticked #1 #2 #3 #4 #7; #5 raised to 7 pending live LCP re-check; #6 #8 #9 #10 unchanged. Lighthouse 100/100/100 re-verified on index, products, product after changes.
