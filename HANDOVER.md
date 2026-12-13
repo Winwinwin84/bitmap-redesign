@@ -765,3 +765,9 @@ Open items: replace Basler showcase photos before launch; add sitemap.xml/robots
 
 - Copied user-provided CST_Cables.pdf (476 KB) into the site as assets/docs/CST_Cables.pdf (new docs directory).
 - Patched the 14 CST Light Source Cables detail sheets (sm24-lx, lz-sm24-lx, ac10p3-lx, lz-ac10p3-lx, ac10p4-lx, ac16p6-lx, ac24p6-lx, ac16p9-lx, ac24p5-lx, lz-ac10p4-l5, cst-ac24p5-5ac-com, cst-ac24p5-3ac-com, cst-ac24p5-sm-com, cst-sm24-10sm-com) with a docs array so every page shows "CST Light Source Cables datasheet (PDF)" under Downloads & Documentation, replacing the mailto request fallback. Verified locally: link renders on both ends of the range, PDF serves 200, no console errors, Lighthouse 100/100/100.
+
+## 2026-12-13 - Added PCIE Light Controller category with CST-PCIE2448A-2T
+
+- New "PCIE Light Controller" tab (id pcie-light-controller) inserted just after light-controller in the catalogue (31 -> 32 tabs), in the LIGHTING mega menu section on all 8 pages (Light Source > Light Controller > PCIE Light Controller) and in SERIES_TABS.
+- Harvested cstmv.com show/1747 (PCIE光源控制卡): single model CST-PCIE2448A-2T in new series CST-PCIE ("PCIe Light Source Control Cards"). Full spec sheet from the vendor table: 2 constant-voltage channels, DC 24 V out, DC 12 V 5 A input (4-pin Molex), PCIe X1, 0-255 PWM/serial dimming, 48 W, SMP-03V-BC outputs, <10 us trigger delay, operating/storage environment, natural cooling. Product photo cst-pcie-ctrl.png pulled via the browser download pipeline.
+- Site total 4,030 -> 4,031. Verified locally: menu order, tab shows 1 product, product page renders all 15 specs, Lighthouse 100/100/100.
