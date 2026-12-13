@@ -26,69 +26,35 @@
 <link rel="stylesheet" href="assets/css/base.css">
 <link rel="stylesheet" href="assets/css/components.css">
 <style>
-  /* Map placeholder — stylised schematic map, clearly a placeholder */
-  .map-ph {
-    position: relative;
-    aspect-ratio: 16 / 10;
-    border-radius: var(--r-lg);
-    border: 1px solid var(--c-mist-200);
-    overflow: hidden;
-    background:
-      linear-gradient(rgba(110, 110, 115, 0.16) 1px, transparent 1px),
-      linear-gradient(90deg, rgba(110, 110, 115, 0.16) 1px, transparent 1px),
-      linear-gradient(160deg, var(--c-mist-50), var(--c-mist-100));
-    background-size: 28px 28px, 28px 28px, cover;
+  /* Office map — Google Maps embed with KL / Penang toggle */
+  .map-embed__toggle {
+    display: flex;
+    gap: 8px;
+    margin-bottom: var(--s-4);
   }
-  .map-ph::before {
-    content: "";
-    position: absolute;
-    left: 12%; top: 62%;
-    width: 76%; height: 8px;
-    background: rgba(180, 180, 180, 0.6);
-    border-radius: 4px;
-    transform: rotate(-14deg);
-  }
-  .map-ph::after {
-    content: "";
-    position: absolute;
-    left: 20%; top: 22%;
-    width: 60%; height: 5px;
-    background: rgba(180, 180, 180, 0.45);
-    border-radius: 3px;
-    transform: rotate(7deg);
-  }
-  .map-ph__pin {
-    position: absolute;
-    left: 50%; top: 46%;
-    transform: translate(-50%, -100%);
-    z-index: 2;
-    text-align: center;
-  }
-  .map-ph__pin svg { width: 34px; height: 44px; margin-inline: auto; filter: drop-shadow(0 6px 10px rgba(29, 29, 31, 0.35)); }
-  .map-ph__pin span {
-    display: inline-block;
-    margin-top: 6px;
+  .map-embed__btn {
     font-family: var(--f-mono);
     font-size: var(--t-xs);
     letter-spacing: 0.08em;
-    background: var(--c-ink-900);
-    color: #fff;
-    padding: 4px 10px;
-    border-radius: var(--r-sm);
-    white-space: nowrap;
-  }
-  .map-ph__note {
-    position: absolute;
-    right: 12px; bottom: 12px;
-    font-family: var(--f-mono);
-    font-size: 10px;
-    letter-spacing: 0.1em;
     text-transform: uppercase;
-    color: var(--c-mist-500);
-    background: rgba(255,255,255,.8);
-    padding: 4px 8px;
+    padding: 8px 16px;
     border-radius: var(--r-sm);
-    border: 1px dashed var(--c-mist-300);
+    border: 1px solid var(--c-mist-300);
+    background: var(--c-mist-50);
+    color: var(--c-ink-900);
+    cursor: pointer;
+  }
+  .map-embed__btn[aria-pressed="true"] {
+    background: var(--c-ink-900);
+    border-color: var(--c-ink-900);
+    color: #fff;
+  }
+  .map-embed__frame {
+    aspect-ratio: 16 / 10;
+    width: 100%;
+    border: 1px solid var(--c-mist-200);
+    border-radius: var(--r-lg);
+    display: block;
   }
 </style>
 </head>
@@ -363,18 +329,43 @@
     </div>
 
     <div style="margin-top:var(--s-7)" data-reveal>
-      <div class="map-ph" role="img" aria-label="Map placeholder showing the Kuala Lumpur headquarters location">
-        <div class="map-ph__pin">
-          <svg viewBox="0 0 34 44" fill="none">
-            <path d="M17 43s14-13.5 14-25A14 14 0 0 0 3 18C3 29.5 17 43 17 43z" style="fill:var(--c-ink-900)"/>
-            <circle cx="17" cy="17" r="6" fill="none" style="stroke:var(--c-scan-600)" stroke-width="2.5"/>
-            <circle cx="17" cy="17" r="1.8" style="fill:var(--c-scan-600)"/>
-          </svg>
-          <span>Bitmap HQ · Kota Damansara</span>
+      <div class="map-embed">
+        <div class="map-embed__toggle" role="group" aria-label="Choose office location to show on the map">
+          <button type="button" class="map-embed__btn" data-map="kl" aria-pressed="true">Kuala Lumpur HQ</button>
+          <button type="button" class="map-embed__btn" data-map="pg" aria-pressed="false">Penang Office</button>
         </div>
-        <span class="map-ph__note">Map placeholder — embed Google Maps here</span>
+        <iframe
+          id="office-map"
+          class="map-embed__frame"
+          src="https://www.google.com/maps?q=Emporis%2C%20Persiaran%20Surian%2C%20Kota%20Damansara%2C%20Petaling%20Jaya%2C%20Selangor&output=embed"
+          title="Map showing the location of Bitmap Engineering's Kuala Lumpur headquarters in Kota Damansara"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          allowfullscreen></iframe>
       </div>
     </div>
+    <script>
+      (function () {
+        var SRC = {
+          kl: "https://www.google.com/maps?q=Emporis%2C%20Persiaran%20Surian%2C%20Kota%20Damansara%2C%20Petaling%20Jaya%2C%20Selangor&output=embed",
+          pg: "https://www.google.com/maps?q=Setia%20Triangle%2C%20Persiaran%20Kelicap%2C%20Bayan%20Lepas%2C%20Penang&output=embed"
+        };
+        var TITLE = {
+          kl: "Map showing the location of Bitmap Engineering's Kuala Lumpur headquarters in Kota Damansara",
+          pg: "Map showing the location of Bitmap Engineering's Penang office at Setia Triangle, Bayan Lepas"
+        };
+        var frame = document.getElementById("office-map");
+        var btns = document.querySelectorAll(".map-embed__btn");
+        btns.forEach(function (b) {
+          b.addEventListener("click", function () {
+            btns.forEach(function (o) { o.setAttribute("aria-pressed", String(o === b)); });
+            var k = b.getAttribute("data-map");
+            frame.src = SRC[k];
+            frame.title = TITLE[k];
+          });
+        });
+      })();
+    </script>
   </div>
 </section>
 
