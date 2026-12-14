@@ -860,3 +860,9 @@ Open items: replace Basler showcase photos before launch; add sitemap.xml/robots
 - Bug 1 — tapping the category heading/lead text on products.html navigated to random pages. Root cause: the mobile CSS renders the mega menu inline in the nav drawer with `visibility: visible`, which overrode the closed drawer's `visibility: hidden` — leaving all ~41 category links invisible-but-clickable (opacity:0 doesn't block hit-testing) floating over the page content. Fixed with `pointer-events: none` on the closed mobile `.nav-links` and `pointer-events: auto` on `body.nav-open .nav-links`. Verified via elementFromPoint: heading taps now hit h1/lead, drawer links still clickable when open.
 - Bug 2 — product image gallery had no way to go left/right on touch (only dots + auto-rotate). Added prev/next arrow buttons (40px, aria-labelled, only when >1 image) and horizontal touch-swipe on the gallery stage (40px threshold, horizontal-dominant, suppresses the trailing click so swiping doesn't pop the lightbox). Verified: arrows and swipe change slides, lightbox click-to-open still works, no console errors.
 - Lighthouse 100/100/100 re-verified on products + product pages. Live-verified after FTP.
+
+## 2026-12-14 - Cache-busted all HTML pages (?v=2) so phones pick up the ghost-link fix
+
+- User still saw NIR/SWIR tab opening Binocular Structured Light page: live repro at 390px confirmed the pointer-events fix works with fresh CSS (tap at the old ghost coordinates now hits the tab button and activates NIR/SWIR), but pages referenced components.css with no version query, so phones kept the old cached CSS.
+- Added `?v=2` to every `components.css` link (all 11 HTML pages) and the `product-page.js` script tag. Uploaded all 11 pages via FTP.
+- Live-verified: products.html serves `components.css?v=2`; simulated tap on NIR/SWIR tab at (303,287) activates NIR/SWIR (38 products), heading updates, no console errors.
