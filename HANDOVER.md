@@ -845,3 +845,12 @@ Open items: replace Basler showcase photos before launch; add sitemap.xml/robots
 - products.html lab CLS was 0.74 (mobile simulated 4G): the JS-injected filter sidebar is ~1,200px tall and sat ABOVE the grid on narrow screens, and the empty category-tab row added ~119px late — everything below shifted when shop.js rendered after the 2.7MB catalog parsed.
 - Fixes: 8 skeleton cards in #product-grid (replaced on render), `.cat-tabs:empty { min-height: 64px }` reservation, and on ≤900px the filters now render BELOW the grid (order swap in CSS — products-first mobile UX). Product page also got its #pdp skeleton + hero fetchpriority in 1a.
 - Live verified: products CLS 0.74 → 0 (LCP 2.9s), product CLS 0.798 → 0.061 (LCP 4.8s). Lighthouse 100/100/100 on both. kpi-progress.md #5 raised to 8/10; remaining gap is LCP on catalogue pages (catalog.js download+parse floor — needs per-tab data splitting or prerender to close).
+
+## 2026-12-14 - KPI loop iteration 2: phone-width (390px) mobile optimization pass
+
+- Audited every page at 390px via hidden-iframe probes (overflow sweep + component measurements).
+- Critical fix: the mobile nav drawer (with the inline mega menu) was a 1,798px-tall fixed panel with no scrolling — everything below the fold was unreachable on a phone. Now max-height: calc(100svh - nav) with overflow-y auto + overscroll containment.
+- Hero on phones: h1 was 40px over 4 lines pushing the hero to 909px; now clamped to ~30px (hero fits one 844px screen), lead left-aligned instead of justified (rivers at narrow measure), tighter action/meta spacing.
+- about.html had horizontal overflow (scrollWidth 423): the "A decade of vision work" h2 used .fit-line (white-space: nowrap) whose cqi sizing didn't fit 37 chars on one line — class removed, heading wraps naturally.
+- Shop toolbar: sort select + search raised to 44px min tap height with 16px font (prevents iOS zoom-on-focus); search spans the row on ≤640px.
+- Verified: 390px overflow sweep clean on all pages, drawer scrolls to bottom, hero 844px, sort 44px; Lighthouse 100/100/100 on index/about/products. Live-verified after FTP. kpi-progress.md #6 raised 6 → 7 (Firefox/Safari/real-device pass still open).

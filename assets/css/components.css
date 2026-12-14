@@ -297,6 +297,11 @@ body.nav-open .nav-toggle .icon-close { display: block; }
     opacity: 0;
     visibility: hidden;
     transition: opacity var(--dur-mid) var(--ease-out), transform var(--dur-mid) var(--ease-out), visibility 0s linear var(--dur-mid);
+    /* the drawer (with inline mega menu) is taller than a phone screen —
+       it must scroll internally or the bottom links are unreachable */
+    max-height: calc(100svh - var(--nav-h));
+    overflow-y: auto;
+    overscroll-behavior: contain;
   }
   body.nav-open .nav-links {
     opacity: 1;
@@ -514,6 +519,12 @@ body.nav-open .nav-toggle .icon-close { display: block; }
 }
 @media (max-width: 640px) {
   .hero__visual { display: none; }
+  /* phone-scale hero: the 40px display size costs 4+ lines on a narrow column */
+  .hero .display-xl { font-size: clamp(1.9rem, 7.5vw, 2.4rem); }
+  /* justified text develops rivers at this measure — left-align */
+  .hero__lead { text-align: left; }
+  .hero__actions { margin-top: clamp(1.25rem, 3vh, 2rem); }
+  .hero__meta { margin-top: clamp(1.25rem, 3vh, 2rem); }
 }
 
 /* Hero visual: application slideshow — dark frame on a light page */
@@ -1425,6 +1436,12 @@ section[id] { scroll-margin-top: calc(var(--nav-h) + var(--s-4)); }
 .shop__toolbar input[type="search"] { width: 190px; }
 .shop__toolbar input[type="search"]::placeholder { color: var(--c-mist-500); }
 .shop__tools { display: flex; align-items: center; gap: var(--s-5); flex-wrap: wrap; }
+@media (max-width: 640px) {
+  /* comfortable thumb targets + search field spans the row on phones */
+  .shop__toolbar select,
+  .shop__toolbar input[type="search"] { min-height: 44px; font-size: 16px; /* prevents iOS zoom-on-focus */ }
+  .shop__toolbar input[type="search"] { width: 100%; flex: 1 1 100%; }
+}
 
 /* Applications page — typical-inspection lists inside cards */
 .apps-list {
