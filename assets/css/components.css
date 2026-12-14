@@ -224,14 +224,15 @@
   position: relative;
   font-size: var(--t-sm);
   font-weight: 500;
-  color: var(--c-mist-700);
+  color: var(--c-mist-900);
   text-decoration: none;
   padding: 0.4em 0;
   white-space: nowrap;
   transition: color var(--dur-fast) var(--ease-out);
 }
-.nav-links a:hover { color: var(--c-mist-900); }
-.nav-links a.is-active { color: var(--c-mist-900); }
+.nav-links a:hover { color: var(--c-scan-700); }
+/* active section: brand red text + underline for clear visual isolation */
+.nav-links a.is-active { color: var(--c-scan-700); }
 .nav-links a.is-active::after {
   content: "";
   position: absolute;

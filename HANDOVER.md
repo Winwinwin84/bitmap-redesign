@@ -866,3 +866,9 @@ Open items: replace Basler showcase photos before launch; add sitemap.xml/robots
 - User still saw NIR/SWIR tab opening Binocular Structured Light page: live repro at 390px confirmed the pointer-events fix works with fresh CSS (tap at the old ghost coordinates now hits the tab button and activates NIR/SWIR), but pages referenced components.css with no version query, so phones kept the old cached CSS.
 - Added `?v=2` to every `components.css` link (all 11 HTML pages) and the `product-page.js` script tag. Uploaded all 11 pages via FTP.
 - Live-verified: products.html serves `components.css?v=2`; simulated tap on NIR/SWIR tab at (303,287) activates NIR/SWIR (38 products), heading updates, no console errors.
+
+## 2026-12-14 - Nav bar recolored for better visual isolation (user request)
+
+- User asked for alternate colors on the desktop nav items (all were the same gray). Applied: idle links now dark ink (--c-mist-900, stronger contrast), hover + active section now brand red (--c-scan-700, AA-safe on white) with the existing red underline on active. Clear isolation of the current section at a glance.
+- Debug note: computed color appeared unchanged in the hidden QA tab because CSS transitions freeze at t=0 when the document timeline is suspended (hidden tab) — verified correct by cancelling animations. Don't trust getComputedStyle on transitioned properties in hidden tabs.
+- Lighthouse 100/100/100 on products.html (contrast passes). Cache refs bumped ?v=2 → ?v=3 on all 11 pages; components.css + all HTML uploaded; live-verified (active = rgb(193,58,27), idle = rgb(29,29,31), no console errors).
