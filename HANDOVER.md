@@ -884,3 +884,9 @@ Open items: replace Basler showcase photos before launch; add sitemap.xml/robots
 - User: list-view column headers ("PRODUCT MODEL", "INTERFACE", "MAX FRAME RATE"…) wrapped mid-word ("PROD UCT TYPE") because table-layout:fixed + width:100% squeezed 5-6 columns into 390px and overflow-wrap:anywhere broke words apart.
 - Fix: .plist gets min-width:760px — the existing .plist-wrap (overflow-x:auto) now scrolls sideways on phones instead of crushing columns; added touch-scroll hints (-webkit-overflow-scrolling, overscroll-behavior-x). Headers stay single-line (only "MAX FRAME RATE" wraps at the space), model numbers fit one line, no page-level horizontal overflow. Desktop unchanged.
 - Verified at 390px local + live: table 760px, wrapper scrolls, pageOverflow=false, headers intact. Lighthouse 100/100/100. Cache refs bumped ?v=4 → ?v=5; components.css + all 11 pages uploaded; live-verified, no console errors.
+
+## 2026-12-14 - 301 redirects for legacy WordPress URLs (SEO)
+
+- Web search showed Google still indexes old WordPress URLs (/about-us/, /contact-us/, /services/*, /blog/, /products/, /equipments/) which were 404ing on the new static site — losing all backlink equity and link juice from years of ranking.
+- Added 301 rules to .htaccess (kept existing ErrorDocument + wp-content/wp-includes rules): about-us→about.html, contact-us→contact.html, services/*→services.html, equipments/*→products.html, products/→products.html, product/*→products.html, blog/*→knowledge.html. .htaccess now also tracked in git.
+- Verified live: all old URLs return 301 with correct Location (e.g. /about-us/ → /about.html), new pages 200.
