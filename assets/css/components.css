@@ -1448,7 +1448,13 @@ section[id] { scroll-margin-top: calc(var(--nav-h) + var(--s-4)); }
   /* comfortable thumb targets + search field spans the row on phones */
   .shop__toolbar select,
   .shop__toolbar input[type="search"] { min-height: 44px; font-size: 16px; /* prevents iOS zoom-on-focus */ }
-  .shop__toolbar input[type="search"] { width: 100%; flex: 1 1 100%; }
+  /* stack the toolbar: count row, full-width search, then sort + view toggle */
+  .shop__toolbar { flex-direction: column; align-items: stretch; gap: var(--s-3); }
+  .shop__toolbar #result-count { margin: 0; }
+  .shop__tools { display: grid; grid-template-columns: 1fr auto; gap: var(--s-3) var(--s-4); align-items: end; }
+  .shop__tools label:first-of-type { grid-column: 1 / -1; }
+  .shop__toolbar input[type="search"] { width: 100%; display: block; }
+  .shop__tools .viewtoggle { margin-left: 0; }
 }
 
 /* Applications page — typical-inspection lists inside cards */

@@ -872,3 +872,9 @@ Open items: replace Basler showcase photos before launch; add sitemap.xml/robots
 - User asked for alternate colors on the desktop nav items (all were the same gray). Applied: idle links now dark ink (--c-mist-900, stronger contrast), hover + active section now brand red (--c-scan-700, AA-safe on white) with the existing red underline on active. Clear isolation of the current section at a glance.
 - Debug note: computed color appeared unchanged in the hidden QA tab because CSS transitions freeze at t=0 when the document timeline is suspended (hidden tab) — verified correct by cancelling animations. Don't trust getComputedStyle on transitioned properties in hidden tabs.
 - Lighthouse 100/100/100 on products.html (contrast passes). Cache refs bumped ?v=2 → ?v=3 on all 11 pages; components.css + all HTML uploaded; live-verified (active = rgb(193,58,27), idle = rgb(29,29,31), no console errors).
+
+## 2026-12-14 - Fixed shop toolbar layout on phones (user screenshot)
+
+- User reported "38 products / Search / Sort" controls scattered on products.html mobile view: the flex row (count | tools) broke awkwardly when the search field went full-width — count floated left-center, search centered, sort + view toggle dropped below misaligned.
+- Fix (≤640px): toolbar stacks as a column — count row, full-width search, then sort select (left) + grid/list toggle (right) on one row via a 2-col grid on .shop__tools.
+- Verified at 390px local + live: count y412, search full-width y472 (44px tall), sort y528 left, toggle y536 right, no horizontal overflow. Lighthouse 100/100/100 on products.html. Cache refs bumped ?v=3 → ?v=4; components.css + all 11 pages uploaded; live-verified, no console errors.
