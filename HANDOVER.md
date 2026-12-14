@@ -854,3 +854,9 @@ Open items: replace Basler showcase photos before launch; add sitemap.xml/robots
 - about.html had horizontal overflow (scrollWidth 423): the "A decade of vision work" h2 used .fit-line (white-space: nowrap) whose cqi sizing didn't fit 37 chars on one line — class removed, heading wraps naturally.
 - Shop toolbar: sort select + search raised to 44px min tap height with 16px font (prevents iOS zoom-on-focus); search spans the row on ≤640px.
 - Verified: 390px overflow sweep clean on all pages, drawer scrolls to bottom, hero 844px, sort 44px; Lighthouse 100/100/100 on index/about/products. Live-verified after FTP. kpi-progress.md #6 raised 6 → 7 (Firefox/Safari/real-device pass still open).
+
+## 2026-12-14 - Fixed two mobile bugs reported by user: ghost mega links + gallery left/right
+
+- Bug 1 — tapping the category heading/lead text on products.html navigated to random pages. Root cause: the mobile CSS renders the mega menu inline in the nav drawer with `visibility: visible`, which overrode the closed drawer's `visibility: hidden` — leaving all ~41 category links invisible-but-clickable (opacity:0 doesn't block hit-testing) floating over the page content. Fixed with `pointer-events: none` on the closed mobile `.nav-links` and `pointer-events: auto` on `body.nav-open .nav-links`. Verified via elementFromPoint: heading taps now hit h1/lead, drawer links still clickable when open.
+- Bug 2 — product image gallery had no way to go left/right on touch (only dots + auto-rotate). Added prev/next arrow buttons (40px, aria-labelled, only when >1 image) and horizontal touch-swipe on the gallery stage (40px threshold, horizontal-dominant, suppresses the trailing click so swiping doesn't pop the lightbox). Verified: arrows and swipe change slides, lightbox click-to-open still works, no console errors.
+- Lighthouse 100/100/100 re-verified on products + product pages. Live-verified after FTP.

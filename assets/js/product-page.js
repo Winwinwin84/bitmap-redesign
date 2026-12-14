@@ -268,9 +268,13 @@
             ' aria-label="Show image ' + (i + 1) + " of " + imgs.length + '"' + (i === 0 ? ' aria-current="true"' : "") + "></button>";
         }).join("") + "</div>"
       : "";
+    var arrows = imgs.length > 1
+      ? '<button type="button" class="pdp-gallery__nav pdp-gallery__nav--prev" data-nav="-1" aria-label="Previous image"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M10 2.5 5 8l5 5.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>' +
+        '<button type="button" class="pdp-gallery__nav pdp-gallery__nav--next" data-nav="1" aria-label="Next image"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 2.5 11 8l-5 5.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>'
+      : "";
     visualHTML = '<div class="pdp__visual pdp-gallery">' +
       (p.badge ? '<span class="pcard__badge">' + esc(p.badge) + "</span>" : "") +
-      '<div class="pdp-gallery__stage">' + slides + "</div>" + dots + "</div>";
+      '<div class="pdp-gallery__stage">' + slides + "</div>" + arrows + dots + "</div>";
   }
 
   root.innerHTML =
@@ -338,9 +342,32 @@
   function gStop() { if (gTimer) { clearInterval(gTimer); gTimer = null; } }
 
   if (stage) {
+    var swiped = false;
     stage.addEventListener("click", function (e) {
+      if (swiped) { swiped = false; return; }
       var s = e.target.closest(".pdp-gallery__slide");
       if (s) openLightbox(+s.dataset.idx);
+    });
+    /* touch swipe left/right to change slides (phones) */
+    var tX = 0, tY = 0;
+    stage.addEventListener("touchstart", function (e) {
+      if (e.touches.length === 1) { tX = e.touches[0].clientX; tY = e.touches[0].clientY; }
+    }, { passive: true });
+    stage.addEventListener("touchend", function (e) {
+      if (slideEls.length < 2) return;
+      var t = e.changedTouches[0];
+      var dx = t.clientX - tX, dy = t.clientY - tY;
+      if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy) * 1.5) {
+        swiped = true;
+        gStop(); gShow(gIdx + (dx < 0 ? 1 : -1)); gStart();
+        setTimeout(function () { swiped = false; }, 400);
+      }
+    }, { passive: true });
+    /* prev/next arrow buttons */
+    [].slice.call(gallery.querySelectorAll(".pdp-gallery__nav")).forEach(function (b) {
+      b.addEventListener("click", function () {
+        gStop(); gShow(gIdx + (+b.dataset.nav)); gStart();
+      });
     });
     stage.addEventListener("keydown", function (e) {
       if (slideEls.length < 2) return;

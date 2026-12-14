@@ -302,6 +302,13 @@ body.nav-open .nav-toggle .icon-close { display: block; }
     max-height: calc(100svh - var(--nav-h));
     overflow-y: auto;
     overscroll-behavior: contain;
+    /* the inline mega sets visibility:visible, which would otherwise leak
+       through the closed drawer's visibility:hidden and leave ~40 invisible
+       links clickable over the page — hard-block hit-testing until open */
+    pointer-events: none;
+  }
+  body.nav-open .nav-links {
+    pointer-events: auto;
   }
   body.nav-open .nav-links {
     opacity: 1;
@@ -1723,6 +1730,26 @@ section[id] { scroll-margin-top: calc(var(--nav-h) + var(--s-4)); }
 }
 .pdp-gallery__slide.is-active { opacity: 1; }
 .pdp-gallery__slide:focus-visible { outline: 2px solid var(--c-scan-600); outline-offset: -3px; }
+.pdp-gallery__nav {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 3;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1px solid var(--c-mist-300);
+  background: rgba(255, 255, 255, 0.92);
+  color: var(--c-ink-900);
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  box-shadow: 0 2px 10px rgba(29, 29, 31, 0.12);
+}
+.pdp-gallery__nav:hover { background: #fff; }
+.pdp-gallery__nav svg { width: 16px; height: 16px; }
+.pdp-gallery__nav--prev { left: 10px; }
+.pdp-gallery__nav--next { right: 10px; }
 .pdp-gallery__dots {
   position: absolute;
   left: 50%;
