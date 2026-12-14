@@ -878,3 +878,9 @@ Open items: replace Basler showcase photos before launch; add sitemap.xml/robots
 - User reported "38 products / Search / Sort" controls scattered on products.html mobile view: the flex row (count | tools) broke awkwardly when the search field went full-width — count floated left-center, search centered, sort + view toggle dropped below misaligned.
 - Fix (≤640px): toolbar stacks as a column — count row, full-width search, then sort select (left) + grid/list toggle (right) on one row via a 2-col grid on .shop__tools.
 - Verified at 390px local + live: count y412, search full-width y472 (44px tall), sort y528 left, toggle y536 right, no horizontal overflow. Lighthouse 100/100/100 on products.html. Cache refs bumped ?v=3 → ?v=4; components.css + all 11 pages uploaded; live-verified, no console errors.
+
+## 2026-12-14 - List-view table no longer crushes headers on phones (user screenshot)
+
+- User: list-view column headers ("PRODUCT MODEL", "INTERFACE", "MAX FRAME RATE"…) wrapped mid-word ("PROD UCT TYPE") because table-layout:fixed + width:100% squeezed 5-6 columns into 390px and overflow-wrap:anywhere broke words apart.
+- Fix: .plist gets min-width:760px — the existing .plist-wrap (overflow-x:auto) now scrolls sideways on phones instead of crushing columns; added touch-scroll hints (-webkit-overflow-scrolling, overscroll-behavior-x). Headers stay single-line (only "MAX FRAME RATE" wraps at the space), model numbers fit one line, no page-level horizontal overflow. Desktop unchanged.
+- Verified at 390px local + live: table 760px, wrapper scrolls, pageOverflow=false, headers intact. Lighthouse 100/100/100. Cache refs bumped ?v=4 → ?v=5; components.css + all 11 pages uploaded; live-verified, no console errors.

@@ -1479,8 +1479,10 @@ section[id] { scroll-margin-top: calc(var(--nav-h) + var(--s-4)); }
 .pcard-sk__line--short { width: 55%; margin-bottom: 16px; }
 /* List layout: compact spec table (rendered by shop.js) */
 .shop__grid--list { grid-template-columns: 1fr; }
-.plist-wrap { overflow-x: auto; border: var(--border-light); border-radius: var(--r-lg); background: var(--c-white); }
-.plist { width: 100%; border-collapse: collapse; font-size: var(--t-sm); table-layout: fixed; }
+.plist-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; overscroll-behavior-x: contain; border: var(--border-light); border-radius: var(--r-lg); background: var(--c-white); }
+/* min-width keeps every column comfortable on phones (the wrapper scrolls
+   sideways) instead of crushing headers into "PROD UCT TYPE" fragments */
+.plist { width: 100%; min-width: 760px; border-collapse: collapse; font-size: var(--t-sm); table-layout: fixed; }
 /* fixed layout + first-column width keeps column positions identical across
    pages and series within a tab, instead of drifting with cell content */
 .plist th:first-child, .plist td:first-child { text-align: left; width: 26%; }
