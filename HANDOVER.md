@@ -934,3 +934,8 @@ Open items: replace Basler showcase photos before launch; add sitemap.xml/robots
 
 - 160ms fade was borderline invisible, especially with the same-page content jump competing for attention. Dismiss transition now uses --dur-mid (320ms) for opacity+transform with visibility flipping after 320ms.
 - Verified live: fade delay computes to 0.32s after clicking a mega category, lock applied, no console errors. Lighthouse 100/100/100. components.css ?v=9 → ?v=10; components.css + main.js + all 11 pages uploaded.
+
+## 2026-12-15 - Mega fade slowed to 1000ms at user request
+
+- User still wanted it slower after 320ms; dismiss fade now 1000ms (opacity+transform, ease-out; visibility flips after 1s).
+- Verified live: fade delay computes to 1s after clicking a mega category, lock applied, no console errors. Lighthouse 100/100/100. components.css ?v=10 → ?v=11; components.css + main.js + all 11 pages uploaded.

@@ -374,11 +374,11 @@ body.nav-open .nav-toggle .icon-close { display: block; }
     visibility: hidden;
     transform: translateY(-10px);
     pointer-events: none;
-    /* fade-out slow enough to actually perceive (320ms) */
+    /* fade-out slowed at user request (1000ms) */
     transition:
-      opacity var(--dur-mid) var(--ease-out),
-      transform var(--dur-mid) var(--ease-out),
-      visibility 0s linear var(--dur-mid);
+      opacity 1000ms var(--ease-out),
+      transform 1000ms var(--ease-out),
+      visibility 0s linear 1000ms;
   }
 }
 
