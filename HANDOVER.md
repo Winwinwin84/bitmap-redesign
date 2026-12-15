@@ -951,3 +951,9 @@ Open items: replace Basler showcase photos before launch; add sitemap.xml/robots
 
 - "Send enquiry" and "Send via WhatsApp" stacked awkwardly on phones (content-sized, inline margin). Wrapped both in div.form-actions (removed the inline margin-left) with display:flex + gap; buttons flex:1 1 0 so they split the row width dynamically at any viewport; ≤640px gets 0.82rem type + tighter padding so both labels fit their half (162px each at 390px). flex-wrap kept as a safety net on absurdly narrow screens.
 - Verified locally + live at 390px: same row, 162/162 widths, text fits, no page overflow. Lighthouse contact.html 100/100/100. components.css ?v=12 → ?v=13; components.css + all 11 pages uploaded.
+
+## 2026-12-15 - Footer link columns removed from all pages (user request)
+
+- The big footer (brand blurb + Products / Engineering Services / Company link columns) had previously been trimmed from index.html only; the same block still existed on every other page. User confirmed removal site-wide.
+- Stripped the <div class="footer-grid"> block from the footers of about, applications, contact, knowledge, product, products, services (legal line kept, matching index). 404.html's footer (brand + contact variant, no legal line) removed entirely; its in-content "Popular categories" quick-links kept. Bonus: drops the public "Catalogue admin" footer link (KPI #8 exposure).
+- Verified locally + live on all 8 pages: no footer-grid anywhere, footer-legal intact, no console errors. Lighthouse 100/100/100. All 11 pages uploaded (HTML-only change, no asset cache bump needed).
