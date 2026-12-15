@@ -18,6 +18,14 @@
    Buttons
    -------------------------------------------------------------------------- */
 
+/* enquiry + WhatsApp buttons share one row, sizing to the available width */
+.form-actions { display: flex; flex-wrap: wrap; gap: var(--s-3); }
+.form-actions .btn { flex: 1 1 0; }
+@media (max-width: 640px) {
+  /* tighter type + padding so both labels fit their half of the row on phones */
+  .form-actions .btn { font-size: 0.82rem; padding-inline: 0.9em; }
+}
+
 .btn {
   display: inline-flex;
   align-items: center;

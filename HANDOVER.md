@@ -946,3 +946,8 @@ Open items: replace Basler showcase photos before launch; add sitemap.xml/robots
 - Tapping the magnifier toggles body.search-open: the search label joins the toolbar flex via display:contents and wraps to a full-width row below (335px input, 44px tall, focused); button turns brand red while open. Desktop unchanged (search-toggle display:none, search stays in the toolbar).
 - Gotchas: flex-wrap line-fitting uses flex-basis, so count needed flex:1 1 0 to share the row; search label inside shrink-wrapped .shop__tools measured 0 width until display:contents promoted it to the toolbar.
 - Verified locally + live at 390px: collapsed toolbar 44px, opened search 335px wide, typing MV-CS013 filters to 6 products, no console errors. Lighthouse 100/100/100. components.css ?v=11 → ?v=12, shop.js ?v=8 → ?v=9; components.css + main.js + shop.js + all 11 pages uploaded.
+
+## 2026-12-15 - Contact form buttons: one dynamic row (user screenshot)
+
+- "Send enquiry" and "Send via WhatsApp" stacked awkwardly on phones (content-sized, inline margin). Wrapped both in div.form-actions (removed the inline margin-left) with display:flex + gap; buttons flex:1 1 0 so they split the row width dynamically at any viewport; ≤640px gets 0.82rem type + tighter padding so both labels fit their half (162px each at 390px). flex-wrap kept as a safety net on absurdly narrow screens.
+- Verified locally + live at 390px: same row, 162/162 widths, text fits, no page overflow. Lighthouse contact.html 100/100/100. components.css ?v=12 → ?v=13; components.css + all 11 pages uploaded.
