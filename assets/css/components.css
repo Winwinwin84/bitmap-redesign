@@ -1312,7 +1312,10 @@ section[id] { scroll-margin-top: calc(var(--nav-h) + var(--s-4)); }
   font-family: var(--f-mono);
   font-size: var(--t-xs);
   margin-left: 0.45em;
+  color: var(--c-blue-700); /* qty in the same blue as the category-tab counts */
 }
+/* keep the qty readable white on the filled active chip */
+.sub-chip.is-active em { color: var(--c-white); }
 
 #tab-blurb {
   padding-block: var(--s-4);

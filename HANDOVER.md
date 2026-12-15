@@ -907,3 +907,8 @@ Open items: replace Basler showcase photos before launch; add sitemap.xml/robots
 
 - Filter checkbox counts (e.g. "white (42)") were dim gray; user asked for the same blue as the category-tab counts. `.fcheck em` now uses --c-blue-700 (rgb(28,111,146)) — identical to .cat-tab__n.
 - Contrast passes (Lighthouse a11y 100/100/100). Cache refs bumped components.css ?v=5 → ?v=6 on all 11 pages; components.css + pages uploaded; live-verified filter qty = tab count colour, no console errors.
+
+## 2026-12-15 - Sub-category & series chip qty also in tab-count blue (user follow-up)
+
+- Extended the qty-blue to the sub-category chips (Ring Lights 169, Bar Lights 190…) and series chips (2BS 62…): `.sub-chip em` now uses --c-blue-700; the filled active chip keeps its qty white for contrast (.sub-chip.is-active em).
+- Lighthouse 100/100/100. Cache refs bumped components.css ?v=6 → ?v=7; components.css + all 11 pages uploaded; live-verified idle chips rgb(28,111,146), active chip white, no console errors.
