@@ -912,3 +912,8 @@ Open items: replace Basler showcase photos before launch; add sitemap.xml/robots
 
 - Extended the qty-blue to the sub-category chips (Ring Lights 169, Bar Lights 190…) and series chips (2BS 62…): `.sub-chip em` now uses --c-blue-700; the filled active chip keeps its qty white for contrast (.sub-chip.is-active em).
 - Lighthouse 100/100/100. Cache refs bumped components.css ?v=6 → ?v=7; components.css + all 11 pages uploaded; live-verified idle chips rgb(28,111,146), active chip white, no console errors.
+
+## 2026-12-15 - Filter sidebar removed on software/system tabs (user request)
+
+- Logistic Code Platform, Microscope Software and Computational Imaging System tabs each showed a lone Brand checkbox (single-brand tabs) wasting the sidebar. Added them to HIDDEN_GROUPS with ["Brand"] — same treatment as Vision Processing Software — so renderFilters produces nothing and the existing shop__layout--no-filters collapse gives the grid the full width.
+- Verified locally + live on all three tabs (and vision-software as control): sidebar collapsed (filters width 0), grid full-width (1/1/4 cards), Lighthouse 100/100/100, no console errors. shop.js cache-bumped ?v=7 → ?v=8; shop.js + products.html uploaded.
