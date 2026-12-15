@@ -929,3 +929,8 @@ Open items: replace Basler showcase photos before launch; add sitemap.xml/robots
 
 - The click-to-close lock previously used transition-delay:0s (hard snap). Replaced with an explicit fade-out on body.mega-dismissed .has-mega .mega: opacity+transform over --dur-fast (160ms, ease-out) with visibility flipping after 160ms — a quick fade + 10px lift-up.
 - Verified live: after clicking a mega category, computed transition = opacity/transform/visibility with 0.16s visibility delay, lock applied, hash navigated, no console errors. Lighthouse 100/100/100. components.css ?v=8 → ?v=9; components.css + main.js + all 11 pages uploaded.
+
+## 2026-12-15 - Mega fade slowed 160ms → 320ms (user couldn't perceive it)
+
+- 160ms fade was borderline invisible, especially with the same-page content jump competing for attention. Dismiss transition now uses --dur-mid (320ms) for opacity+transform with visibility flipping after 320ms.
+- Verified live: fade delay computes to 0.32s after clicking a mega category, lock applied, no console errors. Lighthouse 100/100/100. components.css ?v=9 → ?v=10; components.css + main.js + all 11 pages uploaded.
