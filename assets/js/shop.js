@@ -95,6 +95,13 @@
     return key === "Brand" ? p.brand : (p.attributes || {})[key];
   }
 
+  /* Filter values are grouped and matched case-insensitively: the raw data
+     mixes "blue" and "Blue" for the same colour, which used to render as
+     two separate checkboxes in the filter list. */
+  function normVal(v) {
+    return String(v).trim().toLowerCase();
+  }
+
   /* Numeric MP value of a product's Resolution attribute ("0.4 MP" -> 0.4), NaN if absent.
      Only "*.* MP" values count — line-scan "2048 px" resolutions are not megapixels. */
   function mpVal(p) {
@@ -113,7 +120,7 @@
         var sel = state.filters[key];
         if (!sel || !sel.size) continue;
         var val = attrVal(p, key);
-        if (!val || !sel.has(val)) return false;
+        if (!val || !sel.has(normVal(val))) return false;
       }
       if (state.range.min !== "" || state.range.max !== "") {
         var mv = mpVal(p);
@@ -458,12 +465,21 @@
     var anyActive = false;
 
     (db.filterGroups || []).forEach(function (key) {
-      // values present in this tab's products
-      var counts = {};
+      // values present in this tab's products, merged case-insensitively
+      var counts = {}, variants = {};
       pool.forEach(function (p) {
-        var v = attrVal(p, key);
-        if (v) counts[v] = (counts[v] || 0) + 1;
+        var raw = attrVal(p, key);
+        if (!raw) return;
+        var v = normVal(raw);
+        counts[v] = (counts[v] || 0) + 1;
+        (variants[v] = variants[v] || {})[raw] = (variants[v][raw] || 0) + 1;
       });
+      // display the most common original spelling of each merged value
+      function labelFor(v) {
+        var best = v, bestN = 0;
+        for (var raw in variants[v]) { if (variants[v][raw] > bestN) { best = raw; bestN = variants[v][raw]; } }
+        return best;
+      }
       var values = Object.keys(counts).sort(function (a, b) { return counts[b] - counts[a] || a.localeCompare(b); });
       if (!values.length) return; // group not relevant to this tab
       if (key === "Product Type" && (values.length === 1 || SUB_TABS[state.tab])) {
@@ -501,10 +517,10 @@
         // Filter count: how many would remain if this value were toggled on
         var probe = new Set(sel); probe.add(v);
         var saved = state.filters[key]; state.filters[key] = probe;
-        var n = matches(pool, key).filter(function (p) { return attrVal(p, key) === v; }).length;
+        var n = matches(pool, key).filter(function (p) { return normVal(attrVal(p, key)) === v; }).length;
         state.filters[key] = saved;
         html += '<label class="fcheck"><input type="checkbox" data-g="' + esc(key) + '" data-v="' + esc(v) + '"' + (sel.has(v) ? " checked" : "") + ">" +
-          "<span>" + esc(v) + ' <em>(' + (sel.has(v) ? counts[v] : n) + ")</em></span></label>";
+          "<span>" + esc(labelFor(v)) + ' <em>(' + (sel.has(v) ? counts[v] : n) + ")</em></span></label>";
       });
       if (shown.length > cap && !state.expanded[key]) {
         html += '<button class="fgroup__more" data-more="' + esc(key) + '">Show more (' + (shown.length - cap) + ")</button>";

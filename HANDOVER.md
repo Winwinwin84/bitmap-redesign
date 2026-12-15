@@ -890,3 +890,9 @@ Open items: replace Basler showcase photos before launch; add sitemap.xml/robots
 - Web search showed Google still indexes old WordPress URLs (/about-us/, /contact-us/, /services/*, /blog/, /products/, /equipments/) which were 404ing on the new static site — losing all backlink equity and link juice from years of ranking.
 - Added 301 rules to .htaccess (kept existing ErrorDocument + wp-content/wp-includes rules): about-us→about.html, contact-us→contact.html, services/*→services.html, equipments/*→products.html, products/→products.html, product/*→products.html, blog/*→knowledge.html. .htaccess now also tracked in git.
 - Verified live: all old URLs return 301 with correct Location (e.g. /about-us/ → /about.html), new pages 200.
+
+## 2026-12-15 - Filter values merged case-insensitively (user screenshot: two "blue" colours)
+
+- Light Source Colour filter showed "blue (42)" and "Blue (1)" (and white/White) as separate checkboxes — raw catalog data mixes casings and grouping/matching used exact strings.
+- Fix in shop.js: new normVal() lowercases+trims filter values; renderFilters merges counts per normalized value and displays the most common original spelling (labelFor); matches() and the per-value probe count compare normalized values; checkbox data-v now carries the normalized key.
+- Verified locally + live on #light-source (Ring Lights): Colour now reads white (42) | blue (43) | red (43) | green (41) — no case duplicates; checking blue yields 43 products (both spellings included). Lighthouse 100/100/100. shop.js now cache-versioned (?v=6) in products.html; both files uploaded; live-verified, no console errors.
