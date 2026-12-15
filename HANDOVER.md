@@ -902,3 +902,8 @@ Open items: replace Basler showcase photos before launch; add sitemap.xml/robots
 - Filter checkboxes whose probe count is 0 (e.g. IR (0), UV (0), bluewhite (0) on Light Source) were dead clicks cluttering every filter group. renderFilters now computes the probe count for all shown values up front, drops values with 0 results (keeping any the shopper already checked), and skips a group entirely when nothing is left to offer. "Show more" counts and group search follow automatically.
 - Applies to every tab and filter group on products.html (the only page with filters).
 - Verified locally + live: 0 zero-count options remain (Colour: white 42 | blue 43 | red 43 | green 41), no console errors, Lighthouse 100/100/100. shop.js cache-bumped ?v=6 → ?v=7; shop.js + products.html uploaded; live-verified.
+
+## 2026-12-15 - Filter qty counts highlighted in the tab-count blue (user request)
+
+- Filter checkbox counts (e.g. "white (42)") were dim gray; user asked for the same blue as the category-tab counts. `.fcheck em` now uses --c-blue-700 (rgb(28,111,146)) — identical to .cat-tab__n.
+- Contrast passes (Lighthouse a11y 100/100/100). Cache refs bumped components.css ?v=5 → ?v=6 on all 11 pages; components.css + pages uploaded; live-verified filter qty = tab count colour, no console errors.

@@ -1388,7 +1388,7 @@ section[id] { scroll-margin-top: calc(var(--nav-h) + var(--s-4)); }
   accent-color: var(--c-scan-700);
   flex: none;
 }
-.fcheck em { font-style: normal; color: var(--on-light-dim); }
+.fcheck em { font-style: normal; color: var(--c-blue-700); } /* qty in the same blue as the category-tab counts */
 /* Resolution (MP) numeric range filter */
 .frange { display: flex; align-items: flex-end; gap: 0.5rem; padding-top: 0.25rem; }
 .frange__field { display: flex; flex-direction: column; gap: 0.25rem; flex: 1; }
