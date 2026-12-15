@@ -661,8 +661,8 @@
     if (state.page < 1) state.page = 1;
     var from = (state.page - 1) * PAGE_SIZE;
     var pageList = list.slice(from, from + PAGE_SIZE);
-    countEl.textContent = list.length + (list.length === 1 ? " product" : " products") +
-      (pages > 1 ? " · page " + state.page + " of " + pages : "");
+    countEl.innerHTML = list.length + (list.length === 1 ? " product" : " products") +
+      (pages > 1 ? ' <span class="count-page">· page ' + state.page + " of " + pages + "</span>" : "");
     gridEl.innerHTML = state.view === "list" ? tableHTML(pageList, list) : pageList.map(cardHTML).join("");
     emptyEl.hidden = list.length > 0;
     renderPager(pages);
@@ -723,6 +723,20 @@
     var b = viewBtns[v];
     if (b) b.addEventListener("click", function () { state.view = v; applyView(); renderGrid(); });
   });
+
+  /* Phone toolbar: magnifier button reveals/hides the search field (one-row
+     toolbar on narrow screens; the button is display:none on desktop). */
+  var searchToggle = document.getElementById("search-toggle");
+  if (searchToggle) {
+    searchToggle.addEventListener("click", function () {
+      var open = document.body.classList.toggle("search-open");
+      searchToggle.setAttribute("aria-expanded", open ? "true" : "false");
+      if (open) {
+        var si = document.getElementById("product-search");
+        if (si) si.focus();
+      }
+    });
+  }
 
   function renderAll() { renderTabs(); renderSubStrip(); renderSeriesStrip(); renderFilters(); renderGrid(); }
 

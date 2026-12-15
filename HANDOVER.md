@@ -939,3 +939,10 @@ Open items: replace Basler showcase photos before launch; add sitemap.xml/robots
 
 - User still wanted it slower after 320ms; dismiss fade now 1000ms (opacity+transform, ease-out; visibility flips after 1s).
 - Verified live: fade delay computes to 1s after clicking a mega category, lock applied, no console errors. Lighthouse 100/100/100. components.css ?v=10 → ?v=11; components.css + main.js + all 11 pages uploaded.
+
+## 2026-12-15 - Mobile shop toolbar collapsed to one row with icon-reveal search (user request)
+
+- The count / Search / Sort / view-toggle block took 3 rows on phones. Now ≤640px it is a single 44px row: count (ellipsis, "· page x of y" hidden via new .count-page span), a magnifier button, compact Sort select (word "Sort" hidden, select keeps 16px), and the grid/list toggle.
+- Tapping the magnifier toggles body.search-open: the search label joins the toolbar flex via display:contents and wraps to a full-width row below (335px input, 44px tall, focused); button turns brand red while open. Desktop unchanged (search-toggle display:none, search stays in the toolbar).
+- Gotchas: flex-wrap line-fitting uses flex-basis, so count needed flex:1 1 0 to share the row; search label inside shrink-wrapped .shop__tools measured 0 width until display:contents promoted it to the toolbar.
+- Verified locally + live at 390px: collapsed toolbar 44px, opened search 335px wide, typing MV-CS013 filters to 6 products, no console errors. Lighthouse 100/100/100. components.css ?v=11 → ?v=12, shop.js ?v=8 → ?v=9; components.css + main.js + shop.js + all 11 pages uploaded.

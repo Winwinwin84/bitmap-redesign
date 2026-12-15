@@ -24,7 +24,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Jost:wght@500;600&family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/tokens.css">
 <link rel="stylesheet" href="assets/css/base.css">
-<link rel="stylesheet" href="assets/css/components.css?v=11">
+<link rel="stylesheet" href="assets/css/components.css?v=12">
 </head>
 <body>
 <div class="scroll-progress" aria-hidden="true"></div>
@@ -182,6 +182,9 @@
     <div class="shop__toolbar">
       <p id="result-count" aria-live="polite">&nbsp;</p>
       <div class="shop__tools">
+        <button type="button" class="search-toggle" id="search-toggle" aria-label="Search products" aria-expanded="false" aria-controls="product-search">
+          <svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m10.6 10.6 3 3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+        </button>
         <label>Search
           <input type="search" id="product-search" placeholder="Model, brand…" autocomplete="off">
         </label>
@@ -329,6 +332,6 @@
 <script src="assets/js/catalog-store.js"></script>
 <script src="assets/data/whatsapp.js"></script>
 <script src="assets/js/main.js?v=1"></script>
-<script src="assets/js/shop.js?v=8"></script>
+<script src="assets/js/shop.js?v=9"></script>
 </body>
 </html>

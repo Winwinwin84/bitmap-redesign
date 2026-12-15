@@ -1462,17 +1462,38 @@ section[id] { scroll-margin-top: calc(var(--nav-h) + var(--s-4)); }
 .shop__toolbar input[type="search"] { width: 190px; }
 .shop__toolbar input[type="search"]::placeholder { color: var(--c-mist-500); }
 .shop__tools { display: flex; align-items: center; gap: var(--s-5); flex-wrap: wrap; }
+/* phone-only search button (revealed in the compact toolbar below) */
+.search-toggle { display: none; }
 @media (max-width: 640px) {
   /* comfortable thumb targets + search field spans the row on phones */
   .shop__toolbar select,
   .shop__toolbar input[type="search"] { min-height: 44px; font-size: 16px; /* prevents iOS zoom-on-focus */ }
-  /* stack the toolbar: count row, full-width search, then sort + view toggle */
-  .shop__toolbar { flex-direction: column; align-items: stretch; gap: var(--s-3); }
-  .shop__toolbar #result-count { margin: 0; }
-  .shop__tools { display: grid; grid-template-columns: 1fr auto; gap: var(--s-3) var(--s-4); align-items: end; }
-  .shop__tools label:first-of-type { grid-column: 1 / -1; }
+  /* one compact row: count | search icon | sort | view toggle;
+     the search field only appears (full-width, below) after the icon is tapped */
+  .shop__toolbar { flex-direction: row; flex-wrap: wrap; align-items: center; gap: var(--s-3); }
+  .shop__toolbar #result-count { flex: 1 1 0; min-width: 0; margin: 0; font-size: var(--t-xs); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  #result-count .count-page { display: none; } /* "· page 1 of 2" is noise on phones */
+  .shop__tools { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s-2); flex: 0 0 auto; }
+  .shop__tools label:first-of-type { display: none; }
+  /* opened search joins the toolbar's flex line and takes a full row below */
+  body.search-open .shop__tools { display: contents; }
+  body.search-open .shop__tools label:first-of-type { display: block; flex: 1 1 100%; order: 9; }
   .shop__toolbar input[type="search"] { width: 100%; display: block; }
-  .shop__tools .viewtoggle { margin-left: 0; }
+  .shop__tools label:last-of-type { font-size: 0; } /* hide the word "Sort"; the select keeps its own size */
+  .search-toggle {
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    flex: none;
+    border: 1px solid var(--c-mist-300);
+    border-radius: var(--r-md);
+    background: var(--c-white);
+    color: var(--c-mist-900);
+    cursor: pointer;
+  }
+  .search-toggle svg { width: 18px; height: 18px; }
+  body.search-open .search-toggle { background: var(--c-scan-700); border-color: var(--c-scan-700); color: #fff; }
 }
 
 /* Applications page — typical-inspection lists inside cards */
