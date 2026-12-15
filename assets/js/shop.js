@@ -503,6 +503,21 @@
 
       var q = (state.groupSearch[key] || "").toLowerCase();
       var shown = values.filter(function (v) { return !q || v.toLowerCase().indexOf(q) !== -1; });
+
+      /* Probe count per value: how many products would remain if it were
+         toggled on (respecting the other active filters). Values that would
+         yield nothing are hidden — a dead checkbox only clutters the list —
+         unless the shopper has already checked it. */
+      var probeCounts = {};
+      shown.forEach(function (v) {
+        var probe = new Set(sel); probe.add(v);
+        var saved = state.filters[key]; state.filters[key] = probe;
+        probeCounts[v] = matches(pool, key).filter(function (p) { return normVal(attrVal(p, key)) === v; }).length;
+        state.filters[key] = saved;
+      });
+      shown = shown.filter(function (v) { return sel.has(v) || probeCounts[v] > 0; });
+      if (!shown.length && !sel.size) return; // nothing selectable in this group
+
       var cap = 8;
       var visible = state.expanded[key] ? shown : shown.slice(0, cap);
 
@@ -514,11 +529,7 @@
         html += '<div class="fgroup__search"><input type="search" placeholder="Search ' + esc(attrLabel(key)) + '" data-gsearch="' + esc(key) + '" value="' + esc(state.groupSearch[key] || "") + '"></div>';
       }
       visible.forEach(function (v) {
-        // Filter count: how many would remain if this value were toggled on
-        var probe = new Set(sel); probe.add(v);
-        var saved = state.filters[key]; state.filters[key] = probe;
-        var n = matches(pool, key).filter(function (p) { return normVal(attrVal(p, key)) === v; }).length;
-        state.filters[key] = saved;
+        var n = probeCounts[v];
         html += '<label class="fcheck"><input type="checkbox" data-g="' + esc(key) + '" data-v="' + esc(v) + '"' + (sel.has(v) ? " checked" : "") + ">" +
           "<span>" + esc(labelFor(v)) + ' <em>(' + (sel.has(v) ? counts[v] : n) + ")</em></span></label>";
       });

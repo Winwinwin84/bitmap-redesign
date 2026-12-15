@@ -896,3 +896,9 @@ Open items: replace Basler showcase photos before launch; add sitemap.xml/robots
 - Light Source Colour filter showed "blue (42)" and "Blue (1)" (and white/White) as separate checkboxes — raw catalog data mixes casings and grouping/matching used exact strings.
 - Fix in shop.js: new normVal() lowercases+trims filter values; renderFilters merges counts per normalized value and displays the most common original spelling (labelFor); matches() and the per-value probe count compare normalized values; checkbox data-v now carries the normalized key.
 - Verified locally + live on #light-source (Ring Lights): Colour now reads white (42) | blue (43) | red (43) | green (41) — no case duplicates; checking blue yields 43 products (both spellings included). Lighthouse 100/100/100. shop.js now cache-versioned (?v=6) in products.html; both files uploaded; live-verified, no console errors.
+
+## 2026-12-15 - Hide zero-count filter options (user request)
+
+- Filter checkboxes whose probe count is 0 (e.g. IR (0), UV (0), bluewhite (0) on Light Source) were dead clicks cluttering every filter group. renderFilters now computes the probe count for all shown values up front, drops values with 0 results (keeping any the shopper already checked), and skips a group entirely when nothing is left to offer. "Show more" counts and group search follow automatically.
+- Applies to every tab and filter group on products.html (the only page with filters).
+- Verified locally + live: 0 zero-count options remain (Colour: white 42 | blue 43 | red 43 | green 41), no console errors, Lighthouse 100/100/100. shop.js cache-bumped ?v=6 → ?v=7; shop.js + products.html uploaded; live-verified.
