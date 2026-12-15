@@ -45,6 +45,19 @@
     megaItem.addEventListener("keydown", function (e) {
       if (e.key === "Escape") { setMega(false); megaTrigger.blur(); }
     });
+    /* close the panel after a category link is clicked: on products.html the
+       links are same-page hash jumps, so :hover would otherwise keep the mega
+       open under the cursor. Locked closed until the pointer re-enters. */
+    megaItem.addEventListener("click", function (e) {
+      if (e.target.closest("a")) {
+        document.body.classList.add("mega-dismissed");
+        setMega(false);
+        if (megaTrigger.blur) megaTrigger.blur();
+      }
+    });
+    megaItem.addEventListener("pointerenter", function () {
+      document.body.classList.remove("mega-dismissed");
+    });
   }
 
   /* ---- Active nav link by pathname ---- */

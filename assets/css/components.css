@@ -366,6 +366,17 @@ body.nav-open .nav-toggle .icon-close { display: block; }
   transform: none;
   transition-delay: 0s;
 }
+/* after a category link inside the mega is clicked, keep it closed even while
+   the cursor still hovers the panel (same-page hash jumps don't reset :hover) */
+@media (min-width: 901px) {
+  body.mega-dismissed .has-mega .mega {
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-10px);
+    pointer-events: none;
+    transition-delay: 0s;
+  }
+}
 
 .mega__inner {
   display: grid;

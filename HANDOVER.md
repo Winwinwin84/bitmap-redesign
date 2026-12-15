@@ -917,3 +917,10 @@ Open items: replace Basler showcase photos before launch; add sitemap.xml/robots
 
 - Logistic Code Platform, Microscope Software and Computational Imaging System tabs each showed a lone Brand checkbox (single-brand tabs) wasting the sidebar. Added them to HIDDEN_GROUPS with ["Brand"] — same treatment as Vision Processing Software — so renderFilters produces nothing and the existing shop__layout--no-filters collapse gives the grid the full width.
 - Verified locally + live on all three tabs (and vision-software as control): sidebar collapsed (filters width 0), grid full-width (1/1/4 cards), Lighthouse 100/100/100, no console errors. shop.js cache-bumped ?v=7 → ?v=8; shop.js + products.html uploaded.
+
+## 2026-12-15 - Mega menu now closes after clicking a category (user request)
+
+- Desktop dropdown stayed open after clicking a category link because on products.html those links are same-page hash jumps — :hover kept the panel open under the cursor.
+- Fix: main.js click handler on .has-mega — any link click adds body.mega-dismissed (plus aria-expanded=false + trigger blur); CSS rule body.mega-dismissed .has-mega .mega (scoped min-width:901px so the mobile inline drawer is untouched) forces the panel closed. The lock clears on pointer re-enter, so hovering Components again reopens it normally.
+- Cascade gotchas hit during verification: needed specificity (0,3,1) to beat .has-mega:hover/:focus-within (0,3,0); hidden QA tabs freeze CSS transition timelines so computed visibility stays at the start value — verify with transitions disabled.
+- Verified live: click NIR/SWIR in mega → hash + heading change, body locked closed (visibility hidden), no console errors. Lighthouse 100/100/100. components.css ?v=7 → ?v=8, main.js now ?v=1; components.css + main.js + all 11 pages uploaded.
