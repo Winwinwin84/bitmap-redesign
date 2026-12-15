@@ -374,7 +374,11 @@ body.nav-open .nav-toggle .icon-close { display: block; }
     visibility: hidden;
     transform: translateY(-10px);
     pointer-events: none;
-    transition-delay: 0s;
+    /* quick fade-out instead of a hard snap */
+    transition:
+      opacity var(--dur-fast) var(--ease-out),
+      transform var(--dur-fast) var(--ease-out),
+      visibility 0s linear var(--dur-fast);
   }
 }
 

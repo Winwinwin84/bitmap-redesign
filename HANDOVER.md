@@ -924,3 +924,8 @@ Open items: replace Basler showcase photos before launch; add sitemap.xml/robots
 - Fix: main.js click handler on .has-mega — any link click adds body.mega-dismissed (plus aria-expanded=false + trigger blur); CSS rule body.mega-dismissed .has-mega .mega (scoped min-width:901px so the mobile inline drawer is untouched) forces the panel closed. The lock clears on pointer re-enter, so hovering Components again reopens it normally.
 - Cascade gotchas hit during verification: needed specificity (0,3,1) to beat .has-mega:hover/:focus-within (0,3,0); hidden QA tabs freeze CSS transition timelines so computed visibility stays at the start value — verify with transitions disabled.
 - Verified live: click NIR/SWIR in mega → hash + heading change, body locked closed (visibility hidden), no console errors. Lighthouse 100/100/100. components.css ?v=7 → ?v=8, main.js now ?v=1; components.css + main.js + all 11 pages uploaded.
+
+## 2026-12-15 - Mega dismiss now quick-fades instead of snapping (user request)
+
+- The click-to-close lock previously used transition-delay:0s (hard snap). Replaced with an explicit fade-out on body.mega-dismissed .has-mega .mega: opacity+transform over --dur-fast (160ms, ease-out) with visibility flipping after 160ms — a quick fade + 10px lift-up.
+- Verified live: after clicking a mega category, computed transition = opacity/transform/visibility with 0.16s visibility delay, lock applied, hash navigated, no console errors. Lighthouse 100/100/100. components.css ?v=8 → ?v=9; components.css + main.js + all 11 pages uploaded.
